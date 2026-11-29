@@ -1,0 +1,30 @@
+name: PAYOFF-B paired tit resource-tracking and synchrony
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - analysis/payoff-b-tit-pair-tracking-synchrony-20261130
+    paths:
+      - "scripts/payoff_b_tit_pair_tracking_20261130.py"
+      - ".github/workflows/payoff-b-tit-pair-tracking-20261130.yml"
+permissions:
+  contents: read
+jobs:
+  paired:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install numpy openpyxl
+      - name: Synthetic contrast and support checks
+        run: python -m scripts.payoff_b_tit_pair_tracking_20261130 --synthetic-only
+      - name: SHA256 verified original source and all frozen sites
+        run: python -m scripts.payoff_b_tit_pair_tracking_20261130 --output outputs/tit_pair_tracking_20261130.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: payoff-b-tit-pair-tracking-aggregate
+          path: outputs/tit_pair_tracking_20261130.json
+          if-no-files-found: error
