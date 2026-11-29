@@ -1,0 +1,68 @@
+name: PAYOFF-B November integrated theory and figure audit
+on:
+  push:
+    branches:
+      - manuscript/payoff-b-november-evidence-integration-20261125
+    paths:
+      - "manuscript/PAYOFF_B_INFORMATION_ACTIONABILITY_NOV29_INTEGRATED.md"
+      - ".github/workflows/payoff-b-nov29-integration-audit.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: 51b823c6d67d654cb667d3dfa15317caa9dea4d8
+          path: wave31_pinned
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Replay original Wave31 synthetic audit on Node
+        run: |
+          node wave31_pinned/scripts/payoff_b_forecast_recourse_wave31_20261129.mjs > /tmp/wave31.json
+          python - <<'PY'
+          import json,math
+          from pathlib import Path
+          a=json.loads(Path('/tmp/wave31.json').read_text())
+          b=json.loads(Path('wave31_pinned/data/payoff_b_forecast_recourse_wave31_result_20261129.json').read_text())
+          assert a['status']==b['status']=='SYNTHETIC_ONLY'
+          assert a['checks']==b['checks']==26000
+          assert a['groups']==b['groups']
+          assert a['maxError']<1e-10 and a['maxProjectionError']<1e-10
+          def compare(x,y):
+              if isinstance(x,(int,float)) and not isinstance(x,bool):
+                  assert isinstance(y,(int,float)) and math.isclose(x,y,abs_tol=1e-10,rel_tol=1e-12),(x,y)
+              elif isinstance(x,dict):
+                  assert x.keys()==y.keys()
+                  for k in x: compare(x[k],y[k])
+              elif isinstance(x,list):
+                  assert len(x)==len(y)
+                  for u,v in zip(x,y): compare(u,v)
+              else: assert x==y,(x,y)
+          compare(a['infoContexts'],b['infoContexts'])
+          compare(a['witness'],b['witness'])
+          print('WAVE31 NODE REPLAY PASS',a['checks'],a['maxError'])
+          PY
+      - name: Check integrated manuscript and aggregate-only figure inputs
+        run: |
+          python - <<'PY'
+          import csv,xml.etree.ElementTree as ET
+          from pathlib import Path
+          p=Path('manuscript/PAYOFF_B_INFORMATION_ACTIONABILITY_NOV29_INTEGRATED.md')
+          m=p.read_text()
+          for s in ['26,000','24.796%','582','0.047861','Submission HOLD','not an operational real-time landmark','HTTP 401']:
+              assert s in m,s
+          assert Path('manuscript/PAYOFF_B_INFORMATION_ACTIONABILITY_NOVEMBER_CANDIDATE_20261125.md').exists()
+          d=list(csv.DictReader(open('data/payoff_b_nov29_forest_grid_log_summary.csv')))
+          assert len(d)==49
+          assert sum(float(x['pretarget_change_ci_low'])>0 for x in d)==10
+          assert sum(float(x['pretarget_change_ci_high'])<0 for x in d)==7
+          for f in ['figure1_wave31_sign.svg','figure2_forest_grid.svg']:
+              ET.parse(Path('figures/payoff_b_nov29')/f)
+              assert f in m
+          print('INTEGRATED MANUSCRIPT AND FIGURE STRUCTURE PASS')
+          PY
