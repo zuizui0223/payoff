@@ -1,5 +1,5 @@
 """Public Dryad file authentication and schema-only intake. Never fit effects."""
-import csv, hashlib, io, json, re
+import csv, hashlib, io, json, re, zipfile
 from urllib.parse import quote, urljoin, urlparse
 from pathlib import Path
 from urllib.request import Request, urlopen
@@ -95,7 +95,7 @@ def scan(doi,names):
                 raise ValueError("No supported authoritative digest")
             if not isinstance(size,int) or not 0<size<=LIMIT:raise ValueError("Invalid original file size")
             raw=None
-            if download:
+            if download and doi!="10.5061/dryad.bg79cnpfk":
                 try:
                     raw=fetch(download)
                     row["transport"]="official_Dryad_file_link"
@@ -104,10 +104,29 @@ def scan(doi,names):
             if raw is None and doi=="10.5061/dryad.bg79cnpfk":
                 # Dryad dataset landing page explicitly links this public mirror.
                 mirror=get_json("https://zenodo.org/api/records/7758496")
-                match=[f for f in mirror.get("files",[]) if f.get("key")==name]
+                manifest=mirror.get("files",[])
+                row["mirror_record_files"]=[{"name":f.get("key"),"size":f.get("size")} for f in manifest]
+                match=[f for f in manifest if f.get("key")==name or str(f.get("key","")).rsplit("/",1)[-1]==name]
                 if len(match)==1:
                     raw=fetch(match[0]["links"]["self"])
                     row["transport"]="linked_Zenodo_7758496"
+                elif len(match)==0:
+                    # Some Dryad mirrors store the original members in a single public ZIP.
+                    # No extract-to-disk, bounded archive and member reads, exact basename
+                    # uniqueness, and authoritative Dryad digest still enforced below.
+                    archives=[f for f in manifest if str(f.get("key","")).lower().endswith(".zip")
+                              and isinstance(f.get("size"),int) and 0<f["size"]<=LIMIT]
+                    if len(archives)==1:
+                        zbytes=fetch(archives[0]["links"]["self"])
+                        with zipfile.ZipFile(io.BytesIO(zbytes)) as z:
+                            members=z.infolist()
+                            row["mirror_zip_members"]=[{"name":i.filename,"size":i.file_size} for i in members[:100]]
+                            matched=[i for i in members if i.filename.rsplit("/",1)[-1]==name
+                                     and i.file_size==size and not i.is_dir()]
+                            if len(matched)==1:
+                                with z.open(matched[0]) as member:
+                                    raw=member.read(LIMIT+1)
+                                row["transport"]="linked_Zenodo_7758496_zip_member"
             if raw is None: raise ValueError("Official public original download unavailable")
             row["received_size"]=len(raw)
             row["received_sha256"]=hashlib.sha256(raw).hexdigest()
@@ -119,7 +138,7 @@ def scan(doi,names):
     out["status"]="SCHEMA_ONLY_READY" if all(x["status"]=="VERIFIED_ORIGINAL_SCHEMA_ONLY" and "schema" in x for x in out["files"]) else "HOLD_ORIGINAL_OR_SCHEMA"
     return out
 def main():
-    out={"status":"SOURCE_ONLY_NO_OUTCOMES_FITTED","sources":{k:scan(*v) for k,v in SOURCES.items()},
+    out={"status":"SOURCE_ONLY_NO_OUTCOMES_FITTED","sources":{k:scan(*v) for k,v in SOURCES.items() if k=="mazue"},
          "direct_wave31_admitted":False,"raw_files_exported":False}
     p=Path("outputs/payoff_b_collective_source_gate.json");p.parent.mkdir(parents=True,exist_ok=True)
     p.write_text(json.dumps(out,indent=2,allow_nan=False)+"\n")

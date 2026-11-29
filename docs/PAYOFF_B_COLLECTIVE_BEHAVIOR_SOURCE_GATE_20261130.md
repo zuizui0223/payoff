@@ -15,3 +15,7 @@ Use official public Dryad API metadata and version/file links, select named orig
 
 ## Source-only transport correction
 First CI 46312940599 completed the metadata gate but original file rows lacked a top-level id. No download was attempted and no raw outcomes opened. Use authoritative manifest HAL file links rather than assuming an id field. For Mazué only, the Dryad landing page explicitly links public Zenodo DOI 10.5281/zenodo.7758496; allow that named record as alternative transport, accepting bytes only if the Dryad authoritative size and SHA256 match. No other access route or source substitution. Schema gate and no-outcome restriction unchanged.
+
+
+## Public-download result and targeted mirror diagnosis
+CI 46313033717 established 401 on all five official Dryad file URLs (Webster 56801; Ioannou 103437/103439; Mazué 2196404/2196406). The linked Zenodo record returned no exact top-level named match in the initial transport code. Do not retry denied Dryad byte requests. Diagnose only the linked Mazué record manifest, permitting one bounded public ZIP and exact-name original members only if authoritative Dryad byte sizes and SHA256 match. No schema or effect before verification. Webster and Ioannou remain HOLD. No outcome fit or bypass.
