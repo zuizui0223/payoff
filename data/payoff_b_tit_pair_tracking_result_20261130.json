@@ -1,0 +1,325 @@
+{
+  "status": "EXPLORATORY_SAME_SOURCE_OBSERVED_TIMING_NOT_INFORMATION",
+  "species_A": "Great Tit",
+  "species_B": "Blue Tit",
+  "source": "Dryad 10.5061/dryad.1zcrjdfz0 via SHA256-identical Zenodo 8377972",
+  "no_mechanism_or_fitness_test": true,
+  "no_raw_rows_exported": true,
+  "excluded_counts": {
+    "no_resource_year": 10665,
+    "outside_declared_sites_species": 4187,
+    "not_included": 4429,
+    "site_year_without_both_minimum_broods": 14
+  },
+  "sites": {
+    "Hoge Veluwe": {
+      "status": "OBSERVATIONAL_DIAGNOSTIC_ONLY",
+      "paired_years": 41,
+      "calibration": {
+        "n": 13,
+        "first_year": 1960,
+        "last_year": 1992,
+        "offset_A": -42.608304456497564,
+        "offset_B": -43.69144914288965
+      },
+      "early": {
+        "n": 13,
+        "first_year": 1993,
+        "last_year": 2007,
+        "metrics": {
+          "risk_A": 386.5293665123727,
+          "risk_B": 330.0439453192158,
+          "pair_gap_sq": 6.003839834865105,
+          "cross_moment": 355.28473599836167,
+          "mean_A": 19.140188228205666,
+          "mean_B": 17.514537205269935,
+          "var_A": 20.182561101229908,
+          "var_B": 23.28493180443104,
+          "cov_AB": 20.053197159583874
+        },
+        "abs_residual_gt40": 0
+      },
+      "late": {
+        "n": 15,
+        "first_year": 2008,
+        "last_year": 2022,
+        "metrics": {
+          "risk_A": 205.45317803514888,
+          "risk_B": 191.0289572730055,
+          "pair_gap_sq": 2.1492185066403198,
+          "cross_moment": 197.16645840075708,
+          "mean_A": 11.89174014187278,
+          "mean_B": 11.443404066040854,
+          "var_A": 64.03969443332042,
+          "var_B": 60.07746065432514,
+          "cov_AB": 61.08447090894887
+        },
+        "abs_residual_gt40": 0
+      },
+      "delta_late_minus_early": {
+        "risk_A": -181.0761884772238,
+        "risk_B": -139.01498804621033,
+        "pair_gap_sq": -3.8546213282247854,
+        "cross_moment": -158.1182775976046,
+        "mean_A": -7.2484480863328855,
+        "mean_B": -6.071133139229081,
+        "var_A": 43.85713333209051,
+        "var_B": 36.7925288498941,
+        "cov_AB": 41.031273749365
+      },
+      "pointwise_year_bootstrap_95": {
+        "risk_A": [
+          -302.83293516466586,
+          -58.286580518207565
+        ],
+        "risk_B": [
+          -260.0233330068863,
+          -19.21054930138913
+        ],
+        "pair_gap_sq": [
+          -9.935131048568048,
+          0.32267193949394885
+        ],
+        "cross_moment": [
+          -278.2825268259463,
+          -38.8838205506446
+        ],
+        "mean_A": [
+          -12.134881873983526,
+          -2.6344299203869337
+        ],
+        "mean_B": [
+          -10.97632735432501,
+          -1.53362855222405
+        ],
+        "var_A": [
+          3.781882426424817,
+          84.60328048172957
+        ],
+        "var_B": [
+          -3.1593818944335537,
+          80.17087439196885
+        ],
+        "cov_AB": [
+          0.8983909770056138,
+          82.95942797706829
+        ]
+      },
+      "coexistence_point_estimate": false,
+      "species_improving": [
+        "Great Tit",
+        "Blue Tit"
+      ],
+      "coexistence_joint_bootstrap_fraction_descriptive": 0.045,
+      "delete_one_coexistence_count": 0,
+      "delete_one_total": 28,
+      "broods_A": 3952,
+      "broods_B": 2219
+    },
+    "Oosterhout": {
+      "status": "OBSERVATIONAL_DIAGNOSTIC_ONLY",
+      "paired_years": 20,
+      "calibration": {
+        "n": 6,
+        "first_year": 1964,
+        "last_year": 2002,
+        "offset_A": -24.337933414481398,
+        "offset_B": -28.67474545308055
+      },
+      "early": {
+        "n": 6,
+        "first_year": 2003,
+        "last_year": 2013,
+        "metrics": {
+          "risk_A": 43.50363432236123,
+          "risk_B": 43.14449655975357,
+          "pair_gap_sq": 7.202042477016566,
+          "cross_moment": 39.72304420254911,
+          "mean_A": -1.8573245375154297,
+          "mean_B": -2.0763763417912444,
+          "var_A": 40.053979884704326,
+          "var_B": 38.83315784700318,
+          "cov_AB": 35.86653947382371
+        },
+        "abs_residual_gt40": 0
+      },
+      "late": {
+        "n": 8,
+        "first_year": 2014,
+        "last_year": 2021,
+        "metrics": {
+          "risk_A": 74.71619883705131,
+          "risk_B": 76.45846336440982,
+          "pair_gap_sq": 4.413207869098722,
+          "cross_moment": 73.3807271661812,
+          "mean_A": -2.87430244468288,
+          "mean_B": -2.3244757966841774,
+          "var_A": 66.45458429354133,
+          "var_B": 71.05527563503928,
+          "cov_AB": 66.69948070116568
+        },
+        "abs_residual_gt40": 0
+      },
+      "delta_late_minus_early": {
+        "risk_A": 31.21256451469008,
+        "risk_B": 33.31396680465625,
+        "pair_gap_sq": -2.7888346079178445,
+        "cross_moment": 33.65768296363209,
+        "mean_A": -1.0169779071674503,
+        "mean_B": -0.24809945489293295,
+        "var_A": 26.400604408837005,
+        "var_B": 32.2221177880361,
+        "cov_AB": 30.832941227341976
+      },
+      "pointwise_year_bootstrap_95": {
+        "risk_A": [
+          -37.60174961131555,
+          93.97182374775092
+        ],
+        "risk_B": [
+          -53.52229866061035,
+          110.24034549591025
+        ],
+        "pair_gap_sq": [
+          -12.16500761852996,
+          3.8124638253191225
+        ],
+        "cross_moment": [
+          -43.09106871256534,
+          101.812648009557
+        ],
+        "mean_A": [
+          -8.540412983410024,
+          6.654768905690327
+        ],
+        "mean_B": [
+          -7.90000588179936,
+          7.585612284002227
+        ],
+        "var_A": [
+          -31.21895912753838,
+          77.50972543658274
+        ],
+        "var_B": [
+          -28.614459202508826,
+          83.82798605229583
+        ],
+        "cov_AB": [
+          -26.783863532634953,
+          79.08352783931103
+        ]
+      },
+      "coexistence_point_estimate": false,
+      "species_improving": [],
+      "coexistence_joint_bootstrap_fraction_descriptive": 0.0807,
+      "delete_one_coexistence_count": 0,
+      "delete_one_total": 14,
+      "broods_A": 1079,
+      "broods_B": 402
+    },
+    "Vlieland": {
+      "status": "OBSERVATIONAL_DIAGNOSTIC_ONLY",
+      "paired_years": 19,
+      "calibration": {
+        "n": 6,
+        "first_year": 1988,
+        "last_year": 1993,
+        "offset_A": -33.24470903857905,
+        "offset_B": -32.34376108962496
+      },
+      "early": {
+        "n": 6,
+        "first_year": 1994,
+        "last_year": 1999,
+        "metrics": {
+          "risk_A": 45.74570040794905,
+          "risk_B": 58.97694344066616,
+          "pair_gap_sq": 7.591532682929976,
+          "cross_moment": 48.56555558284262,
+          "mean_A": 1.634906081113683,
+          "mean_B": -0.3232782663678832,
+          "var_A": 43.07278251388655,
+          "var_B": 58.872434603160336,
+          "cov_AB": 49.09408518641936
+        },
+        "abs_residual_gt40": 0
+      },
+      "late": {
+        "n": 7,
+        "first_year": 2000,
+        "last_year": 2021,
+        "metrics": {
+          "risk_A": 21.915780388030846,
+          "risk_B": 19.09557578108676,
+          "pair_gap_sq": 5.294162094752394,
+          "cross_moment": 17.85859703718261,
+          "mean_A": -0.5239274088368795,
+          "mean_B": -2.428522840683328,
+          "var_A": 21.64128045830032,
+          "var_B": 13.197852593366141,
+          "cov_AB": 16.586227357962215
+        },
+        "abs_residual_gt40": 0
+      },
+      "delta_late_minus_early": {
+        "risk_A": -23.829920019918205,
+        "risk_B": -39.881367659579396,
+        "pair_gap_sq": -2.297370588177581,
+        "cross_moment": -30.70695854566001,
+        "mean_A": -2.1588334899505623,
+        "mean_B": -2.105244574315445,
+        "var_A": -21.431502055586233,
+        "var_B": -45.67458200979419,
+        "cov_AB": -32.50785782845715
+      },
+      "pointwise_year_bootstrap_95": {
+        "risk_A": [
+          -49.222514909115695,
+          3.1563513306214532
+        ],
+        "risk_B": [
+          -90.75781827350553,
+          3.2451380151523184
+        ],
+        "pair_gap_sq": [
+          -13.949689208201768,
+          5.650125058374659
+        ],
+        "cross_moment": [
+          -61.482060248837655,
+          1.5137299260489188
+        ],
+        "mean_A": [
+          -8.197911985520744,
+          4.1316968762613735
+        ],
+        "mean_B": [
+          -8.421009700215517,
+          4.808206580219355
+        ],
+        "var_A": [
+          -46.34431045542685,
+          17.27318190920596
+        ],
+        "var_B": [
+          -79.56600420343035,
+          6.12454203890419
+        ],
+        "cov_AB": [
+          -58.365067177218336,
+          11.312993633896426
+        ]
+      },
+      "coexistence_point_estimate": false,
+      "species_improving": [
+        "Great Tit",
+        "Blue Tit"
+      ],
+      "coexistence_joint_bootstrap_fraction_descriptive": 0.3443,
+      "delete_one_coexistence_count": 1,
+      "delete_one_total": 13,
+      "broods_A": 1858,
+      "broods_B": 836
+    }
+  }
+}
