@@ -1,0 +1,134 @@
+{
+  "status": "ORIGINAL_DATA_EXPLORATORY",
+  "source_doi": "10.5061/dryad.51c59zwjn",
+  "archive_sha256": "62e18523effad32972992e01e74a56b0f3ace611d285eab796b7f075a71a4dc2",
+  "design_commit": "3ba061ca3dc85769d28c0234e2e244161dfea5d3",
+  "script_git_blob": "ff39b2127a4b5e22f7ce38e63a1f7a4840d8d7f0",
+  "script_sha256": "f2665a62b1a95309fe536ef084af5d0172a53e965b6a3df896527bbe6b6224c3",
+  "full_local_result_sha256": "36673b5fa56be48a7deb95fb94b433d721c3bddebab2ab76d6b5908c2b6f76d6",
+  "prior_result_sha256": "d90e7e57793488c355455ab1a900ed585bba1d84613f7767dd8621283d8bbfb6",
+  "strict_eligibility": "HOLD",
+  "direct_wave31": "NOT_IDENTIFIED",
+  "bootstrap": {
+    "type": "circular moving block, conditional annual scores",
+    "length": 5,
+    "draws": 10000,
+    "seed": 20261129
+  },
+  "models": [
+    "constant",
+    "clutch_offset",
+    "context",
+    "prelay",
+    "postlay",
+    "observed"
+  ],
+  "all": {
+    "n_years": 30,
+    "n_broods": 7510,
+    "account": {
+      "clutch": [
+        2.820996984746326,
+        -0.91898802376618,
+        7.441290349969154
+      ],
+      "residual": [
+        -17.4933561166025,
+        -27.338470134182792,
+        -9.417195987287784
+      ],
+      "total": [
+        -14.672359131856172,
+        -20.339244559260344,
+        -9.908650700316988
+      ]
+    },
+    "duration_mse": [
+      8.263111200861218,
+      8.103978125203183,
+      6.107145841119479,
+      5.943895994251795,
+      5.280786061139136,
+      0
+    ],
+    "mismatch_mse": [
+      65.99442101298975,
+      70.3556071552649,
+      54.73917619085544,
+      53.74042589485262,
+      50.489585335673205,
+      51.32206188113358
+    ],
+    "post_minus_pre_duration": [
+      -0.6631099331126571,
+      -1.016297988755757,
+      -0.3802459109494528
+    ],
+    "post_minus_pre_mismatch": [
+      -3.2508405591794065,
+      -5.3926053414423505,
+      -1.5863635329353094
+    ],
+    "observed_minus_post_mismatch": [
+      0.8324765454603777,
+      -3.2876671264326536,
+      3.89403389168052
+    ],
+    "residual_improved_years": 28,
+    "post_minus_pre_mismatch_improved_years": 21
+  },
+  "restricted": {
+    "n_years": 28,
+    "n_broods": 2000,
+    "account": {
+      "clutch": [
+        3.8881094978409423,
+        -1.4388584336103762,
+        9.520381749532794
+      ],
+      "residual": [
+        -44.99644138236583,
+        -60.13489047953343,
+        -28.25864752333969
+      ],
+      "total": [
+        -41.10833188452488,
+        -56.484214905861684,
+        -25.188105641679577
+      ]
+    },
+    "duration_mse": [
+      17.406608191054833,
+      14.582750378957885,
+      10.146036681229608,
+      9.900393305399993,
+      8.837508427641621,
+      0
+    ],
+    "mismatch_mse": [
+      145.2128094112887,
+      149.05976078814084,
+      106.71411801082057,
+      104.67683504032922,
+      101.27242757093141,
+      104.1044775267638
+    ],
+    "post_minus_pre_duration": [
+      -1.062884877758375,
+      -1.5398371362903844,
+      -0.5766790987400935
+    ],
+    "post_minus_pre_mismatch": [
+      -3.4044074693978175,
+      -7.337620534034812,
+      0.542426629262013
+    ],
+    "observed_minus_post_mismatch": [
+      2.8320499558323937,
+      -4.9687523716309245,
+      11.339946656134382
+    ],
+    "residual_improved_years": 26
+  },
+  "notes": "Summary receipt, triples are estimate, 2.5% and 97.5% quantiles. Full 30-year results and sensitivities regenerate from script using exact Wave33 source output. No individual records or identifiers."
+}
