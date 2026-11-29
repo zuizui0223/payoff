@@ -14,7 +14,7 @@ METRICS=("risk_A","risk_B","pair_gap_sq","cross_moment","mean_A","mean_B",
          "var_A","var_B","cov_AB")
 
 def prepare(data):
-    if len(data["fitness"])!=30182 or len(data["resource"])!=97:
+    if len(data["fitness"])!=30181 or len(data["resource"])!=96:
         raise ValueError(f"Original source grain drift: fitness={len(data['fitness'])}, resource={len(data['resource'])}, nonempty_fitness={sum(any(v is not None for v in row.values()) for row in data['fitness'])}, nonempty_resource={sum(any(v is not None for v in row.values()) for row in data['resource']) }")
     resources={}
     for row in data["resource"]:
