@@ -6,6 +6,8 @@ on:
     paths:
       - "manuscript/PAYOFF_B_INFORMATION_ACTIONABILITY_NOV29_INTEGRATED.md"
       - ".github/workflows/payoff-b-nov29-integration-audit.yml"
+      - "scripts/payoff_b_wave31_assay_contrasts_20261130.py"
+      - "docs/PAYOFF_B_WAVE31_DIRECT_ASSAY_DESIGN_20261130.md"
   workflow_dispatch:
 permissions:
   contents: read
@@ -66,3 +68,6 @@ jobs:
               assert f in m
           print('INTEGRATED MANUSCRIPT AND FIGURE STRUCTURE PASS')
           PY
+
+      - name: Check prospective assay estimator and missingness guards (synthetic only)
+        run: python scripts/payoff_b_wave31_assay_contrasts_20261130.py --synthetic-only
