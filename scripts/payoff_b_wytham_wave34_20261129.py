@@ -50,7 +50,7 @@ def run(a,h,w33):
         for cols in (BASE,BASE+['pre'],BASE+['pre','post']):pred.append(C+fit_predict(tr,te,cols))
         pred.append(D)
         sub=(te.lay>-17)&(te.lay<=14)&(te.hatch>14)&(H>14) # March15 relative April1 = -17
-        allr=one(te,H,L,Cref,pred);rr=one(te[sub],H,L,Cref,[x[sub] for x in pred])
+        allr=one(te,H,L,Cref,pred);rr=one(te[sub],H,L,Cref,[x[sub] for x in pred]);
         assert len(te)==row['nPaired'] and int(sub.sum())==row['nAtRisk']
         assert abs(allr['account']['total']-row['allPairedStage']['deltaMSE'])<1e-9
         if rr:assert abs(rr['account']['total']-row['stage']['deltaMSE'])<1e-9
