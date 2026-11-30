@@ -1,0 +1,84 @@
+{
+  "status": "PUBLISHED_AGGREGATE_ONLY_POST_HOC",
+  "source": {
+    "paper_doi": "10.1002/ajb2.70163",
+    "archive_doi": "10.5683/SP3/OJYP9A",
+    "drought": {
+      "plants": 38,
+      "any_replacement": 9
+    },
+    "well_watered": {
+      "plants": 37,
+      "any_replacement": 4
+    },
+    "scheduled_flowers_per_plant": 2,
+    "reported_delay_seed_per_fruit_ratio_approx": 0.76
+  },
+  "plant_any_replacement": {
+    "drought": 0.23684210526315788,
+    "well_watered": 0.10810810810810811,
+    "risk_difference": 0.12873399715504977,
+    "risk_ratio": 2.19078947368421,
+    "newcombe95": [
+      -0.0466038216014171,
+      0.29711894171122677
+    ],
+    "fisher_two_sided_p": 0.22229498974771883
+  },
+  "conditional_original_slot_bounds": {
+    "drought": [
+      0.11842105263157894,
+      0.23684210526315788
+    ],
+    "well_watered": [
+      0.05405405405405406,
+      0.10810810810810811
+    ],
+    "difference": [
+      0.010312944523470827,
+      0.18278805120910382
+    ],
+    "day5_specific_difference": [
+      -0.10810810810810811,
+      0.23684210526315788
+    ],
+    "assumption": "two initially assigned original flower slots per retained plant; one or both affected on plants with replacement, neither otherwise; multiple replacements within a slot count once"
+  },
+  "illustrative_compensation": {
+    "assumed_conditional_seed_yield_ratio": 0.76,
+    "required_fruit_probability_ratio": 1.3157894736842106,
+    "maximum_early_fruit_probability_for_full_compensation": 0.76,
+    "examples": [
+      {
+        "early_probability": 0.25,
+        "required_late_probability": 0.32894736842105265,
+        "feasible": true
+      },
+      {
+        "early_probability": 0.5,
+        "required_late_probability": 0.6578947368421053,
+        "feasible": true
+      },
+      {
+        "early_probability": 0.75,
+        "required_late_probability": 0.9868421052631579,
+        "feasible": true
+      },
+      {
+        "early_probability": 0.8,
+        "required_late_probability": 1.0526315789473684,
+        "feasible": false
+      },
+      {
+        "early_probability": 1,
+        "required_late_probability": 1.3157894736842106,
+        "feasible": false
+      }
+    ]
+  },
+  "original_data_rows_read": 0,
+  "full_original_assigned_flower_seed_yield": "NOT_IDENTIFIED",
+  "primary_factorial_effect": "HOLD",
+  "wave31": "NOT_IDENTIFIED",
+  "limits": "Counts conditioned on retained flowering plants. Fisher/Newcombe treat plant units as independent and do not model family or treatment allocation; exploratory. No replacement day or original seed outcomes; no causal claim; slot bounds are logical bounds for observed sample, not confidence intervals."
+}
