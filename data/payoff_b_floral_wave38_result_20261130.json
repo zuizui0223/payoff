@@ -1,0 +1,221 @@
+{
+  "status": "ORIGINAL_DATA_EXPLORATORY_CONDITIONAL_BOUNDS",
+  "source_doi": "10.5683/SP3/OJYP9A",
+  "citation": "McCabe, C.; Caruso, C. M. (2025), Borealis V1; paper 2026, doi:10.1002/ajb2.70163",
+  "license": "CC BY-NC 4.0",
+  "source_sha256": "bb65157775d64824ee00103afd349b93e23572c0e910ed92b4db1cc1e9023aba",
+  "design_commit": "6a0656b47f004148ea5fd6a7e69b49506cb1c340",
+  "script_git_blob": "0a23df891a7e477b053d053116cdea57584758e3",
+  "script_sha256": "28bd5406dcdaec7e91e51e7b809aa46b8aed6e71a274cf8368849a085e79e27b",
+  "full_local_result_sha256": "9b4fd8b460b7b1b8b81323ee896299f6c45af022231352c5ed6572211fd679f1",
+  "audit": {
+    "seed_rows": 150,
+    "plants": 75,
+    "families": 28,
+    "no_replacement_plants": 62,
+    "affected": {
+      "d": 9,
+      "w": 4
+    },
+    "zero_seed_rows": 5,
+    "raw_labels": 76,
+    "trimmed_labels": 75,
+    "longevity_rows": 94,
+    "longevity_missing": 2,
+    "longevity_complete": {
+      "Dry": 47,
+      "Wet": 45
+    },
+    "biomass_rows": 50
+  },
+  "bootstrap": {
+    "draws": 10000,
+    "seed": 20261130,
+    "unit": "maternal family, jointly across water treatments",
+    "all_draws_valid": true
+  },
+  "seed_rows_fields": [
+    "sample",
+    "treatment",
+    "n_plants",
+    "day1_mean",
+    "day5_mean",
+    "paired_difference",
+    "difference_ci_lo",
+    "difference_ci_hi",
+    "ratio",
+    "ratio_ci_lo",
+    "ratio_ci_hi"
+  ],
+  "seed_rows": [
+    [
+      "full",
+      "d",
+      38,
+      445.2368421052632,
+      323.94736842105266,
+      -121.28947368421052,
+      -182.25027173913043,
+      -56.11166666666672,
+      0.7275843725988533,
+      0.6076950248933437,
+      0.8599013473856323
+    ],
+    [
+      "full",
+      "w",
+      37,
+      840.918918918919,
+      649.8648648648649,
+      -191.05405405405406,
+      -298.6208866995074,
+      -88.21845238095244,
+      0.7728032396991708,
+      0.6615138824143888,
+      0.8916447358873957
+    ],
+    [
+      "no_replacements",
+      "d",
+      29,
+      413.0689655172414,
+      349.7931034482759,
+      -63.275862068965516,
+      -137.2224358974359,
+      9.857266009852216,
+      0.8468152600384006,
+      0.69336508883132,
+      1.026743654219577
+    ],
+    [
+      "no_replacements",
+      "w",
+      33,
+      792.2727272727273,
+      650.1515151515151,
+      -142.12121212121212,
+      -239.14826040172167,
+      -34.29014423076925,
+      0.820615796519411,
+      0.7034927285511587,
+      0.9545578389023495
+    ]
+  ],
+  "interaction": {
+    "full": {
+      "additive": [
+        69.76458036984354,
+        -45.89252525252524,
+        192.34737505876498
+      ],
+      "ratio_of_ratios": [
+        0.9414872185086598,
+        0.7569494600068126,
+        1.1713988543983278
+      ],
+      "replacement_risk_difference": [
+        0.12873399715504977,
+        -0.0505050505050505,
+        0.303030303030303
+      ]
+    },
+    "no_replacements": {
+      "additive": [
+        78.8453500522466,
+        -38.46063585434173,
+        194.31389626818464
+      ],
+      "ratio_of_ratios": [
+        1.0319265893127003,
+        0.8256722852053676,
+        1.2977032892166365
+      ]
+    }
+  },
+  "conditional_zero_original_bounds": {
+    "d": {
+      "n": 38,
+      "affected": 9,
+      "assignments": 19683,
+      "mean1": [
+        315.2368421052632,
+        445.2368421052632
+      ],
+      "mean5": [
+        266.94736842105266,
+        323.94736842105266
+      ],
+      "difference": [
+        -178.28947368421052,
+        8.710526315789474
+      ],
+      "ratio": [
+        0.5995626219043678,
+        1.0276316887887136
+      ]
+    },
+    "w": {
+      "n": 37,
+      "affected": 4,
+      "assignments": 81,
+      "mean1": [
+        706.6216216216217,
+        840.918918918919
+      ],
+      "mean5": [
+        579.8648648648649,
+        649.8648648648649
+      ],
+      "difference": [
+        -261.05405405405406,
+        -56.75675675675676
+      ],
+      "ratio": [
+        0.6895609693385614,
+        0.9196787148594378
+      ]
+    },
+    "interaction": {
+      "additive": [
+        -121.53271692745376,
+        269.76458036984354
+      ],
+      "ratio_of_ratios": [
+        0.6519261696689415,
+        1.4902695113014233
+      ]
+    }
+  },
+  "longevity": {
+    "Dry": {
+      "n": 47,
+      "mean": 11.52659574468085
+    },
+    "Wet": {
+      "n": 45,
+      "mean": 14.049999999999997
+    },
+    "difference": [
+      -2.5234042553191465,
+      -3.6084038228680155,
+      -1.4909768461134338
+    ],
+    "ratio": [
+      0.8203982736427653,
+      0.750929745588386,
+      0.891101009106736
+    ],
+    "welch_p": 0.00033876883949924554
+  },
+  "biomass": {
+    "n_d": 25,
+    "n_w": 25,
+    "mean_d": 1.3023999999999998,
+    "mean_w": 8.6632,
+    "welch_p": 2.6005905122675176e-24
+  },
+  "original_assigned_total_seed_yield": "NOT_IDENTIFIED",
+  "direct_wave31": "NOT_IDENTIFIED",
+  "primary_theta": "HOLD",
+  "notes": "Compact aggregate receipt. All sample means and bootstrap intervals are reproducible from the exact script and user-provided pinned ZIP. Bounds condition on replaced original slots producing zero under the assigned hand-pollination endpoint and unchanged observed nonreplaced slots. They are not sampling confidence intervals or measured original yields. No flower-level records, plant identifiers or raw files redistributed."
+}
