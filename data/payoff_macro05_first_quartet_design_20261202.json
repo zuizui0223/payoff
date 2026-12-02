@@ -1,0 +1,109 @@
+{
+  "status": "SOURCE_TRANSPORT_DESIGN_ONLY",
+  "year": 2017,
+  "target": "x+000_y+049",
+  "distance_band_km": 250,
+  "order": [
+    "target",
+    "N",
+    "E",
+    "S",
+    "W"
+  ],
+  "cells": [
+    {
+      "cell_id": "x+000_y+049",
+      "ix": 0,
+      "iy": 49,
+      "lat": 42.518461392,
+      "lon": 0.518208391,
+      "hw": 50,
+      "hh": 67,
+      "witness": [
+        {
+          "tile": "h18v04",
+          "lat": 42.521103964,
+          "lon": 0.520799433,
+          "samples": 40000
+        }
+      ]
+    },
+    {
+      "cell_id": "x-001_y+051",
+      "ix": -1,
+      "iy": 51,
+      "lat": 44.669469528,
+      "lon": -0.518208391,
+      "hw": 48,
+      "hh": 69,
+      "witness": [
+        {
+          "tile": "h17v04",
+          "lat": 44.672206913,
+          "lon": -0.520799433,
+          "samples": 40000
+        }
+      ]
+    },
+    {
+      "cell_id": "x+003_y+050",
+      "ix": 3,
+      "iy": 50,
+      "lat": 43.584491325,
+      "lon": 3.627458734,
+      "hw": 51,
+      "hh": 68,
+      "witness": [
+        {
+          "tile": "h18v04",
+          "lat": 43.587179566,
+          "lon": 3.630049776,
+          "samples": 40000
+        }
+      ]
+    },
+    {
+      "cell_id": "x-001_y+047",
+      "ix": -1,
+      "iy": 47,
+      "lat": 40.438102492,
+      "lon": -0.518208391,
+      "hw": 51,
+      "hh": 65,
+      "witness": [
+        {
+          "tile": "h17v04",
+          "lat": 40.476517254,
+          "lon": -0.520799433,
+          "samples": 37200
+        },
+        {
+          "tile": "h17v05",
+          "lat": 39.966079492,
+          "lon": -0.520799433,
+          "samples": 2800
+        }
+      ]
+    },
+    {
+      "cell_id": "x-003_y+049",
+      "ix": -3,
+      "iy": 49,
+      "lat": 42.518461392,
+      "lon": -2.591041953,
+      "hw": 51,
+      "hh": 67,
+      "witness": [
+        {
+          "tile": "h17v04",
+          "lat": 42.521103964,
+          "lon": -2.593632995,
+          "samples": 40000
+        }
+      ]
+    }
+  ],
+  "grid_sha256": "1406cd6925cef1dc5a6419fc450903026508ffeaf4fe937f877d264f0c406686",
+  "pairs_sha256": "09134347d93edb7e4a23edf7a4861535843bf849b210f64291610704440a45b4",
+  "source_notes": "Fixed first existing pilot target and its four 250-km sources. No vegetation outcomes selected. For four new cells use one native rectangle per band, plus point CSV version/value witnesses in each intersected MODIS tile. Target uses existing Macro04 exact artifact. Witnesses do not prove entire cross-tile mosaic provenance; keep separate from frozen EE main. Secondary public ERA5-Land via Open-Meteo, no downscaling, nearest, UTC, original target 100 fixed 10-km centers and four source center points; no claim exact native Copernicus or EE mask/precision equivalence. Bounded source pilot only. Stop on provider refusal. No source swap in primary."
+}
