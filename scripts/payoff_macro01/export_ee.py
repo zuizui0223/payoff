@@ -46,7 +46,8 @@ def phenology(ee,lc,im,y,fc):
     classified=lc.gte(1).And(lc.lte(17)).unmask(0,False)
     valid=natural.And(im.select('NumCycles').eq(1)).And(qa.lte(1)).And(im.select('QA_Overall_1').lte(1)).And(doy.gte(1)).And(doy.lte(len(days(y)))).unmask(0,False)
     best=valid.And(qa.eq(0)).And(im.select('QA_Overall_1').eq(0)).unmask(0,False)
-    area=ee.Image.pixelArea()
+    # Fixed equal-area sampling pixels: nominal 500 m × 500 m.
+    area=ee.Image.constant(250000)
     stack=ee.Image.cat(*[b.multiply(area).rename(n) for b,n in zip([classified,natural,valid,doy.unmask(0,False).multiply(valid),best],PH_FIELDS)])
     return stack.reduceRegions(collection=fc,reducer=ee.Reducer.sum(),crs=CRS,crsTransform=[500,0,0,0,-500,0],tileScale=4)
 
