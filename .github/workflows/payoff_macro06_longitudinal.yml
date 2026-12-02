@@ -1,0 +1,26 @@
+name: PAYOFF Macro06 fixed longitudinal source pilot
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    branches:
+      - analysis/payoff-b-macro05-first-quartet-20261202
+    paths:
+      - '.github/workflows/payoff_macro06_longitudinal.yml'
+      - 'scripts/payoff_macro01/acquire_macro06_longitudinal.py'
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 scripts/payoff_macro01/acquire_macro06_longitudinal.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: macro06-longitudinal-source
+          path: macro06_raw/
+          retention-days: 30
