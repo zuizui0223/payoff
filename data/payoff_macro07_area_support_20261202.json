@@ -1,0 +1,66 @@
+{
+  "status": "AREA_PILOT_SUPPORT_NO_SCORES",
+  "source_archives": {
+    "macro07-area-a.zip": "0eabaf6ba052fd9fbe14853f41d60951d06014a1b04267da7bd091667da03101",
+    "macro07-area-b.zip": "cbd45e50590d5383558f97d00f5d30700da54cdb39e4af0956373282e2d55daf",
+    "macro07-area-c.zip": "2819ba8f1a50a1357ebf098e365908cd68cc8171681cbc41415d8cc31436c809",
+    "macro07-area-d.zip": "e59199c5052fa57315b27e602d4acb4c21d11ee44525a91a706033f5874d2b3e",
+    "macro07-2017-area.zip": "c71bd31bedcec2723c641a1a77b7346ead21e43617fd1d21e300ce0600ce1d35",
+    "macro07-chunk-2022.zip": "62ee3d43191bdd8a2090279d93b0b67e908c2c85e72364affdd2c8f3a5ddcc9b",
+    "macro07-chunk-2023.zip": "fcd4c1227e913e0cbe064629c5961f9cd412be7ac33e04065e022e4907058a24",
+    "macro07-chunk-2024.zip": "a518be74bc47c63b28284a708c7d393c572bf18406e2071794accc7e5bfa3b95"
+  },
+  "point_sha256": "b8672d2b6f047c146d857d89867f354932fed862b802620513edbb2e37a9842f",
+  "target_sha256": "9a72935ecec68c01c5d3f6a5cb1f07fc4f85ebb246d6495d18841214b4ad6de6",
+  "forecast_sha256": "f5c1b8394c608e919fb719b2f1e915d5bdb9935ba3706a361e202f5a5a049717",
+  "validator_sha256": "f50fbfbcce256f98b197a3d2bc97ea94e20cccaac732e53b3debf41fb02c89ee",
+  "prior_sha256": "8c1e2a5c95abcec9617fccf0a6930705e78e90a9578a1e7f147b77ae1ceac711",
+  "area_daily_sha256": "b277365d6abf7860a7a98f45568ae2a203d2f5cf1e449a9d94528f6a45c30df4",
+  "support_digest": "563becbdabaac4ce0823512ec3700e4ba42cab40d958a530d27d79e3e627f917",
+  "full_local_support_sha256": "885895f375007e4dc1e0f8fca1c0dce8198265cf0493a5e77dc4d31d6815fe44",
+  "source_runs": {
+    "pilot": 46880774983,
+    "annual": 46881425761,
+    "inventory": 46881943605,
+    "chunks": 46882434064
+  },
+  "years": 24,
+  "area_expected": 21750,
+  "area_valid": 21750,
+  "hourly_expected": 52722000,
+  "hourly_finite": 48859200,
+  "daily_expected": 2196750,
+  "daily_finite": 2035800,
+  "center_reference_n": 21750,
+  "center_max_abs_c": 0.050000301996867336,
+  "center_mae": 0.02504808500176903,
+  "range_requests": 3462,
+  "range_bytes": 225300896,
+  "coverage_samples": [
+    100,
+    100,
+    63,
+    100,
+    100
+  ],
+  "eligible_eval_years": [
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "training_counts": [
+    15,
+    16,
+    17,
+    18
+  ],
+  "earlier_hold": [
+    2017,
+    2018,
+    2019,
+    2020
+  ],
+  "admitted_main_rows": 0,
+  "notes": "All eight downloaded artifact ZIP hashes/CRC and member digests passed, identical coordinates and dependencies, actual hourly daily recomputation and area CSV matching, exact year or UTC chunk coverage. Cross-check all 21750 prior center API values within 0.10 C, identical masks and native coordinates. Stable native coverage across every day. Support digest same as Macro06; no score accessed before this commit. Separate direct archive pilot, not Earth Engine equivalence or final global dataset."
+}

@@ -1,0 +1,376 @@
+{
+  "status": "AREA_PILOT_DESCRIPTIVE_SCORES",
+  "date": "2026-12-02",
+  "support_commit": "421863477b1b5c9541b5780ae26cac94ae88c0bb",
+  "support_digest": "563becbdabaac4ce0823512ec3700e4ba42cab40d958a530d27d79e3e627f917",
+  "source_runs": {
+    "pilot": 46880774983,
+    "annual": 46881425761,
+    "inventory": 46881943605,
+    "chunks": 46882434064
+  },
+  "source_artifacts": {
+    "pilot": 15600794324,
+    "a": 15602149244,
+    "b": 15603855471,
+    "c": 15604080520,
+    "d": 15601644701,
+    "y2022": 15604425261,
+    "y2023": 15604306529,
+    "y2024": 15603321456
+  },
+  "full_local_hashes": {
+    "support": "885895f375007e4dc1e0f8fca1c0dce8198265cf0493a5e77dc4d31d6815fe44",
+    "area_daily": "b277365d6abf7860a7a98f45568ae2a203d2f5cf1e449a9d94528f6a45c30df4",
+    "predictions": "30420b169f4cc92d136efdfb5d26242a568fca285ad1f036908e90d31cd5b643",
+    "scores": "116a300349f4b2145aef57e01b39b0f62a83c34e4e37d2322b666ba31a4b05e9",
+    "validator": "f50fbfbcce256f98b197a3d2bc97ea94e20cccaac732e53b3debf41fb02c89ee",
+    "prior_center_predictions": "ffbbe51c52f827942c966f6e1d643aa4d4b38ccfe6db0844625b1cea16842b51"
+  },
+  "data_years": 24,
+  "area_days": 21750,
+  "area_valid": 21750,
+  "unique_targets": 1,
+  "evaluation_years": [
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "prediction_rows": 96,
+  "matched_center_area_rows": 96,
+  "rows_fields": [
+    "mode",
+    "speed_km_day",
+    "source_direction",
+    "local_mse",
+    "combined_mse",
+    "remote_gain",
+    "improved_years",
+    "pretarget_years"
+  ],
+  "rows": [
+    [
+      "actual",
+      25,
+      "E",
+      11.996516651601876,
+      11.975199119088213,
+      0.02131753251366142,
+      2,
+      4
+    ],
+    [
+      "actual",
+      25,
+      "N",
+      12.954262915673116,
+      13.179886879273159,
+      -0.22562396360004328,
+      2,
+      4
+    ],
+    [
+      "actual",
+      25,
+      "S",
+      13.339137515095166,
+      21.48926847522827,
+      -8.1501309601331,
+      1,
+      4
+    ],
+    [
+      "actual",
+      25,
+      "W",
+      12.954262915673116,
+      14.92467211444615,
+      -1.9704091987730346,
+      1,
+      4
+    ],
+    [
+      "actual",
+      100,
+      "E",
+      9.137401302032403,
+      10.81943451280814,
+      -1.6820332107757379,
+      1,
+      2
+    ],
+    [
+      "actual",
+      100,
+      "N",
+      9.137401302032403,
+      7.8090981994881945,
+      1.3283031025442078,
+      3,
+      2
+    ],
+    [
+      "actual",
+      100,
+      "S",
+      9.137401302032403,
+      30.312402415820646,
+      -21.17500111378824,
+      2,
+      2
+    ],
+    [
+      "actual",
+      100,
+      "W",
+      9.137401302032403,
+      10.853930287417887,
+      -1.7165289853854824,
+      2,
+      2
+    ],
+    [
+      "actual",
+      400,
+      "E",
+      8.35108188706186,
+      11.378362221404949,
+      -3.0272803343430903,
+      1,
+      0
+    ],
+    [
+      "actual",
+      400,
+      "N",
+      8.35108188706186,
+      6.112215999072623,
+      2.2388658879892356,
+      3,
+      0
+    ],
+    [
+      "actual",
+      400,
+      "S",
+      8.35108188706186,
+      24.27922847474707,
+      -15.92814658768521,
+      2,
+      0
+    ],
+    [
+      "actual",
+      400,
+      "W",
+      8.35108188706186,
+      9.698972102262253,
+      -1.3478902152003958,
+      2,
+      0
+    ],
+    [
+      "nominal",
+      25,
+      "E",
+      13.339137515095166,
+      13.289186471797073,
+      0.049951043298093634,
+      2,
+      4
+    ],
+    [
+      "nominal",
+      25,
+      "N",
+      13.339137515095166,
+      13.96126163859347,
+      -0.6221241234983035,
+      2,
+      4
+    ],
+    [
+      "nominal",
+      25,
+      "S",
+      13.339137515095166,
+      21.48926847522827,
+      -8.1501309601331,
+      1,
+      4
+    ],
+    [
+      "nominal",
+      25,
+      "W",
+      13.339137515095166,
+      15.518768748528686,
+      -2.179631233433519,
+      0,
+      4
+    ],
+    [
+      "nominal",
+      100,
+      "E",
+      9.137401302032403,
+      10.81943451280814,
+      -1.6820332107757379,
+      1,
+      2
+    ],
+    [
+      "nominal",
+      100,
+      "N",
+      9.137401302032403,
+      7.8090981994881945,
+      1.3283031025442078,
+      3,
+      2
+    ],
+    [
+      "nominal",
+      100,
+      "S",
+      9.137401302032403,
+      30.312402415820646,
+      -21.17500111378824,
+      2,
+      2
+    ],
+    [
+      "nominal",
+      100,
+      "W",
+      9.137401302032403,
+      10.853930287417887,
+      -1.7165289853854824,
+      2,
+      2
+    ],
+    [
+      "nominal",
+      400,
+      "E",
+      8.35108188706186,
+      11.378362221404949,
+      -3.0272803343430903,
+      1,
+      0
+    ],
+    [
+      "nominal",
+      400,
+      "N",
+      8.35108188706186,
+      6.112215999072623,
+      2.2388658879892356,
+      3,
+      0
+    ],
+    [
+      "nominal",
+      400,
+      "S",
+      8.35108188706186,
+      24.27922847474707,
+      -15.92814658768521,
+      2,
+      0
+    ],
+    [
+      "nominal",
+      400,
+      "W",
+      8.35108188706186,
+      9.698972102262253,
+      -1.3478902152003958,
+      2,
+      0
+    ]
+  ],
+  "speed_summary": [
+    {
+      "mode": "actual",
+      "speed": 25,
+      "calendar_mse": 11.77042938838833,
+      "local_mse": 12.81104499951082,
+      "combined_mse": 15.39225664700895,
+      "remote_gain": -2.5812116474981286,
+      "center_remote_gain": -4.504190055230906,
+      "improved_rows": 6,
+      "pretarget_years": 4,
+      "planned_arrival_by_target_years": 0
+    },
+    {
+      "mode": "actual",
+      "speed": 100,
+      "calendar_mse": 11.77042938838833,
+      "local_mse": 9.137401302032403,
+      "combined_mse": 14.948716353883716,
+      "remote_gain": -5.811315051851314,
+      "center_remote_gain": -11.758293920991147,
+      "improved_rows": 8,
+      "pretarget_years": 2,
+      "planned_arrival_by_target_years": 0
+    },
+    {
+      "mode": "actual",
+      "speed": 400,
+      "calendar_mse": 11.77042938838833,
+      "local_mse": 8.35108188706186,
+      "combined_mse": 12.867194699371725,
+      "remote_gain": -4.516112812309865,
+      "center_remote_gain": -8.037895789919936,
+      "improved_rows": 8,
+      "pretarget_years": 0,
+      "planned_arrival_by_target_years": 0
+    },
+    {
+      "mode": "nominal",
+      "speed": 25,
+      "calendar_mse": 11.77042938838833,
+      "local_mse": 13.339137515095166,
+      "combined_mse": 16.064621333536873,
+      "remote_gain": -2.725483818441707,
+      "center_remote_gain": -4.329105017508566,
+      "improved_rows": 5,
+      "pretarget_years": 4,
+      "planned_arrival_by_target_years": 0
+    },
+    {
+      "mode": "nominal",
+      "speed": 100,
+      "calendar_mse": 11.77042938838833,
+      "local_mse": 9.137401302032403,
+      "combined_mse": 14.948716353883716,
+      "remote_gain": -5.811315051851314,
+      "center_remote_gain": -11.758293920991147,
+      "improved_rows": 8,
+      "pretarget_years": 2,
+      "planned_arrival_by_target_years": 0
+    },
+    {
+      "mode": "nominal",
+      "speed": 400,
+      "calendar_mse": 11.77042938838833,
+      "local_mse": 8.35108188706186,
+      "combined_mse": 12.867194699371725,
+      "remote_gain": -4.516112812309865,
+      "center_remote_gain": -8.037895789919936,
+      "improved_rows": 8,
+      "pretarget_years": 0,
+      "planned_arrival_by_target_years": 0
+    }
+  ],
+  "nominal_25_year_mean_gains": [
+    -1.7439834329825352,
+    -8.018303934861203,
+    -2.578365955493091,
+    1.4387180495700012
+  ],
+  "admitted_main_rows": 0,
+  "notes": "Same target, forecast implementation, evaluation support and thresholds as Macro06; public native hourly archive (Open-Meteo distribution of ERA5-Land), not Earth Engine equivalence. No broad inference or causal claim. Four temporal evaluation units and one target. Year-average remote gain negative in all 3 speed conditions and both deadline modes, less negative than center-only on the same sample. 25 km/day pretarget in all four years; climatology-based planned arrival after observed green-up in all four years at all speeds. 100/400 positive north contrasts not promoted. No significance test. Raw extraction workflow success except earlier documented bool-property error and annual 2022 missing object; documented chunk completion validated. All original eight artifact hashes pinned in support receipt. Local full validator and tables created; code and aggregate results to be preserved without raw hourly arrays in repository. Main unchanged."
+}
