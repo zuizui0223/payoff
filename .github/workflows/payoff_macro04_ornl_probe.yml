@@ -1,0 +1,71 @@
+name: PAYOFF Macro04 official ORNL point probe
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    branches:
+      - analysis/payoff-b-original-macro-grid-20261202
+    paths:
+      - '.github/workflows/payoff_macro04_ornl_probe.yml'
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Fetch official public product metadata and one fixed pixel
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import urllib.request, urllib.parse, urllib.error, hashlib, json, pathlib
+          base='https://modis.ornl.gov/rst/api/v1/'
+          root=pathlib.Path('macro04_receipt');root.mkdir()
+          # Fixed in Macro03 before any environmental outcome: first pilot target.
+          coord={'latitude':'42.518460846','longitude':'0.518208391'}
+          # This is a native MODIS center-pixel transport probe, NOT the 100-km EPSG6933 cell mean.
+          # Use declared public API and at most five GETs, no credentials or retries.
+          report={'status':'POINT_TRANSPORT_ONLY','cell_id':'x+000_y+049','coordinates':coord,'requests':[],'environment_rows_admitted_to_macro01':0}
+          def get(name,path,params=None):
+              url=base+path+('?' + urllib.parse.urlencode(params) if params else '')
+              entry={'name':name,'url':url}
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(url,headers={'Accept':'application/json','User-Agent':'PAYOFF-academic-source-probe/1.0'}),timeout=25) as f:
+                      entry['status']=f.status; entry['final_url']=f.geturl()
+                      b=f.read(2_000_001)
+                      if len(b)>2_000_000: raise ValueError('response exceeds bound')
+                  entry['bytes']=len(b);entry['sha256']=hashlib.sha256(b).hexdigest()
+                  (root/(name+'.json')).write_bytes(b)
+                  x=json.loads(b)
+                  if not isinstance(x,dict): raise ValueError('unexpected JSON root')
+                  entry['keys']=sorted(x.keys()); entry['result']='JSON_RECEIVED'
+              except Exception as e:
+                  entry['result']='HOLD'
+                  entry['error']=type(e).__name__
+                  if isinstance(e,urllib.error.HTTPError):entry['http_error']=e.code
+                  x=None
+              report['requests'].append(entry)
+              return x
+          def subset(product,year,name):
+              return get(name,product+'/subset',{**coord,'startDate':f'A{year}001','endDate':f'A{year}001','kmAboveBelow':0,'kmLeftRight':0})
+          for product,year,name in [('MCD12Q2',2017,'phenology'),('MCD12Q1',2001,'landcover')]:
+              meta=get(name+'_bands',product+'/bands')
+              data=subset(product,year,name)
+              if data is None: continue
+              rec=data.get('subset',[])
+              rows=[]
+              for x in rec if isinstance(rec,list) else []:
+                  if not isinstance(x,dict): continue
+                  v=x.get('data');band=x.get('band')
+                  if isinstance(band,str) and isinstance(v,list) and len(v)==1 and isinstance(v[0],(int,float)):
+                      rows.append({'band':band,'modis_date':x.get('modis_date'),'calendar_date':x.get('calendar_date'),'tile':x.get('tile'),'proc_date':x.get('proc_date'),'value':v[0]})
+              report[name]={'nrows':data.get('nrows'),'ncols':data.get('ncols'),'cellsize':data.get('cellsize'),'product':data.get('product'),'subset_records':len(rec),'single_pixel_records':rows,'source_version':'UNVERIFIED_UNLESS_EXPLICIT_METADATA'}
+          (root/'receipt.json').write_text(json.dumps(report,indent=2)+'\n')
+          print('MACRO04_RECEIPT='+json.dumps(report,sort_keys=True,ensure_ascii=True))
+          PY
+      - name: Preserve bounded public responses and receipt
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: macro04-ornl-probe
+          path: macro04_receipt/
+          retention-days: 14
