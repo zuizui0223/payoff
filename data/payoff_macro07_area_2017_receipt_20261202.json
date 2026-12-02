@@ -1,0 +1,97 @@
+{
+  "status": "PUBLIC_BULK_AREA_PILOT_AGREEMENT_PASS",
+  "design_commit": "295904049ade842f579a60ba70ec31684ac51546",
+  "source_run": 46880774983,
+  "source_artifact": 15600794324,
+  "source_sha256": "c71bd31bedcec2723c641a1a77b7346ead21e43617fd1d21e300ce0600ce1d35",
+  "prior_api_sha256": "fca6e24ebc65c3e844dabdaf82f9419e51232c1b0165ee846ce894ceeedbe886",
+  "source_object": "https://openmeteo.s3.amazonaws.com/data/copernicus_era5_land/temperature_2m/year_2017.om",
+  "source_bytes": 9522974944,
+  "etag": "7606d27739e3da7e22ec3f8dc9275e07-1136",
+  "source_shape": [
+    1801,
+    3600,
+    8760
+  ],
+  "chunks": [
+    1,
+    6,
+    504
+  ],
+  "range_requests": 99,
+  "range_bytes": 6426848,
+  "unique_native_points": 500,
+  "sample_points": 505,
+  "hourly_finite": 2032992,
+  "hourly_expected": 2193720,
+  "daily_finite": 84708,
+  "daily_expected": 91405,
+  "prior_coordinate_match": [
+    105,
+    105
+  ],
+  "prior_compare": [
+    {
+      "group": "target_100_area_samples",
+      "n": 18100,
+      "mask_discordance": 0,
+      "mean_abs_c": 0.025069175937250738,
+      "max_abs_c": 0.05000025232632943,
+      "within_prespecified_tolerance": 18100
+    },
+    {
+      "group": "five_centers",
+      "n": 905,
+      "mask_discordance": 0,
+      "mean_abs_c": 0.024905620252003435,
+      "max_abs_c": 0.05000009139378836,
+      "within_prespecified_tolerance": 905
+    }
+  ],
+  "areas": [
+    [
+      "target",
+      181,
+      100,
+      7.3286955569898655,
+      5.711602207139464
+    ],
+    [
+      "N",
+      181,
+      100,
+      12.794031652453317,
+      12.757147789669512
+    ],
+    [
+      "E",
+      181,
+      63,
+      11.933181324379134,
+      13.128234349294956
+    ],
+    [
+      "S",
+      181,
+      100,
+      10.603576771480249,
+      7.619175873455825
+    ],
+    [
+      "W",
+      181,
+      100,
+      9.840293162781695,
+      10.965481126456288
+    ]
+  ],
+  "area_fields": [
+    "direction",
+    "daily_means",
+    "valid_samples_per_day",
+    "mean_area_c",
+    "mean_center_c"
+  ],
+  "admitted_main_rows": 0,
+  "notes": "Original public bulk distribution, complete hourly daily aggregation; local archive hash, source output hashes, all point mappings, independent daily/area recomputation and prior API 19005-value cross-check passed. First attempt failed due to is_array bool API; corrected commit 0648c8a7625cc5740c232db18e13494e9b4ebce1 then success. Same-provider validation only, not independent source ECMWF/EE equivalence. East missing native ocean samples remain missing. Main area study unchanged. No forecast scored."
+}
