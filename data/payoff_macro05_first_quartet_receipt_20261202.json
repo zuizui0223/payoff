@@ -1,0 +1,115 @@
+{
+  "status": "NATIVE_AND_PUBLIC_API_PILOT_ONLY",
+  "date": "2026-12-02",
+  "design_commit": "e634d40d3ffbd3ce1efc4c3837480be356013105",
+  "acquisition_commit": "f7a937b73f215f4893d54ffe75eb9763fc83148b",
+  "run_id": 46856551756,
+  "artifact_id": 15591826160,
+  "artifact_bytes": 392266,
+  "archive_sha256": "fca6e24ebc65c3e844dabdaf82f9419e51232c1b0165ee846ce894ceeedbe886",
+  "local_result_sha256": "0a87c06cdb136bc8dbd2e5eb442c9afc7930861e7dc1dfe5b7868347f1544789",
+  "validator_sha256": "7146f29bba24379e89d97d7cb3e90f12f53fc6300f723b763521b0e4cbf86a90",
+  "validator_blob": "fd04a72b7b07825b48c898c6de927beb056c2f97",
+  "daily_csv_sha256": "6b9c6a96a5125d73b96b2e017d188691e94958bcee94a06feab96f8413184235",
+  "products": {
+    "MODIS": [
+      "10.5067/MODIS/MCD12Q2.061",
+      "10.5067/MODIS/MCD12Q1.061"
+    ],
+    "transport": "ORNL TESViS, doi:10.3334/ORNLDAAC/1600",
+    "temperature": "Open-Meteo historical API, explicitly models=era5_land, UTC, nearest, elevation=nan; Copernicus ERA5-Land derived daily means; provider precision and mask not independently established"
+  },
+  "requests": {
+    "modis_received": 30,
+    "weather_received": 5,
+    "http_200": 35,
+    "all_member_response_hashes_verified": true
+  },
+  "year": 2017,
+  "band_km": 250,
+  "grid_samples_per_cell": 40000,
+  "cells": [
+    {
+      "id": "x+000_y+049",
+      "direction": "target",
+      "source": "Macro04",
+      "natural_fraction": 0.945875,
+      "valid_fraction": 0.602378749834809,
+      "H_doy": 77.2258786363038,
+      "eligible": true
+    },
+    {
+      "id": "x-001_y+051",
+      "direction": "N",
+      "natural_fraction": 0.80245,
+      "valid_fraction": 0.8871580783849461,
+      "H_doy": 90.64043404972608,
+      "eligible": true,
+      "witness_matches": 5
+    },
+    {
+      "id": "x+003_y+050",
+      "direction": "E",
+      "natural_fraction": 0.603875,
+      "valid_fraction": 0.6903746636307183,
+      "H_doy": 68.73668745502519,
+      "eligible": true,
+      "witness_matches": 5
+    },
+    {
+      "id": "x-001_y+047",
+      "direction": "S",
+      "natural_fraction": 0.968525,
+      "valid_fraction": 0.213339872486513,
+      "H_doy": null,
+      "eligible": false,
+      "witness_matches": 10,
+      "witness_tiles": [
+        "h17v04",
+        "h17v05"
+      ]
+    },
+    {
+      "id": "x-003_y+049",
+      "direction": "W",
+      "natural_fraction": 0.7134,
+      "valid_fraction": 0.7608985141575554,
+      "H_doy": 73.32832865103855,
+      "eligible": true,
+      "witness_matches": 5
+    }
+  ],
+  "new_point_area_matches": 25,
+  "weather": {
+    "points_target": 100,
+    "days": 181,
+    "finite_target_values": 18100,
+    "unique_served_target_points": 100,
+    "all_target_within_nearest_half_grid": true,
+    "center_points": 5,
+    "finite_center_values": 905,
+    "target_mean_c": 7.329270718232044,
+    "center_mean_c": 5.713259668508288,
+    "target_minus_center_c": 1.616011049723756,
+    "monthly_target_mean_c": [
+      -1.1869032258064516,
+      2.4938571428571428,
+      5.187741935483871,
+      7.519266666666666,
+      12.271483870967742,
+      17.558333333333334
+    ],
+    "minimum_daily_c": -7.989000000000004,
+    "maximum_daily_c": 22.093000000000007,
+    "source_centers_mean_c": {
+      "N": 12.758011049723759,
+      "E": 13.12707182320442,
+      "S": 7.620441988950276,
+      "W": 10.966298342541435
+    }
+  },
+  "attribution": "Contains modified Copernicus Climate Change Service Information [2017]; provided via Open-Meteo. Neither the European Commission nor ECMWF is responsible for any use that may be made of the Copernicus Information or Data it contains.",
+  "admitted_frozen_main_rows": 0,
+  "forecast_scores": 0,
+  "notes": "Source acquisition workflow success and local validation completed. All five rectangles covered all 40,000 fixed samples (target reused), but only four target values pass original vegetation QC; south remains eligible for remote-temperature use only if temperature support passes. Point witnesses cover two tile IDs for southern source, do not verify every mosaic granule independently. 100 target weather API values/day are complete, not proof of native ERA5-Land land mask or same unrounded Earth Engine aggregation. Only centers at directional sources; no full comparable quartet temperature series. No 156-cell/full-period environmental coverage, no new ecological mechanism result. No main merge."
+}
