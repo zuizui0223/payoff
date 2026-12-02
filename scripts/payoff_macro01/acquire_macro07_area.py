@@ -80,7 +80,7 @@ def read_year(year,pts,out):
     for p in pts:indices[p['y']].add(p['x'])
     values={}
     with OmFileReader.from_fsspec(fs,url) as reader:
-        need(reader.is_array(),'root not an array')
+        flag=reader.is_array;need(flag() if callable(flag) else flag,'root not an array')
         shape=tuple(reader.shape);chunks=tuple(reader.chunks)
         need(shape in ((NY,NX,nt),(NX*NY,nt)),'unknown array shape '+str(shape))
         print('ARRAY',shape,chunks,str(reader.dtype),reader.scale_factor,reader.add_offset,flush=True)
