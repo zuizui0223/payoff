@@ -1,0 +1,27 @@
+name: PAYOFF Macro05 first quartet original source acquisition
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    branches:
+      - analysis/payoff-b-macro04-native-result-20261202
+    paths:
+      - '.github/workflows/payoff_macro05_quartet.yml'
+      - 'scripts/payoff_macro01/acquire_macro05_quartet.py'
+      - 'data/payoff_macro05_first_quartet_design_20261202.json'
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 scripts/payoff_macro01/acquire_macro05_quartet.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: macro05-quartet-original
+          path: macro05_raw/
+          retention-days: 14
