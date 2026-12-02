@@ -1,0 +1,77 @@
+name: PAYOFF Macro04 expanded native MODIS full-cell acquisition
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    branches:
+      - analysis/payoff-b-macro04-public-source-probe-20261202
+    paths:
+      - '.github/workflows/payoff_macro04_ornl_fullcell.yml'
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Acquire one bounded MODIS native subset for exact 100-km pilot grid
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import urllib.request, urllib.parse, urllib.error, hashlib, json, pathlib, csv, re
+          root=pathlib.Path('macro04_area');root.mkdir()
+          base='https://modis.ornl.gov/rst/api/v1/'
+          coord={'latitude':'42.518461392','longitude':'0.518208391'}
+          report={'status':'NATIVE_AREA_TRANSPORT_ONLY','cell_id':'x+000_y+049','coordinates':coord,'extent_km_halfwidth':[50,65],'requests':[],'native_bands':{},'version_witness':{},'admitted_macro_rows':0}
+          def get(name,product,year,band=None,area=False,csv_mode=False):
+              params={**coord,'startDate':f'A{year}001','endDate':f'A{year}001','kmAboveBelow':65 if area else 0,'kmLeftRight':50 if area else 0}
+              if band: params['band']=band
+              url=base+product+'/subset?'+urllib.parse.urlencode(params)
+              entry={'name':name,'url':url,'accept':'text/csv' if csv_mode else 'application/json'}
+              try:
+                  req=urllib.request.Request(url,headers={'Accept':entry['accept'],'User-Agent':'PAYOFF-academic-source-probe/1.0'})
+                  with urllib.request.urlopen(req,timeout=70) as f:
+                      entry['status']=f.status
+                      b=f.read(12_000_001)
+                      if len(b)>12_000_000: raise ValueError('response exceeds bound')
+                  entry['bytes']=len(b);entry['sha256']=hashlib.sha256(b).hexdigest()
+                  (root/(name+('.csv' if csv_mode else '.json'))).write_bytes(b)
+                  entry['result']='RECEIVED'
+              except Exception as e:
+                  entry['result']='HOLD';entry['error']=type(e).__name__
+                  if isinstance(e,urllib.error.HTTPError):entry['http_error']=e.code
+                  b=None
+              report['requests'].append(entry)
+              return b
+          # CSV transport may expose the original collection number in the granule-like first field.
+          # Do not infer version from production date.
+          for product,year,name in [('MCD12Q2',2017,'phenology'),('MCD12Q1',2001,'landcover')]:
+              b=get(name+'_version_point',product,year,csv_mode=True)
+              if b:
+                  first=[r[0] for r in csv.reader(b.decode('utf-8-sig').splitlines()) if r]
+                  versions=sorted(set(m.group(1) for s in first for m in [re.search(r'\b'+product+r'\.A\d{7}\.h\d{2}v\d{2}\.(\d{3})\.',s)] if m))
+                  report['version_witness'][name]={'version_codes':versions,'first_fields':first[:4]}
+          # One 100-km equal-area cell. A native rectangle covers its 40,000 projected 500m
+          # sample centers; downstream verifies exact coverage and reprojection. These are not
+          # the final frozen EE aggregates until independently reconciled.
+          items=[('lc','MCD12Q1',2001,'LC_Type1'),('greenup','MCD12Q2',2017,'Greenup.Num_Modes_01'),('cycles','MCD12Q2',2017,'NumCycles'),('overall','MCD12Q2',2017,'QA_Overall.Num_Modes_01'),('detailed','MCD12Q2',2017,'QA_Detailed.Num_Modes_01')]
+          for name,product,year,band in items:
+              b=get(name,product,year,band,area=True)
+              if b is None: continue
+              try:
+                  x=json.loads(b); rows=x['subset']; assert len(rows)==1 and rows[0]['band']==band
+                  n,m=int(x['nrows']),int(x['ncols']); assert n>0 and m>0 and n*m==len(rows[0]['data'])
+                  assert rows[0]['modis_date']==f'A{year}001'
+                  report['native_bands'][name]={'band':band,'nrows':n,'ncols':m,'xllcorner':x['xllcorner'],'yllcorner':x['yllcorner'],'cellsize':x['cellsize'],'modis_date':rows[0]['modis_date'],'tile':rows[0]['tile'],'proc_date':rows[0]['proc_date'],'data_count':n*m}
+              except Exception as e:
+                  report['native_bands'][name]={'status':'HOLD_UNEXPECTED_SCHEMA','error':type(e).__name__}
+                  break
+          (root/'receipt.json').write_text(json.dumps(report,indent=2)+'\n')
+          print('MACRO04_AREA_RECEIPT='+json.dumps(report,sort_keys=True,ensure_ascii=True))
+          PY
+      - name: Preserve native source files and checksum receipt
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: macro04-ornl-fullcell
+          path: macro04_area/
+          retention-days: 14
