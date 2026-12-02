@@ -1,0 +1,57 @@
+{
+  "status": "CENTER_ONLY_SUPPORT_NO_SCORES",
+  "archive_sha256": "8c1e2a5c95abcec9617fccf0a6930705e78e90a9578a1e7f147b77ae1ceac711",
+  "artifact_id": 15601037069,
+  "run_id": 46877698176,
+  "validator_sha256": "49bed7666004506c12fe62f15dbd08776051fc84b9376c79075b580d7e1cbfb9",
+  "forecast_sha256": "f5c1b8394c608e919fb719b2f1e915d5bdb9935ba3706a361e202f5a5a049717",
+  "support_digest": "563becbdabaac4ce0823512ec3700e4ba42cab40d958a530d27d79e3e627f917",
+  "support_json_sha256": "afc3109896615e23c26766817bb83a138835ba0a40162bbfc27d5cf82876cb12",
+  "normalized_sha256": {
+    "target": "9a72935ecec68c01c5d3f6a5cb1f07fc4f85ebb246d6495d18841214b4ad6de6",
+    "centers": "af44073c72754cc7938b6f82bc577c0e5f334d6260b0be79264ee379497b7f94"
+  },
+  "requests": {
+    "modis": 17,
+    "weather": 24,
+    "received": 41
+  },
+  "target_reconstructed": 24,
+  "target_eligible": 20,
+  "excluded_target_years": [
+    2001,
+    2002,
+    2005,
+    2006
+  ],
+  "weather_finite": 21750,
+  "weather_expected": 21750,
+  "eval_years": [
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "train_year_counts": [
+    15,
+    16,
+    17,
+    18
+  ],
+  "last_train_years": [
+    2019,
+    2020,
+    2021,
+    2022
+  ],
+  "earlier_evaluation_years_hold": [
+    2017,
+    2018,
+    2019,
+    2020
+  ],
+  "corner_eligibility_stable": true,
+  "max_corner_H_range_days": 0.009297238173360256,
+  "admitted_main_rows": 0,
+  "notes": "Exact raw ZIP and response hashes checked; 2017 native band arrays, LC, target H and five center daily series agree with earlier source receipts. Actual and nominal support match 4 years. No outcomes scored before this support commit. Center-only feasibility pilot, not main area prediction."
+}
