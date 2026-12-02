@@ -1,0 +1,108 @@
+{
+  "status": "ONE_CELL_YEAR_NATIVE_MODIS_DIAGNOSTIC",
+  "source": "ORNL DAAC TESViS",
+  "source_doi": [
+    "10.5067/MODIS/MCD12Q2.061",
+    "10.5067/MODIS/MCD12Q1.061"
+  ],
+  "source_version_witness": {
+    "MCD12Q2": {
+      "tile": "h18v04",
+      "proc": "2022114220006",
+      "collection": "061"
+    },
+    "MCD12Q1": {
+      "tile": "h18v04",
+      "proc": "2022146083445",
+      "collection": "061"
+    }
+  },
+  "cell_id": "x+000_y+049",
+  "year": 2017,
+  "center_lat": 42.518461392,
+  "center_lon": 0.518208391,
+  "grid_sha256": "1406cd6925cef1dc5a6419fc450903026508ffeaf4fe937f877d264f0c406686",
+  "archives": [
+    {
+      "role": "point",
+      "run": 46854345557,
+      "artifact": 15590650973,
+      "sha256": "3997f9f814fed33e48175b0dff3e42d240b571b14c9bb97ae9cdba9c377ff5e8"
+    },
+    {
+      "role": "partial",
+      "run": 46854680696,
+      "artifact": 15590324833,
+      "sha256": "43385f7b79a67857e0dc335cea8b2a9a6df8a4bfedfb13df16df86965663e164"
+    },
+    {
+      "role": "full",
+      "run": 46854929604,
+      "artifact": 15589304773,
+      "sha256": "1f7fc7bba3cddbe6d1660721469de645259ada3c8b8355333c057076516bbedb"
+    }
+  ],
+  "point": {
+    "raw_greenup": 17246,
+    "greenup_date": "2017-03-21",
+    "greenup_doy": 80,
+    "landcover_class": 8,
+    "cycles": 1,
+    "qa_overall": 0,
+    "qa_greenup": 0
+  },
+  "native_shapes": {
+    "partial": [
+      463.29,
+      4672045.47,
+      463.312716528,
+      241,
+      181
+    ],
+    "full": [
+      -4169.78,
+      4667412.31,
+      463.312716528,
+      261,
+      201
+    ]
+  },
+  "origin_residual_m": [
+    -0.05716528000084509,
+    0.032834720148457563
+  ],
+  "overlap_values_compared": 218105,
+  "overlap_values_matching": 218105,
+  "partial": {
+    "covered": 37535,
+    "total": 40000
+  },
+  "full": {
+    "covered": 40000,
+    "total": 40000,
+    "classified": 40000,
+    "natural": 37835,
+    "valid": 22791,
+    "best": 20856,
+    "natural_fraction": 0.945875,
+    "valid_fraction": 0.602378749834809,
+    "H_doy": 77.2258786363038,
+    "lc_area_m2": 10000000000,
+    "natural_area_m2": 9458750000,
+    "valid_area_m2": 5697750000,
+    "greenup_day_area": 440013750000,
+    "best_area_m2": 5214000000,
+    "target_eligible": true,
+    "corner_sensitivity_m": 0.1,
+    "H_range_including_unperturbed": [
+      77.2258786363038,
+      77.22957437472576
+    ],
+    "samples_within_0_10m_boundary": 18
+  },
+  "full_local_result_sha256": "10b66eca9891c38cdbd978b2aa6a0ad716e688ead3fc12639f8f7ffb3bf50093",
+  "local_script_sha256": "aa690c40d4938974ef199aa11c4ff9aa594b30eac845949cb82efa8b021e73ee",
+  "climate_rows_acquired": 0,
+  "environment_rows_admitted_to_frozen_main": 0,
+  "notes": "All three artifact archive digests and member hashes verified locally. Source CSV point granule-like identifiers give Collection 061 and agree in tile and production date with native area JSON. Native point/area and full overlap confirmed. Local nearest-neighbor regrid, not authenticated Earth Engine equivalence. One cell-year only; no forecast or ecological claim. Origin tolerance adjusted based on measured geometry discrepancy and independently exact overlap; sensitivity recorded. No paper reanalysis."
+}
