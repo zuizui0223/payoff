@@ -1,0 +1,90 @@
+{
+  "status": "GEOMETRY_AND_SOFTWARE_ONLY",
+  "real_environment_rows": 0,
+  "geometry_pairs_complete": 45800,
+  "target_band_quartets": 11450,
+  "maximum_target_band_years": 91600,
+  "maximum_direction_speed_mode_rows": 2198400,
+  "deadline_diagnostics": [
+    {
+      "speed_km_day": 25,
+      "band_km": 250,
+      "n_pairs": 13584,
+      "different": 7974,
+      "min_delta_days": -1,
+      "max_delta_days": 2
+    },
+    {
+      "speed_km_day": 25,
+      "band_km": 500,
+      "n_pairs": 17316,
+      "different": 9157,
+      "min_delta_days": -2,
+      "max_delta_days": 3
+    },
+    {
+      "speed_km_day": 25,
+      "band_km": 1000,
+      "n_pairs": 14900,
+      "different": 6560,
+      "min_delta_days": -5,
+      "max_delta_days": 6
+    },
+    {
+      "speed_km_day": 100,
+      "band_km": 250,
+      "n_pairs": 13584,
+      "different": 0,
+      "min_delta_days": 0,
+      "max_delta_days": 0
+    },
+    {
+      "speed_km_day": 100,
+      "band_km": 500,
+      "n_pairs": 17316,
+      "different": 8988,
+      "min_delta_days": 0,
+      "max_delta_days": 1
+    },
+    {
+      "speed_km_day": 100,
+      "band_km": 1000,
+      "n_pairs": 14900,
+      "different": 6441,
+      "min_delta_days": -1,
+      "max_delta_days": 2
+    },
+    {
+      "speed_km_day": 400,
+      "band_km": 250,
+      "n_pairs": 13584,
+      "different": 0,
+      "min_delta_days": 0,
+      "max_delta_days": 0
+    },
+    {
+      "speed_km_day": 400,
+      "band_km": 500,
+      "n_pairs": 17316,
+      "different": 0,
+      "min_delta_days": 0,
+      "max_delta_days": 0
+    },
+    {
+      "speed_km_day": 400,
+      "band_km": 1000,
+      "n_pairs": 14900,
+      "different": 0,
+      "min_delta_days": 0,
+      "max_delta_days": 0
+    }
+  ],
+  "tests": {
+    "self_test": "PASS",
+    "streamed_fixture": "PASS; 192 prediction rows; 8 matched target-band-years; support digests equal"
+  },
+  "forecast_script_sha256": "f5c1b8394c608e919fb719b2f1e915d5bdb9935ba3706a361e202f5a5a049717",
+  "forecast_script_git_blob": "01e3f9f95d1b253dfe48ba05a7ee52f899676c67",
+  "source_blocker": "DNS lookup failed for Earth Engine/NASA/Copernicus; ee absent and no authorized project credentials; no matching export files found in connected Drive.",
+  "scope": "no observed vegetation or weather values, no environmental or ecological forecast results; no CI, no authenticated EE remote test"
+}
