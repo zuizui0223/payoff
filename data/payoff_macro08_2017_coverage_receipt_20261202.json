@@ -1,0 +1,279 @@
+{
+  "status": "TWELVE_REGION_2017_COVERAGE_ONLY",
+  "date": "2026-12-02",
+  "design_commit": "756d6690430243b9d544d0995d6fb18114cb0ce4",
+  "geometry_commit": "0e2c3ed13365af3f2fa866e8dfc1ba48c77b901a",
+  "design_sha256": "b055fe56669546e01241025c892d302cbf44697bfe9fbe09f554c50afbec5d9e",
+  "design_blob": "3943a9d6632dc5bd3c210cc2ea30f2ff08d51939",
+  "design_locally_regenerated_exact": true,
+  "run_id": 46893832274,
+  "pr": 439,
+  "artifacts": [
+    {
+      "file": "macro08-climate-2017.zip",
+      "id": 15611405967,
+      "bytes": 48774196,
+      "sha256": "56c6060e07bf5ef913d629693480f1c394d48582bf9c00673ad37c5bb1032718"
+    },
+    {
+      "file": "macro08-modis-0.zip",
+      "id": 15611536032,
+      "bytes": 446901,
+      "sha256": "cdcad62671342ed4f37ba8347ce44b20e7a094a971228146130379315010e680"
+    },
+    {
+      "file": "macro08-modis-1.zip",
+      "id": 15611037291,
+      "bytes": 741445,
+      "sha256": "96d0effe52b713e3e38e32495f36242419a89ac1de6647b1b2b7e99651c1923f"
+    },
+    {
+      "file": "macro08-modis-2.zip",
+      "id": 15610687691,
+      "bytes": 553327,
+      "sha256": "c578f21210513ee865d9a7f0c27d6b12533e0bfae2a96270fabf5e01b070ae72"
+    }
+  ],
+  "modis": {
+    "target_count": 12,
+    "new_targets": 11,
+    "reused": 1,
+    "complete_target_reconstructions": 12,
+    "total_fixed_samples": 480000,
+    "planned_strips": 22,
+    "new_strips": 21,
+    "http_requests": 157,
+    "http_200": 157,
+    "source_bytes": 28627728,
+    "new_witness_value_matches": 130,
+    "baseline_eligible": 9,
+    "eligible_2017": 6,
+    "fixed_land_cover_ineligible": 3,
+    "additional_2017_QA_ineligible": 3,
+    "targets": [
+      {
+        "cell_id": "x+000_y+049",
+        "source": "REUSED_MACRO04",
+        "samples": 40000,
+        "natural": 37835,
+        "valid": 22791,
+        "best": 20856,
+        "natural_fraction": 0.945875,
+        "valid_fraction": 0.602378749834809,
+        "H_doy": 77.2258786363038,
+        "witness_values": null,
+        "status": "2017_ELIGIBLE"
+      },
+      {
+        "cell_id": "x+029_y+054",
+        "source": "NEW_2017_NATIVE_SUBSETS",
+        "samples": 40000,
+        "natural": 1438,
+        "valid": 1388,
+        "best": 1379,
+        "natural_fraction": 0.03595,
+        "valid_fraction": 0.9652294853963839,
+        "H_doy": null,
+        "witness_values": 10,
+        "status": "FIXED_LAND_COVER_INELIGIBLE"
+      },
+      {
+        "cell_id": "x+052_y+053",
+        "source": "NEW_2017_NATIVE_SUBSETS",
+        "samples": 40000,
+        "natural": 36291,
+        "valid": 1706,
+        "best": 563,
+        "natural_fraction": 0.907275,
+        "valid_fraction": 0.04700890027830592,
+        "H_doy": null,
+        "witness_values": 5,
+        "status": "2017_QA_INELIGIBLE"
+      },
+      {
+        "cell_id": "x+066_y+045",
+        "source": "NEW_2017_NATIVE_SUBSETS",
+        "samples": 40000,
+        "natural": 34306,
+        "valid": 24267,
+        "best": 18439,
+        "natural_fraction": 0.85765,
+        "valid_fraction": 0.7073689733574302,
+        "H_doy": 74.72773725635636,
+        "witness_values": 5,
+        "status": "2017_ELIGIBLE"
+      },
+      {
+        "cell_id": "x+079_y+047",
+        "source": "NEW_2017_NATIVE_SUBSETS",
+        "samples": 40000,
+        "natural": 2383,
+        "valid": 1173,
+        "best": 1173,
+        "natural_fraction": 0.059575,
+        "valid_fraction": 0.4922366764582459,
+        "H_doy": null,
+        "witness_values": 15,
+        "status": "FIXED_LAND_COVER_INELIGIBLE"
+      },
+      {
+        "cell_id": "x+092_y+050",
+        "source": "NEW_2017_NATIVE_SUBSETS",
+        "samples": 40000,
+        "natural": 10,
+        "valid": 0,
+        "best": 0,
+        "natural_fraction": 0.00025,
+        "valid_fraction": 0,
+        "H_doy": null,
+        "witness_values": 15,
+        "status": "FIXED_LAND_COVER_INELIGIBLE"
+      },
+      {
+        "cell_id": "x+105_y+053",
+        "source": "NEW_2017_NATIVE_SUBSETS",
+        "samples": 40000,
+        "natural": 39940,
+        "valid": 20158,
+        "best": 19900,
+        "natural_fraction": 0.9985,
+        "valid_fraction": 0.5047070605908863,
+        "H_doy": 157.28222045837882,
+        "witness_values": 10,
+        "status": "2017_ELIGIBLE"
+      },
+      {
+        "cell_id": "x+120_y+052",
+        "source": "NEW_2017_NATIVE_SUBSETS",
+        "samples": 40000,
+        "natural": 25862,
+        "valid": 23081,
+        "best": 23039,
+        "natural_fraction": 0.64655,
+        "valid_fraction": 0.8924677132472353,
+        "H_doy": 145.13417962826568,
+        "witness_values": 10,
+        "status": "2017_ELIGIBLE"
+      },
+      {
+        "cell_id": "x-074_y+056",
+        "source": "NEW_2017_NATIVE_SUBSETS",
+        "samples": 40000,
+        "natural": 38185,
+        "valid": 22902,
+        "best": 6328,
+        "natural_fraction": 0.954625,
+        "valid_fraction": 0.5997643053555061,
+        "H_doy": 132.86595057200245,
+        "witness_values": 15,
+        "status": "2017_ELIGIBLE"
+      },
+      {
+        "cell_id": "x-089_y+056",
+        "source": "NEW_2017_NATIVE_SUBSETS",
+        "samples": 40000,
+        "natural": 37412,
+        "valid": 29605,
+        "best": 18820,
+        "natural_fraction": 0.9353,
+        "valid_fraction": 0.7913236394739656,
+        "H_doy": 121.4946799527107,
+        "witness_values": 15,
+        "status": "2017_ELIGIBLE"
+      },
+      {
+        "cell_id": "x-103_y+049",
+        "source": "NEW_2017_NATIVE_SUBSETS",
+        "samples": 40000,
+        "natural": 39711,
+        "valid": 13228,
+        "best": 10471,
+        "natural_fraction": 0.992775,
+        "valid_fraction": 0.3331066958777165,
+        "H_doy": null,
+        "witness_values": 10,
+        "status": "2017_QA_INELIGIBLE"
+      },
+      {
+        "cell_id": "x-144_y+065",
+        "source": "NEW_2017_NATIVE_SUBSETS",
+        "samples": 40000,
+        "natural": 37287,
+        "valid": 10083,
+        "best": 2690,
+        "natural_fraction": 0.932175,
+        "valid_fraction": 0.270415962667954,
+        "H_doy": null,
+        "witness_values": 20,
+        "status": "2017_QA_INELIGIBLE"
+      }
+    ]
+  },
+  "climate": {
+    "cell_count": 60,
+    "area_sample_points": 6000,
+    "diagnostic_centers": 60,
+    "unique_native_points": 6006,
+    "hourly_finite": 26046624,
+    "hourly_expected": 26324640,
+    "daily_finite": 1085276,
+    "daily_expected": 1096860,
+    "area_days": 10860,
+    "area_valid": 10860,
+    "complete_climate_quartets": 12,
+    "range_requests": 1177,
+    "range_bytes": 77074656,
+    "prior_hourly_values_exact": 2193720,
+    "prior_daily_values_exact": 91405,
+    "sub100_support": [
+      [
+        "x+003_y+050",
+        63
+      ],
+      [
+        "x+028_y+052",
+        81
+      ],
+      [
+        "x-147_y+064",
+        92
+      ]
+    ],
+    "other_cells_support": 100
+  },
+  "local_hashes": {
+    "validator": "26064106a2fa19fd7d3c47b68924bc79b8afdf0e523975e1509e50e0603b3226",
+    "result": "5419f4f975090c7913c19a9c77c72787a9885f2f1189300546f34767a61187f1",
+    "target_csv": "dc1ed53b310db582563c8e9512e4bcd6e8e490763771b23ffee4ea84681546c4",
+    "area_csv": "4e4d3d53c28d9ced7cac27d69bc404b14f5ed9f7a6583faa12df02045be1a915"
+  },
+  "validation_notes": "All four new artifact hashes and CRC checked locally, all 157 responses matched individual hashes; local baseline reconstructed aggregates identical to runner. Local pyproj 3.7.2 vs runner 3.8.0 led to max 8.84e-9 degree coordinate difference; diagnostic tolerance changed from 1e-9 to 1e-7 only with exact native index agreement for all 6000 samples. One ±0.10 m native origin sensitivity endpoint differs across versions by ~0.000777 day at x-089_y+056; main target aggregates and all eligibility identical. Both corner ranges retained in full local result; no ecological threshold modified. Same-source API validation, not Earth Engine equivalence.",
+  "longitudinal_candidate_targets": [
+    "x+000_y+049",
+    "x+052_y+053",
+    "x+066_y+045",
+    "x+105_y+053",
+    "x+120_y+052",
+    "x-074_y+056",
+    "x-089_y+056",
+    "x-103_y+049",
+    "x-144_y+065"
+  ],
+  "excluded_fixed_landcover": [
+    "x+029_y+054",
+    "x+079_y+047",
+    "x+092_y+050"
+  ],
+  "longitudinal_order": [
+    "x+052_y+053",
+    "x+066_y+045",
+    "x+105_y+053",
+    "x+120_y+052",
+    "x-074_y+056",
+    "x-089_y+056",
+    "x-103_y+049",
+    "x-144_y+065"
+  ],
+  "forecast_scores": 0,
+  "main_rows_admitted": 0
+}

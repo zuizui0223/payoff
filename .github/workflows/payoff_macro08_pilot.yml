@@ -1,0 +1,53 @@
+name: PAYOFF Macro08 fixed twelve-region 2017 coverage
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    branches:
+      - analysis/payoff-b-macro07-chunks-20261202
+    paths:
+      - '.github/workflows/payoff_macro08_pilot.yml'
+      - 'scripts/payoff_macro01/acquire_macro08_*.py'
+permissions:
+  contents: read
+jobs:
+  modis:
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        group: [0,1,2]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.5.5 pyproj==3.8.0
+      - run: python scripts/payoff_macro01/acquire_macro08_targets.py --group ${{ matrix.group }} --out macro08_modis
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: macro08-modis-${{ matrix.group }}
+          path: macro08_modis/
+          retention-days: 30
+  climate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install omfiles==1.2.0 numpy==2.5.5 pandas==3.1.2 pyproj==3.8.0 requests==2.34.2
+      - run: python scripts/payoff_macro01/acquire_macro08_climate.py --out macro08_climate
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: macro08-climate-2017
+          path: macro08_climate/
+          retention-days: 30
