@@ -1,0 +1,451 @@
+{
+  "status": "CENTER_ONLY_DESCRIPTIVE_SCORES",
+  "source_pr": 434,
+  "source_run": 46877698176,
+  "artifact": 15601037069,
+  "artifact_sha256": "8c1e2a5c95abcec9617fccf0a6930705e78e90a9578a1e7f147b77ae1ceac711",
+  "design_commit": "65fbd7c9ecb5c904972e66def75a60202ac37ee2",
+  "support_commit": "184da7cdfc737da6a954525e6602852afb327fda",
+  "support_digest": "563becbdabaac4ce0823512ec3700e4ba42cab40d958a530d27d79e3e627f917",
+  "script_blob": "f342efd458f75db53356ba01e98edbbf0e7576f1",
+  "script_sha256": "49bed7666004506c12fe62f15dbd08776051fc84b9376c79075b580d7e1cbfb9",
+  "local_output_sha256": {
+    "scores": "02aaecd08c96497816d92bf0fec15dc2e5d76fd3ae5817181718d1318905dc78",
+    "predictions": "ffbbe51c52f827942c966f6e1d643aa4d4b38ccfe6db0844625b1cea16842b51",
+    "targets": "9a72935ecec68c01c5d3f6a5cb1f07fc4f85ebb246d6495d18841214b4ad6de6",
+    "weather": "af44073c72754cc7938b6f82bc577c0e5f334d6260b0be79264ee379497b7f94",
+    "support": "afc3109896615e23c26766817bb83a138835ba0a40162bbfc27d5cf82876cb12"
+  },
+  "target_fields": [
+    "year",
+    "valid_natural_fraction",
+    "H_doy"
+  ],
+  "targets": [
+    [
+      2001,
+      0.4989559931,
+      null
+    ],
+    [
+      2002,
+      0.4898638826,
+      null
+    ],
+    [
+      2003,
+      0.5195982556,
+      81.1761534157
+    ],
+    [
+      2004,
+      0.5506541562,
+      87.5599980801
+    ],
+    [
+      2005,
+      0.464199815,
+      null
+    ],
+    [
+      2006,
+      0.4270384565,
+      null
+    ],
+    [
+      2007,
+      0.5600370028,
+      79.8711595639
+    ],
+    [
+      2008,
+      0.5727765297,
+      81.2326150155
+    ],
+    [
+      2009,
+      0.5355094489,
+      84.2382903114
+    ],
+    [
+      2010,
+      0.5465838509,
+      87.1800290135
+    ],
+    [
+      2011,
+      0.6214880402,
+      78.3693118993
+    ],
+    [
+      2012,
+      0.5843795428,
+      87.8031207598
+    ],
+    [
+      2013,
+      0.5336328796,
+      88.6109460129
+    ],
+    [
+      2014,
+      0.5880798203,
+      86.4203595506
+    ],
+    [
+      2015,
+      0.5183031585,
+      82.3717491076
+    ],
+    [
+      2016,
+      0.5799656403,
+      84.6166886934
+    ],
+    [
+      2017,
+      0.6023787498,
+      77.2258786363
+    ],
+    [
+      2018,
+      0.5217126999,
+      87.6117331172
+    ],
+    [
+      2019,
+      0.5752874323,
+      83.1123771019
+    ],
+    [
+      2020,
+      0.6450640941,
+      71.8424977465
+    ],
+    [
+      2021,
+      0.6552134267,
+      80.9576845502
+    ],
+    [
+      2022,
+      0.5107704506,
+      75.6019146184
+    ],
+    [
+      2023,
+      0.5812607374,
+      79.9161058567
+    ],
+    [
+      2024,
+      0.6081406105,
+      77.4619062106
+    ]
+  ],
+  "score_fields": [
+    "mode",
+    "speed_km_day",
+    "source_direction",
+    "local_mse",
+    "combined_mse",
+    "remote_gain",
+    "improving_years_of_4"
+  ],
+  "scores": [
+    [
+      "actual",
+      25,
+      "E",
+      11.163624207697154,
+      12.397250576402342,
+      -1.233626368705187,
+      1
+    ],
+    [
+      "actual",
+      25,
+      "N",
+      11.628692080062901,
+      13.031438317742793,
+      -1.4027462376798923,
+      1
+    ],
+    [
+      "actual",
+      25,
+      "S",
+      11.865795979229937,
+      24.41690295926406,
+      -12.551106980034124,
+      1
+    ],
+    [
+      "actual",
+      25,
+      "W",
+      11.628692080062901,
+      14.457972714567324,
+      -2.8292806345044235,
+      1
+    ],
+    [
+      "actual",
+      100,
+      "E",
+      8.96520755830987,
+      12.482116610674094,
+      -3.5169090523642197,
+      1
+    ],
+    [
+      "actual",
+      100,
+      "N",
+      8.96520755830987,
+      7.5012372571428445,
+      1.4639703011670275,
+      3
+    ],
+    [
+      "actual",
+      100,
+      "S",
+      8.96520755830987,
+      53.34343907628525,
+      -44.37823151797539,
+      2
+    ],
+    [
+      "actual",
+      100,
+      "W",
+      8.96520755830987,
+      9.56721297310188,
+      -0.602005414792008,
+      2
+    ],
+    [
+      "actual",
+      400,
+      "E",
+      8.551659161311218,
+      14.253861001371156,
+      -5.70220184005994,
+      1
+    ],
+    [
+      "actual",
+      400,
+      "N",
+      8.551659161311218,
+      5.9041569846858994,
+      2.6475021766253177,
+      3
+    ],
+    [
+      "actual",
+      400,
+      "S",
+      8.551659161311218,
+      36.04546186574272,
+      -27.49380270443151,
+      2
+    ],
+    [
+      "actual",
+      400,
+      "W",
+      8.551659161311218,
+      10.15473995312483,
+      -1.6030807918136116,
+      1
+    ],
+    [
+      "nominal",
+      25,
+      "E",
+      11.865795979229937,
+      12.907979137118504,
+      -1.042183157888568,
+      1
+    ],
+    [
+      "nominal",
+      25,
+      "N",
+      11.865795979229937,
+      13.39116677894625,
+      -1.5253707997163142,
+      1
+    ],
+    [
+      "nominal",
+      25,
+      "S",
+      11.865795979229937,
+      24.41690295926406,
+      -12.551106980034124,
+      1
+    ],
+    [
+      "nominal",
+      25,
+      "W",
+      11.865795979229937,
+      14.063555111625195,
+      -2.197759132395259,
+      1
+    ],
+    [
+      "nominal",
+      100,
+      "E",
+      8.96520755830987,
+      12.482116610674094,
+      -3.5169090523642197,
+      1
+    ],
+    [
+      "nominal",
+      100,
+      "N",
+      8.96520755830987,
+      7.5012372571428445,
+      1.4639703011670275,
+      3
+    ],
+    [
+      "nominal",
+      100,
+      "S",
+      8.96520755830987,
+      53.34343907628525,
+      -44.37823151797539,
+      2
+    ],
+    [
+      "nominal",
+      100,
+      "W",
+      8.96520755830987,
+      9.56721297310188,
+      -0.602005414792008,
+      2
+    ],
+    [
+      "nominal",
+      400,
+      "E",
+      8.551659161311218,
+      14.253861001371156,
+      -5.70220184005994,
+      1
+    ],
+    [
+      "nominal",
+      400,
+      "N",
+      8.551659161311218,
+      5.9041569846858994,
+      2.6475021766253177,
+      3
+    ],
+    [
+      "nominal",
+      400,
+      "S",
+      8.551659161311218,
+      36.04546186574272,
+      -27.49380270443151,
+      2
+    ],
+    [
+      "nominal",
+      400,
+      "W",
+      8.551659161311218,
+      10.15473995312483,
+      -1.6030807918136116,
+      1
+    ]
+  ],
+  "speed_summary": [
+    {
+      "mode": "nominal",
+      "speed": 25,
+      "calendar_mse": 11.7704293884,
+      "local_mse": 11.865795979229937,
+      "combined_mse": 16.1949009967385,
+      "remote_gain": -4.329105017508566,
+      "pretarget_years": 4,
+      "planned_arrival_by_target_years": 0
+    },
+    {
+      "mode": "nominal",
+      "speed": 100,
+      "calendar_mse": 11.7704293884,
+      "local_mse": 8.96520755830987,
+      "combined_mse": 20.723501479301014,
+      "remote_gain": -11.758293920991147,
+      "pretarget_years": 2,
+      "planned_arrival_by_target_years": 0
+    },
+    {
+      "mode": "nominal",
+      "speed": 400,
+      "calendar_mse": 11.7704293884,
+      "local_mse": 8.551659161311218,
+      "combined_mse": 16.58955495123115,
+      "remote_gain": -8.037895789919936,
+      "pretarget_years": 0,
+      "planned_arrival_by_target_years": 0
+    },
+    {
+      "mode": "actual",
+      "speed": 25,
+      "calendar_mse": 11.7704293884,
+      "local_mse": 11.571701086763223,
+      "combined_mse": 16.07589114199413,
+      "remote_gain": -4.504190055230906,
+      "pretarget_years": 4,
+      "planned_arrival_by_target_years": 0
+    },
+    {
+      "mode": "actual",
+      "speed": 100,
+      "calendar_mse": 11.7704293884,
+      "local_mse": 8.96520755830987,
+      "combined_mse": 20.723501479301014,
+      "remote_gain": -11.758293920991147,
+      "pretarget_years": 2,
+      "planned_arrival_by_target_years": 0
+    },
+    {
+      "mode": "actual",
+      "speed": 400,
+      "calendar_mse": 11.7704293884,
+      "local_mse": 8.551659161311218,
+      "combined_mse": 16.58955495123115,
+      "remote_gain": -8.037895789919936,
+      "pretarget_years": 0,
+      "planned_arrival_by_target_years": 0
+    }
+  ],
+  "evaluation_years": [
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "score_rows": 96,
+  "independent_evaluation_years": 4,
+  "admitted_main_rows": 0,
+  "nominal_25_year_mean_gains": [
+    -4.0846577253,
+    -12.8255012761,
+    -3.5885043001,
+    3.1822432314
+  ],
+  "notes": "Original satellite area target; all 5 temperature predictors are center points only. All 2017 native arrays and center temperatures reproduced from earlier source receipts. 24 annual targets reconstructed, 20 pass QA; 4 held-out years satisfy 15 earlier eligible target years through t-2. Both deadline modes use same four years. Negative remote gain in 10/12 nominal conditions, only north at speeds 100/400 positive; 100 has 2/4 decisions before target, 400 0/4. At all speeds climatology-based planned arrival after realized onset for all 4 years. No inferential claim or transfer to organisms, no main area score, no threshold changes. 96 rows are repeated forecasts, not independent observations. Copernicus ERA5-Land-derived center temperature via Open-Meteo; no direct provider mask or EE equivalence. No workflow rerun or merge."
+}
