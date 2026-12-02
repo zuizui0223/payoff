@@ -1,0 +1,111 @@
+{
+  "status": "GEOMETRY_ONLY_NO_ENVIRONMENTAL_OUTCOMES",
+  "source": "Natural Earth low-resolution bundled pyogrio test fixture; approximate land geometry, version unspecified, not a vegetation mask",
+  "source_hashes": {
+    "naturalearth_lowres.cpg": "09fc313075748ce8ead962229ed89c919d5a9ff71974ee725a0b48bb87d975a2",
+    "naturalearth_lowres.dbf": "d2ae1c99adcf8e4586a5b12c639672035fa2f3f469e7255947de00401c3ed7e1",
+    "naturalearth_lowres.prj": "98aaf3d1c0ecadf1a424a4536de261c3daf4e373697cb86c40c43b989daf52eb",
+    "naturalearth_lowres.shp": "08e341606e8391e458c3f08deb312de664b56bfae376064c5aa0aee6681a5f55",
+    "naturalearth_lowres.shx": "8b0be2ad97dd484aee5c2ebc98697d5372e832b8ae58a35a661aeef6b985668d"
+  },
+  "grid_crs": "EPSG:6933",
+  "cell_area_km2": 10000,
+  "center_lat_range": [
+    30,
+    70
+  ],
+  "frame_cells": 11072,
+  "eligible_land_cells": 5903,
+  "candidate_pair_slots": 70836,
+  "populated_pair_slots": 63026,
+  "complete_quartets": 11450,
+  "target_cells_all_three_quartets": 2176,
+  "spatial_blocks": 100,
+  "brute_force_checks": 240,
+  "bands": [
+    {
+      "band_km": 250,
+      "available_slots": 20052,
+      "complete_quartets": 3396,
+      "coverage": 0.5753006945620871,
+      "direction_counts": {
+        "N": 4552,
+        "E": 5564,
+        "S": 4385,
+        "W": 5551
+      },
+      "min_dist": 212.68991848593944,
+      "max_dist": 287.21900825431857,
+      "complete_median_distance_by_direction": {
+        "N": 249.30280340981662,
+        "E": 257.7705970159324,
+        "S": 246.72954965832452,
+        "W": 257.7705970159324
+      }
+    },
+    {
+      "band_km": 500,
+      "available_slots": 21762,
+      "complete_quartets": 4329,
+      "coverage": 0.7333559207182788,
+      "direction_counts": {
+        "N": 5337,
+        "E": 5678,
+        "S": 5134,
+        "W": 5613
+      },
+      "min_dist": 425.54750364794637,
+      "max_dist": 574.367793823414,
+      "complete_median_distance_by_direction": {
+        "N": 500.8044691874059,
+        "E": 499.19848991412937,
+        "S": 502.11924194226555,
+        "W": 499.19848991412806
+      }
+    },
+    {
+      "band_km": 1000,
+      "available_slots": 21212,
+      "complete_quartets": 3725,
+      "coverage": 0.6310350669151279,
+      "direction_counts": {
+        "N": 5141,
+        "E": 5747,
+        "S": 4693,
+        "W": 5631
+      },
+      "min_dist": 851.3930908644531,
+      "max_dist": 1149.854477888839,
+      "complete_median_distance_by_direction": {
+        "N": 999.8764785962431,
+        "E": 999.2504222201752,
+        "S": 998.7368806786535,
+        "W": 999.2504222201752
+      }
+    }
+  ],
+  "file_sha256": {
+    "grid_frame.csv": "ccf3cf1e960ee4c42ff05aa7bdb0dfe2e73f91cc2294dd1efa908831a1b09f74",
+    "land_grid.csv": "1406cd6925cef1dc5a6419fc450903026508ffeaf4fe937f877d264f0c406686",
+    "geometry_pairs.csv": "09134347d93edb7e4a23edf7a4861535843bf849b210f64291610704440a45b4",
+    "land_grid.geojson": "340778351af66c76af2c60acb1dd358239b2f740e0940195471ce1cecbdb4b73"
+  },
+  "local_reproduction": "PASS byte-identical five outputs on rerun",
+  "scripts": {
+    "build_geometry": "f0c8026c9632480a6612e7a36575963718e532b9",
+    "export_ee": "730588af73cac7d2bb851f39b12f221916223281",
+    "validate_exports": "37ff94f4c693fc597299c2335b62787ebae4f56e"
+  },
+  "pilot": {
+    "target_cells": 12,
+    "including_sources": 156,
+    "year": 2017,
+    "status": "NOT_SUBMITTED"
+  },
+  "bundle_sha256": "9ba836aae7385a432de41a3d7897c5c3b33f10cbd8747d36b67970d1c411ddbb",
+  "bundle_bytes": 1244040,
+  "environmental_rows_read": 0,
+  "ci": "NOT_RUN",
+  "remote_EE": "HOLD_AUTHORIZATION_AND_NETWORK",
+  "notes": "Local bundle contains full spatial tables and pinned shoreline. GitHub stores scripts, design and aggregate receipt only. No satellite or climate outcomes accessed. Nominal 500 m equal-area pixel areas in export code, local coverage fixtures pass; remote API still untested."
+}
