@@ -1,0 +1,30 @@
+name: PAYOFF Macro07 public object inventory
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    branches:
+      - analysis/payoff-b-macro07-area-longitudinal-20261202
+    paths:
+      - '.github/workflows/payoff_macro07_inventory.yml'
+permissions:
+  contents: read
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - run: |
+          python3 - <<'PY'
+          import urllib.request,urllib.parse,urllib.error,xml.etree.ElementTree as ET,json
+          root='https://openmeteo.s3.amazonaws.com/'
+          prefix='data/copernicus_era5_land/temperature_2m/'
+          out={}
+          for kind in ('year_','chunk_'):
+              url=root+'?'+urllib.parse.urlencode({'list-type':2,'prefix':prefix+kind,'max-keys':1000})
+              try:
+                  with urllib.request.urlopen(url,timeout=25) as f:b=f.read(1000000)
+                  x=ET.fromstring(b);ns={'s':'http://s3.amazonaws.com/doc/2006-03-01/'};keys=[v.text for v in x.findall('.//s:Key',ns)]
+                  out[kind]={'count':len(keys),'truncated':x.findtext('s:IsTruncated',namespaces=ns),'names':[s.split('/')[-1] for s in keys]}
+              except Exception as e:out[kind]={'status':'HOLD','error':str(e)[:200]}
+          print('INVENTORY='+json.dumps(out))
+          PY
