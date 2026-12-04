@@ -1,0 +1,167 @@
+{
+  "status": "POST_MACRO09_SHRINKAGE_DIAGNOSTIC",
+  "date": "2026-12-04",
+  "design_commit": "8836be3ad4d593f4ab68cd9e05c9b90aefd59c2d",
+  "parent_score_blob": "97c0292982d42aae508fc462201e067de98592d8",
+  "support_digest": "144cea7b0f6e66b42c505d56107e08415f36defb72531f2adce9435c2c96e0d3",
+  "prior_replay_max_abs": 5.8548721426632255e-12,
+  "calibration_invariance_checks": 168,
+  "rows": 672,
+  "targets": 4,
+  "target_years": 28,
+  "fixed_target_frame": 9,
+  "primary_fields": [
+    "target_id",
+    "local_error",
+    "ols_gain",
+    "half_gain",
+    "historically_selected_gain",
+    "alignment_2ed",
+    "increment_square",
+    "mean_historical_shrink"
+  ],
+  "primary": [
+    [
+      "x+000_y+049",
+      13.339137515095164,
+      -2.7254838184417256,
+      -1.194767623686174,
+      0,
+      -2.05358667630297,
+      0.6718971421387555,
+      0
+    ],
+    [
+      "x+066_y+045",
+      31.460458070294607,
+      -4.848611533588088,
+      -0.9838670511409211,
+      -1.6146382051891282,
+      0.9131433290244038,
+      5.761754862612492,
+      0.03125
+    ],
+    [
+      "x+120_y+052",
+      8.99379875041562,
+      0.9503043964557581,
+      0.6587193283962074,
+      0.3205658094824792,
+      1.6845729171290713,
+      0.7342685206733129,
+      0.21875
+    ],
+    [
+      "x-089_y+056",
+      36.48256307515805,
+      -7.9556515022425485,
+      -3.5861105329437817,
+      0,
+      -6.388790629532578,
+      1.5668608727099709,
+      0
+    ]
+  ],
+  "equal_target_fields": [
+    "mode",
+    "speed",
+    "local_error",
+    "ols_gain",
+    "half_gain",
+    "historical_gain",
+    "alignment",
+    "increment_square",
+    "pretarget_fraction"
+  ],
+  "equal_target": [
+    [
+      "actual",
+      25,
+      22.686447244948944,
+      -2.1672300696138516,
+      -0.5777371101204407,
+      -0.26234097680463964,
+      -0.14371837086791145,
+      2.0235116987459403,
+      1
+    ],
+    [
+      "actual",
+      100,
+      20.90459128686559,
+      -4.109371779157764,
+      -0.9485274978792112,
+      -0.13641922006968604,
+      0.3152617876409195,
+      4.424633566798684,
+      0.59375
+    ],
+    [
+      "actual",
+      400,
+      19.497618448842164,
+      -1.3604178943732745,
+      0.307586736995221,
+      0.18276755107569345,
+      2.590764842354159,
+      3.951182736727434,
+      0.40625
+    ],
+    [
+      "nominal",
+      25,
+      22.568989352740857,
+      -3.644860614454151,
+      -1.2765064698436674,
+      -0.3235180989266622,
+      -1.4611652649205182,
+      2.183695349533633,
+      1
+    ],
+    [
+      "nominal",
+      100,
+      20.90459128686559,
+      -4.109371779157764,
+      -0.9485274978792112,
+      -0.13641922006968604,
+      0.3152617876409195,
+      4.424633566798684,
+      0.59375
+    ],
+    [
+      "nominal",
+      400,
+      19.497618448842164,
+      -1.3604178943732745,
+      0.307586736995221,
+      0.18276755107569345,
+      2.590764842354159,
+      3.951182736727434,
+      0.40625
+    ]
+  ],
+  "common_2021_24_nominal25": {
+    "local_error": 25.564303912736545,
+    "ols_gain": -3.6572949863706365,
+    "half_gain": -1.289105708582582,
+    "historical_gain": -0.7163227331418354
+  },
+  "new_only_nominal25": {
+    "local_error": 25.64560663195609,
+    "ols_gain": -3.951319546458293,
+    "half_gain": -1.3037527518961651,
+    "historical_gain": -0.43135746523554963
+  },
+  "primary_historical_choices": {
+    "zero": 20,
+    "quarter": 8,
+    "fallback": 0
+  },
+  "local_hashes": {
+    "script": "9055fffab0acc94a722b8fadb2047b36e9bc06c846ad9449849b6c65d01b430d",
+    "predictions": "b76d14a54b6f2af8fa808fde864624709a332bd8a97b0e7424ec30aa3b0f2b76",
+    "results": "f33797ab8a00f68549c03a8485329e1458ac4cc054674f1f74a7923e68ea41d8"
+  },
+  "notes": "Same original sources and support; reconstructed daily area CSVs from pinned archive/member digests and exact annual receipts from source ZIPs. No repeat of prior full raw pixel/hour audit; replay OLS all 672 and direct residualized ridge verified. Inner 8-year min historical prequential fits, selection grid 0/.25/.5/.75/1, >=3 inner years or fixed .5; no outer labels. 400-km/day positive shrinkage gain overall, but 40.625% equal-target pretarget fraction, common-year historical negative; cannot treat as actionable evidence. Primary all cutoffs pretarget. No inferential claim, no separation of true cue value from model misspecification, no new regions scored. Exact executed Python and full data local. No main merge."
+}
