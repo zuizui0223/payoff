@@ -1,0 +1,73 @@
+{
+  "status": "PARTIAL_CLIMATE_VALIDATED_NO_SCORES",
+  "date": "2026-12-04",
+  "source_run": 47307938122,
+  "phenology_support_receipt_commit": "aae8f55bee0dcaa3ae9d4040bff54fcf0a1aabda",
+  "cells": 15,
+  "targets": [
+    "x+066_y+045",
+    "x+120_y+052",
+    "x-089_y+056"
+  ],
+  "validated_years": [
+    2001,
+    2002,
+    2003,
+    2006,
+    2007,
+    2008,
+    2009,
+    2012,
+    2013,
+    2014,
+    2015,
+    2017,
+    2019,
+    2020,
+    2021,
+    2022
+  ],
+  "missing_years": [
+    2004,
+    2005,
+    2010,
+    2011,
+    2016,
+    2018,
+    2023,
+    2024
+  ],
+  "area_rows": 43485,
+  "valid_area_rows": 43485,
+  "archives": [
+    [
+      "macro08-climate-2017.zip",
+      15611405967,
+      "56c6060e07bf5ef913d629693480f1c394d48582bf9c00673ad37c5bb1032718"
+    ],
+    [
+      "macro09-supported-climate-0.zip",
+      15827206883,
+      "99e41b2dfc24cae0f23be2bfe0af925018a8b595daa0c95ddaa1b4593c219cd4"
+    ],
+    [
+      "macro09-supported-climate-1.zip",
+      15827331952,
+      "a5d7c69b617ac9f41cc44dbf3a96bb3db435d95557eceea948f7cab7bd084cef"
+    ],
+    [
+      "macro09-supported-climate-2.zip",
+      15828515372,
+      "8e851cb695aa8c1c3d4697c8bc064f5c71fc9362d16c1c7e921113a33d5635e1"
+    ],
+    [
+      "macro09-supported-climate-5.zip",
+      15828401216,
+      "6c3c3427e09f0542bb778ebf7e525328d46027c5e7dc06da2eea30683f659ddd"
+    ]
+  ],
+  "local_audit_sha256": "6cb1a57f70d2cb532b4589e88eabeaac5fb4ee8ee803754c2907fb74e83741cb",
+  "local_audit_script_sha256": "a2ba52662ecb6bfc4d5dc27249b64f11083f26a38528bbca74395e8bc5404d4b",
+  "area_daily_sha256": "6fc75697321aa28df7e0cb4c9eb2c53c250179ce21f29d88ff1e8af66563284b",
+  "notes": "Independently verified archive digests, CRC, member hashes, equal-area point geometry and native mapping, annual/chunk UTC time support, recomputation of daily and area averages. All validated daily means present. Remaining two climate groups still executing at observed snapshot; last Alaska MODIS job still executing. Not full 24-year climate support. No scoring or scientific threshold changes. Local audit script and data available as local artifacts, not claimed saved in repository."
+}

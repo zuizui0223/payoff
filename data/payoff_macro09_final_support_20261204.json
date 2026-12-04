@@ -1,0 +1,105 @@
+{
+  "status": "REGIONAL_SUPPORT_NO_SCORES",
+  "date": "2026-12-04",
+  "source_runs": {
+    "modis": 47305651252,
+    "climate": 47307938122
+  },
+  "target_frame": 9,
+  "source_target_years": 216,
+  "eligible_target_years": 121,
+  "climate_cells_new": 15,
+  "climate_years": 24,
+  "climate_area_rows": 65250,
+  "climate_area_valid": 65250,
+  "reused_area_rows": 21750,
+  "all_climate_area_rows": 87000,
+  "potential_and_eligible_eval_years": {
+    "x+000_y+049": [
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "x+052_y+053": [],
+    "x+066_y+045": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "x+105_y+053": [],
+    "x+120_y+052": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "x-074_y+056": [],
+    "x-089_y+056": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "x-103_y+049": [],
+    "x-144_y+065": []
+  },
+  "eligible_target_years_per_target": [
+    20,
+    0,
+    24,
+    14,
+    24,
+    15,
+    24,
+    0,
+    0
+  ],
+  "support_checks": 144,
+  "eligible_folds": 56,
+  "hold_prior_target": 88,
+  "support_digest": "144cea7b0f6e66b42c505d56107e08415f36defb72531f2adce9435c2c96e0d3",
+  "hashes": {
+    "modis_manifest": "ae2a3827cfe6864976bcd35d0b49e9ebc608f1ec02fd465fda205d06c8e5082d",
+    "climate_manifest": "8be82e0cd1dbf069b0b47d2e252537cff687ef69dbb6e03302002d287e476df3",
+    "coverage": "b0f0bb0622fd8f5359e0321326c7917388118d37e6a2acc1f141785379623e9a",
+    "climate_audit": "381048ffd40e4fe7ad226543f2ea50d4fe10cb924a65a59d61beca2e04713eb5",
+    "area_daily": "738f5b14cd1bdce16ad5249b25b513098fbe2c4c50be8cd2728e8d444bcb90c7",
+    "forecast": "f5c1b8394c608e919fb719b2f1e915d5bdb9935ba3706a361e202f5a5a049717",
+    "score_wrapper": "56cbbd3ba100b23b02ca319554d6ceff9ce58906835af9ddb6f7e1284c201597",
+    "support": "28bfa9ebe620570ffc8282f4843bb4fc8cd602401a85cbf0ac3163de74fde064",
+    "prior_area": "b277365d6abf7860a7a98f45568ae2a203d2f5cf1e449a9d94528f6a45c30df4",
+    "prior_predictions": "30420b169f4cc92d136efdfb5d26242a568fca285ad1f036908e90d31cd5b643"
+  },
+  "final_artifacts": [
+    [
+      "macro09-remaining-modis-7.zip",
+      15827402232,
+      "b26f2ed3d2cf1a61d7b835b89f789560d3b7b4b16c86cf00608257e2e68a6698"
+    ],
+    [
+      "macro09-supported-climate-3.zip",
+      15827048066,
+      "3ccd299b6a0bb8577e64b832288813b7a950906227883727ba6fefc6cb8d7018"
+    ],
+    [
+      "macro09-supported-climate-4.zip",
+      15827287684,
+      "829bcdf47c615d3912dfed94794ad0394228312ea53ed865b7a87f7bf45a9864"
+    ]
+  ],
+  "notes": "All annual phenology and climate audits rerun with final manifests; original nine-target geometry, all eligibility and forecast parameters unchanged. No score opened. First local support wrapper error: wrong receipt key area_valid; corrected to valid_area_rows before support calculation. Equal target weights and common 2021–24 years plus new-only comparison, all direction and speed results retained. Local script and full receipts; no main admission or merge."
+}

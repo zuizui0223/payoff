@@ -1,0 +1,117 @@
+{
+  "status": "EIGHT_OF_NINE_TARGET_ANNUAL_AUDIT_COMPLETE_NO_NEW_SCORES",
+  "date": "2026-12-04",
+  "source_run": 47305651252,
+  "climate_run": 47307938122,
+  "climate_pr": 443,
+  "coverage_sha256": "35be0f4a2a07e370d3d229d7f81e7d1c99290086149ad6c09ba415a3ab9ae09a",
+  "manifest_sha256": "05902a6d0137a9f233a27ef998bfb57112cf4292754f527904ba4a4bb0f58e65",
+  "audit_script_sha256": "0cd6bbdebf21e0166720cd0f49a169a794d354ae19a17c9c331b6fbc461fd06d",
+  "fixed_targets": 9,
+  "verified_targets": 8,
+  "reconstructed_target_years": 192,
+  "eligible_target_years": 121,
+  "potential_evaluation_target_years": 28,
+  "new_source_responses_verified": 186,
+  "new_point_checks": 1344,
+  "fields": [
+    "cell_id",
+    "eligible_years",
+    "possible_eval_years",
+    "annual_valid_fraction_mean"
+  ],
+  "rows": [
+    [
+      "x+000_y+049",
+      20,
+      4,
+      null
+    ],
+    [
+      "x+052_y+053",
+      0,
+      0,
+      0.06517111680581962
+    ],
+    [
+      "x+066_y+045",
+      24,
+      8,
+      0.7200246798422046
+    ],
+    [
+      "x+105_y+053",
+      14,
+      0,
+      0.5333416791854448
+    ],
+    [
+      "x+120_y+052",
+      24,
+      8,
+      0.8909613203412986
+    ],
+    [
+      "x-074_y+056",
+      15,
+      0,
+      0.6073381781676924
+    ],
+    [
+      "x-089_y+056",
+      24,
+      8,
+      0.691912577069746
+    ],
+    [
+      "x-103_y+049",
+      0,
+      0,
+      0.21331411111950507
+    ],
+    [
+      "x-144_y+065",
+      null,
+      null,
+      null
+    ]
+  ],
+  "new_source_archives": [
+    [
+      "macro09-first-region.zip",
+      15814376548,
+      "94ae0fea94e46de3c42a9b42b8af7cd6e8aed7cd086459ba4471ebda9f1b1736"
+    ],
+    [
+      "macro09-remaining-modis-1.zip",
+      15825174535,
+      "19dce21647a6af1aefa183d2811e20b5cbd89aec697ff0c69bb87ec236fb20f0"
+    ],
+    [
+      "macro09-remaining-modis-2.zip",
+      15826427209,
+      "df9ccf45c355e992a106a75f68f0ed66811f6e6c157c848d6c3fd07064960320"
+    ],
+    [
+      "macro09-remaining-modis-3.zip",
+      15826432619,
+      "ec51f4bb363aea845e5a01211f74d9f647770a0aa09629657a211cd30fcfdad3"
+    ],
+    [
+      "macro09-remaining-modis-4.zip",
+      15827270860,
+      "70836ea56cbf69757b55782f835de7390fe73669354ce0af695171e19825dcc7"
+    ],
+    [
+      "macro09-remaining-modis-5.zip",
+      15827542047,
+      "ca1c427e94b139beb672c8f8e5d1442341aba9db434eeb4b59d9a54bd0cd5697"
+    ],
+    [
+      "macro09-remaining-modis-6.zip",
+      15825869793,
+      "cf652f197f9c2c658972a0e7c6d773e8e17d6559c293b4e1235147efbb1042ec"
+    ]
+  ],
+  "notes": "All seven new raw source archive hashes, CRC, response hashes, exact 2017 native arrays, point provenance and local aggregate equality independently checked. Prior target reused. Remaining Alaska source job still running on last observed snapshot. Climate staging for 3 confirmed new targets, 15 cells, 23 years with 2017 reused, independently frozen on partial 7-target support before scoring. Six climate jobs registered; three running, three queued at observed snapshot. No new climate archive validated, no new scores, no source or threshold change, no main merge."
+}
