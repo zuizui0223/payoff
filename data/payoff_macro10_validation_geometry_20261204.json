@@ -1,0 +1,21 @@
+{
+  "status": "GEOMETRY_ONLY_NO_NEW_ENVIRONMENTAL_OUTCOMES",
+  "original_complete_250_targets": 3396,
+  "prior_pilot_cells": 156,
+  "prior_target_blocks": 12,
+  "remaining_candidates": 2247,
+  "sample_targets": 77,
+  "sample_blocks": 77,
+  "links": 308,
+  "distinct_cells": 372,
+  "prior_overlap_cells": 0,
+  "rank_salt": "PAYOFF-MACRO10-VALIDATION-V1",
+  "pilot_grid_sha256": "da4d2b1e9ac1a510982e728d725eab36fa2b98668e82df9591d2527e2afdd969",
+  "files": {
+    "validation_targets.csv": "1e6e982069be203b46013284b46eb2ae2c66ed7b028302e5219ba350cf55008c",
+    "validation_pairs.csv": "048ca9d5961b1f92ee49de943f26561fc64b1deeed581e2f54a84346ff121330",
+    "validation_cells.csv": "ced4e1fb21c296f2f509a8c75d3c8819b9102d05230b05925f923d6fd769cb0d"
+  },
+  "script_sha256": "af6332d1474e3f4e03dd079346400bd0da35fd1458f78f5e7bc09d1a37a18938",
+  "notes": "No environmental outcomes accessed for new frame; fixed one target per remaining 1000-km projected block with eligible geometry. Exclude prior pilot target blocks and any quartet sharing prior pilot cells. Hash ranking fixed salt plus target ID; take lexically smallest digest. Not probability sample, statistical independence or population representativeness. Future coverage/QA retains all sampled targets, no replacement."
+}
