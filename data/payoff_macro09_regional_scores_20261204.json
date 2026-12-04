@@ -1,0 +1,464 @@
+{
+  "status": "REGIONAL_DESCRIPTIVE_PILOT_SCORES",
+  "date": "2026-12-04",
+  "support_commit": "754376341cfd7a36367cc24d45e4730120ce8bbd",
+  "support_digest": "144cea7b0f6e66b42c505d56107e08415f36defb72531f2adce9435c2c96e0d3",
+  "target_frame": 9,
+  "target_years_reconstructed": 216,
+  "target_years_eligible": 121,
+  "scored_targets": 4,
+  "scored_target_years": 28,
+  "calendar_years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "prediction_rows": 672,
+  "prior_replay_max_absolute_error": 2.7000623958883807e-13,
+  "source_audit": {
+    "new_modis_response_checks": 246,
+    "new_modis_point_checks": 1728,
+    "new_climate_area_rows": 65250,
+    "new_climate_area_valid": 65250,
+    "new_weather_range_bytes": 719180192,
+    "new_weather_range_requests": 10998,
+    "source_runs": [
+      47305651252,
+      47307938122
+    ]
+  },
+  "fields": [
+    "target_id",
+    "mode",
+    "speed_km_day",
+    "calendar_mse",
+    "local_mse",
+    "local_plus_remote_mse",
+    "remote_gain",
+    "pretarget_fraction",
+    "planned_arrival_by_target_fraction"
+  ],
+  "regional_rows": [
+    [
+      "x+000_y+049",
+      "actual",
+      25,
+      11.770429388388306,
+      12.811044999510838,
+      15.392256647008935,
+      -2.581211647498099,
+      1,
+      0
+    ],
+    [
+      "x+000_y+049",
+      "actual",
+      100,
+      11.770429388388306,
+      9.13740130203238,
+      14.948716353883722,
+      -5.811315051851342,
+      0.5,
+      0
+    ],
+    [
+      "x+000_y+049",
+      "actual",
+      400,
+      11.770429388388306,
+      8.351081887061941,
+      12.867194699371765,
+      -4.516112812309824,
+      0,
+      0
+    ],
+    [
+      "x+000_y+049",
+      "nominal",
+      25,
+      11.770429388388306,
+      13.339137515095167,
+      16.06462133353688,
+      -2.725483818441715,
+      1,
+      0
+    ],
+    [
+      "x+000_y+049",
+      "nominal",
+      100,
+      11.770429388388306,
+      9.13740130203238,
+      14.948716353883722,
+      -5.811315051851342,
+      0.5,
+      0
+    ],
+    [
+      "x+000_y+049",
+      "nominal",
+      400,
+      11.770429388388306,
+      8.351081887061941,
+      12.867194699371765,
+      -4.516112812309824,
+      0,
+      0
+    ],
+    [
+      "x+066_y+045",
+      "actual",
+      25,
+      61.321804831418,
+      32.49628768600967,
+      36.16531025439845,
+      -3.6690225683887787,
+      1,
+      0.375
+    ],
+    [
+      "x+066_y+045",
+      "actual",
+      100,
+      61.321804831418,
+      31.169115585436742,
+      31.88852539566737,
+      -0.7194098102306254,
+      0.625,
+      0.375
+    ],
+    [
+      "x+066_y+045",
+      "actual",
+      400,
+      61.321804831418,
+      34.40543252927512,
+      30.89240818730926,
+      3.513024341965854,
+      0.5,
+      0.375
+    ],
+    [
+      "x+066_y+045",
+      "nominal",
+      25,
+      61.321804831418,
+      31.460458070294596,
+      36.30906960388274,
+      -4.848611533588145,
+      1,
+      0.375
+    ],
+    [
+      "x+066_y+045",
+      "nominal",
+      100,
+      61.321804831418,
+      31.169115585436742,
+      31.88852539566737,
+      -0.7194098102306254,
+      0.625,
+      0.375
+    ],
+    [
+      "x+066_y+045",
+      "nominal",
+      400,
+      61.321804831418,
+      34.40543252927512,
+      30.89240818730926,
+      3.513024341965854,
+      0.5,
+      0.375
+    ],
+    [
+      "x+120_y+052",
+      "actual",
+      25,
+      9.555879042190611,
+      9.135884429817978,
+      8.112549876615095,
+      1.0233345532028826,
+      1,
+      0
+    ],
+    [
+      "x+120_y+052",
+      "actual",
+      100,
+      9.555879042190611,
+      9.583368065882322,
+      9.440276843858769,
+      0.14309122202355445,
+      0.375,
+      0
+    ],
+    [
+      "x+120_y+052",
+      "actual",
+      400,
+      9.555879042190611,
+      8.840299674573268,
+      8.780107098453565,
+      0.06019257611970505,
+      0.25,
+      0
+    ],
+    [
+      "x+120_y+052",
+      "nominal",
+      25,
+      9.555879042190611,
+      8.993798750415607,
+      8.04349435395991,
+      0.9503043964556974,
+      1,
+      0
+    ],
+    [
+      "x+120_y+052",
+      "nominal",
+      100,
+      9.555879042190611,
+      9.583368065882322,
+      9.440276843858769,
+      0.14309122202355445,
+      0.375,
+      0
+    ],
+    [
+      "x+120_y+052",
+      "nominal",
+      400,
+      9.555879042190611,
+      8.840299674573268,
+      8.780107098453565,
+      0.06019257611970505,
+      0.25,
+      0
+    ],
+    [
+      "x-089_y+056",
+      "actual",
+      25,
+      37.4658940368129,
+      36.30257186445734,
+      39.744592480228974,
+      -3.442020615771636,
+      1,
+      0.625
+    ],
+    [
+      "x-089_y+056",
+      "actual",
+      100,
+      37.4658940368129,
+      33.728480194110766,
+      43.77833367068352,
+      -10.049853476572755,
+      0.875,
+      0.625
+    ],
+    [
+      "x-089_y+056",
+      "actual",
+      400,
+      37.4658940368129,
+      26.393659704458553,
+      30.892435387727232,
+      -4.498775683268677,
+      0.875,
+      0.625
+    ],
+    [
+      "x-089_y+056",
+      "nominal",
+      25,
+      37.4658940368129,
+      36.48256307515804,
+      44.43821457740065,
+      -7.955651502242609,
+      1,
+      0.625
+    ],
+    [
+      "x-089_y+056",
+      "nominal",
+      100,
+      37.4658940368129,
+      33.728480194110766,
+      43.77833367068352,
+      -10.049853476572755,
+      0.875,
+      0.625
+    ],
+    [
+      "x-089_y+056",
+      "nominal",
+      400,
+      37.4658940368129,
+      26.393659704458553,
+      30.892435387727232,
+      -4.498775683268677,
+      0.875,
+      0.625
+    ]
+  ],
+  "equal_target_fields": [
+    "mode",
+    "speed_km_day",
+    "calendar_mse",
+    "local_mse",
+    "local_plus_remote_mse",
+    "remote_gain",
+    "pretarget_fraction",
+    "planned_arrival_by_target_fraction"
+  ],
+  "equal_target_rows": [
+    [
+      "actual",
+      25,
+      30.028501824702452,
+      22.68644724494896,
+      24.853677314562862,
+      -2.1672300696139075,
+      1,
+      0.25
+    ],
+    [
+      "actual",
+      100,
+      30.028501824702452,
+      20.904591286865553,
+      25.013963066023344,
+      -4.109371779157792,
+      0.59375,
+      0.25
+    ],
+    [
+      "actual",
+      400,
+      30.028501824702452,
+      19.497618448842218,
+      20.858036343215453,
+      -1.3604178943732357,
+      0.40625,
+      0.25
+    ],
+    [
+      "nominal",
+      25,
+      30.028501824702452,
+      22.568989352740854,
+      26.213849967195046,
+      -3.644860614454193,
+      1,
+      0.25
+    ],
+    [
+      "nominal",
+      100,
+      30.028501824702452,
+      20.904591286865553,
+      25.013963066023344,
+      -4.109371779157792,
+      0.59375,
+      0.25
+    ],
+    [
+      "nominal",
+      400,
+      30.028501824702452,
+      19.497618448842218,
+      20.858036343215453,
+      -1.3604178943732357,
+      0.40625,
+      0.25
+    ]
+  ],
+  "common_2021_24_nominal_speed_rounded": [
+    {
+      "speed": 25,
+      "calendar": 46.128708,
+      "local": 25.564304,
+      "combined": 29.221599,
+      "gain": -3.657295,
+      "pretarget": 1
+    },
+    {
+      "speed": 100,
+      "calendar": 46.128708,
+      "local": 18.999446,
+      "combined": 21.389955,
+      "gain": -2.39051,
+      "pretarget": 0.4375
+    },
+    {
+      "speed": 400,
+      "calendar": 46.128708,
+      "local": 16.037314,
+      "combined": 17.786165,
+      "gain": -1.748851,
+      "pretarget": 0.3125
+    }
+  ],
+  "common_2021_24_nominal25_regional_gain_rounded": [
+    -2.725484,
+    -12.676173,
+    0.917457,
+    -0.14498
+  ],
+  "new_only_nominal_gain_rounded": [
+    -3.95132,
+    -3.542057,
+    -0.30852
+  ],
+  "direction_order": [
+    "E",
+    "N",
+    "S",
+    "W"
+  ],
+  "nominal25_direction_gains_rounded": [
+    [
+      "x+000_y+049",
+      0.049951,
+      -0.622124,
+      -8.150131,
+      -2.179631
+    ],
+    [
+      "x+066_y+045",
+      -4.414339,
+      -0.404422,
+      -11.086396,
+      -3.489289
+    ],
+    [
+      "x+120_y+052",
+      4.454878,
+      0.085812,
+      -0.008079,
+      -0.731393
+    ],
+    [
+      "x-089_y+056",
+      -9.913833,
+      -16.891219,
+      -3.247251,
+      -1.770304
+    ]
+  ],
+  "local_hashes": {
+    "results": "abbdaf0b849237dac3f5f0204cea75d60214e5bcf3629192568dad2392ca1ec5",
+    "predictions": "fa933cc81b62755e217cb55cad552a40668b29ee623a1f16914eb80df32d65c4",
+    "support": "28bfa9ebe620570ffc8282f4843bb4fc8cd602401a85cbf0ac3163de74fde064",
+    "score_script": "56cbbd3ba100b23b02ca319554d6ceff9ce58906835af9ddb6f7e1284c201597"
+  },
+  "notes": "All fixed 9 targets retained in source/support census; 5 lack >=15 earlier eligible labels at any observed evaluation year. Existing forecast code unchanged; 25 nominal and actual all 28 target-years have cutoff before target onset, 25 nominal gain positive only in China, negative equal target average across all three speeds and both modes, same direction at common years, new-only negative across speeds. China common-year combined MSE slightly exceeds calendar baseline; no claim of universal net forecast skill or causal information harm. At higher speeds many cutoff dates post-onset; no actionable interpretation of positive values without chronology. Four scored grid cells, eight distinct years, repeated 672 forecasts are not independent. No inference for missing sites, no regional representativeness, no CIs, no direct behavior or biological fitness inference, no Earth Engine equivalence, no main merge. Full 672 rows and all direction/period aggregates in local output, compact receipt here."
+}
