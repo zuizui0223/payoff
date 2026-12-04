@@ -1,0 +1,88 @@
+{
+  "status": "FIRST_TARGET_RAW_AUDIT_NO_ELIGIBLE_YEARS",
+  "date": "2026-12-04",
+  "target": "x+052_y+053",
+  "source_pr": 441,
+  "source_run": 47277426915,
+  "source_artifact": 15814376548,
+  "archive_sha256": "94ae0fea94e46de3c42a9b42b8af7cd6e8aed7cd086459ba4471ebda9f1b1736",
+  "baseline_sha256": "96d0effe52b713e3e38e32495f36242419a89ac1de6647b1b2b7e99651c1923f",
+  "source_requests": 15,
+  "all_http_200": true,
+  "raw_response_bytes": 68122902,
+  "local_archive_crc_and_response_hashes_verified": true,
+  "point_area_values_matched": 96,
+  "exact_2017_arrays_matched": true,
+  "years_reconstructed": 24,
+  "years_eligible": 0,
+  "natural_samples": 36291,
+  "natural_pixel_years": 870984,
+  "cycle_code_counts": {
+    "1": 65167,
+    "2": 4,
+    "32767": 805813
+  },
+  "mask_order": [
+    "single_cycle",
+    "Jan_Jun_greenup",
+    "overall_QA_0_1",
+    "detailed_greenup_QA_0_1"
+  ],
+  "sequential_counts": [
+    65167,
+    63013,
+    63006,
+    56763
+  ],
+  "sequential_excluded_counts": [
+    805817,
+    2154,
+    7,
+    6243
+  ],
+  "marginal_fractions": [
+    0.07481997373086073,
+    0.07234805691034508,
+    0.07459608902115308,
+    0.06763270048588722
+  ],
+  "mean_valid_fraction": 0.06517111680581962,
+  "median_annual_valid_fraction": 0.01974318701606459,
+  "max_valid_fraction": 0.4315946102339423,
+  "max_single_cycle_fraction": 0.4512964646882147,
+  "max_single_cycle_year": 2016,
+  "annual_valid_samples": [
+    132,
+    9084,
+    1435,
+    1990,
+    974,
+    177,
+    7385,
+    960,
+    590,
+    237,
+    1877,
+    116,
+    145,
+    40,
+    1704,
+    15663,
+    1706,
+    59,
+    188,
+    487,
+    6,
+    843,
+    391,
+    10574
+  ],
+  "annual_years": [
+    2001,
+    2024
+  ],
+  "local_script_sha256": "24660a48050d3a7a3f6d83509fe8702a41561e42b0d6a4d6037298efffca8906",
+  "local_receipt_sha256": "1564ea6998b6cb8cbeebf3f1cdc25b12c6959de6f8af37cc0670e4ff6be00854",
+  "admitted_forecast_years": 0,
+  "notes": "Independent raw reconstruction with unchanged masks, 32767 is recorded non-one cycle code, not an ecological count. First filter accounts for 98.97% of sequentially excluded natural pixel-years; order dependent. No year reaches .50 even if later masks removed while keeping single-cycle rule. Does not identify why provider code missing or imply ecological absence of cycles. No climate acquisition for this unsupported target, retain in frame. No source substitution or threshold relaxation. Seven remaining fixed-target workflow PR442 created; dedicated run not visible as of this receipt. No score or main merge."
+}
