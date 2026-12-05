@@ -1,0 +1,75 @@
+{
+  "status": "FIRST_HOLDOUT_CLIMATE_SUPPORT_ONLY",
+  "date": "2026-12-05",
+  "annual_support_commit": "ecec6846a06c458235e17f0f93fe99585248020c",
+  "frame": 77,
+  "baseline_eligible": 50,
+  "target": "x-140_y+067",
+  "cells": [
+    {
+      "cell_id": "x-140_y+067",
+      "ix": -140,
+      "iy": 67,
+      "lat": 66.922321016,
+      "lon": -144.580140966
+    },
+    {
+      "cell_id": "x-138_y+068",
+      "ix": -138,
+      "iy": 68,
+      "lat": 68.986889449,
+      "lon": -142.507307404
+    },
+    {
+      "cell_id": "x-134_y+067",
+      "ix": -134,
+      "iy": 67,
+      "lat": 66.922321016,
+      "lon": -138.36164028
+    },
+    {
+      "cell_id": "x-137_y+066",
+      "ix": -137,
+      "iy": 66,
+      "lat": 65.018691969,
+      "lon": -141.470890623
+    },
+    {
+      "cell_id": "x-146_y+067",
+      "ix": -146,
+      "iy": 67,
+      "lat": 66.922321016,
+      "lon": -150.798641653
+    }
+  ],
+  "quartet": [
+    {
+      "direction": "N",
+      "source_id": "x-138_y+068",
+      "distance_km": 246.075248416
+    },
+    {
+      "direction": "E",
+      "source_id": "x-134_y+067",
+      "distance_km": 272.002425984
+    },
+    {
+      "direction": "S",
+      "source_id": "x-137_y+066",
+      "distance_km": 254.951557372
+    },
+    {
+      "direction": "W",
+      "source_id": "x-146_y+067",
+      "distance_km": 272.002425984
+    }
+  ],
+  "target_csv_sha256": "1e6e982069be203b46013284b46eb2ae2c66ed7b028302e5219ba350cf55008c",
+  "pairs_csv_sha256": "048ca9d5961b1f92ee49de943f26561fc64b1deeed581e2f54a84346ff121330",
+  "cell_csv_sha256": "ced4e1fb21c296f2f509a8c75d3c8819b9102d05230b05925f923d6fd769cb0d",
+  "year_range": [
+    2001,
+    2024
+  ],
+  "notes": "Only first holdout target with phenology support. Frozen quartet from pinned Macro10 local geometry files, exactly 100 equal-area sample points + diagnostic center per cell. Same Macro07 hourly public archive annual/chunk transport and per-object guard. All 24 years, no reuse of prior climate values or scoring. Retain all source receipts, check complete area support before replay of frozen OLS/half/historical shrink rules. No main merge."
+}
