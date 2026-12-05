@@ -1,0 +1,50 @@
+{
+  "status": "BOUNDARY_WITNESS_DIAGNOSTIC_ONLY",
+  "points": [
+    {
+      "cell": "x-111_y+054",
+      "part": 1,
+      "col": 191,
+      "row": 74,
+      "lon": -114.532194853,
+      "lat": 48.347916673,
+      "tile": "h10v04",
+      "proc": "2022146040552",
+      "class": 8
+    },
+    {
+      "cell": "x-111_y+054",
+      "part": 1,
+      "col": 192,
+      "row": 74,
+      "lon": -114.525925472,
+      "lat": 48.347916673,
+      "tile": "h10v04",
+      "proc": "2022146040552",
+      "class": 1
+    },
+    {
+      "cell": "x+134_y+067",
+      "part": 0,
+      "col": 179,
+      "row": 62,
+      "lon": 139.401543596,
+      "lat": 66.193749667,
+      "tile": "h23v02",
+      "proc": "2022146120619",
+      "class": 7
+    },
+    {
+      "cell": "x+134_y+067",
+      "part": 0,
+      "col": 180,
+      "row": 62,
+      "lon": 139.411866195,
+      "lat": 66.193749667,
+      "tile": "h23v02",
+      "proc": "2022146120619",
+      "class": 10
+    }
+  ],
+  "notes": "Both adjacent pixel interior centers chosen from previously stored native rectangle, not selected by class. Expected values from pinned original arrays. Require exact four class, collection, tile and production matches, original overlap and full nominal sample/corner checks before reconsidering either HOLD. No adjustment to pixel assignment based on observed agreement. Preserve original witness mismatch; no annual data for held targets until admission."
+}
