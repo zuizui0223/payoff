@@ -1,0 +1,29 @@
+name: PAYOFF Macro12 two boundary witness diagnostics
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    branches:
+      - analysis/payoff-b-macro12-holdout-annual-20261205
+    paths:
+      - '.github/workflows/payoff_macro12_boundary.yml'
+permissions:
+  contents: read
+jobs:
+  witness:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.5.5 pyproj==3.8.0
+      - run: python scripts/payoff_macro01/probe_macro12_boundary.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: macro12-boundary-witness
+          path: macro12_boundary/
+          retention-days: 30
