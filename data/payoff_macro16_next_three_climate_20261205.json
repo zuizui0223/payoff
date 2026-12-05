@@ -1,0 +1,213 @@
+{
+  "status": "NEXT_THREE_HOLDOUT_CLIMATE_SUPPORT_ONLY",
+  "date": "2026-12-05",
+  "annual_audit_commit": "9889bcc8e46e529e88ce07bb792ee9dc85fee9f7",
+  "targets": [
+    "x-079_y+039",
+    "x-073_y+049",
+    "x-067_y+054"
+  ],
+  "cells": [
+    {
+      "cell_id": "x-079_y+039",
+      "ix": -79,
+      "iy": 39,
+      "lat": 32.662975234,
+      "lon": -81.358717318
+    },
+    {
+      "cell_id": "x-078_y+041",
+      "ix": -78,
+      "iy": 41,
+      "lat": 34.537557845,
+      "lon": -80.322300537
+    },
+    {
+      "cell_id": "x-077_y+040",
+      "ix": -77,
+      "iy": 40,
+      "lat": 33.595267941,
+      "lon": -79.285883756
+    },
+    {
+      "cell_id": "x-080_y+037",
+      "ix": -80,
+      "iy": 37,
+      "lat": 30.826210259,
+      "lon": -82.395134099
+    },
+    {
+      "cell_id": "x-081_y+038",
+      "ix": -81,
+      "iy": 38,
+      "lat": 31.740127558,
+      "lon": -83.43155088
+    },
+    {
+      "cell_id": "x-073_y+049",
+      "ix": -73,
+      "iy": 49,
+      "lat": 42.518461392,
+      "lon": -75.140216631
+    },
+    {
+      "cell_id": "x-074_y+051",
+      "ix": -74,
+      "iy": 51,
+      "lat": 44.669469528,
+      "lon": -76.176633412
+    },
+    {
+      "cell_id": "x-070_y+049",
+      "ix": -70,
+      "iy": 49,
+      "lat": 42.518461392,
+      "lon": -72.030966288
+    },
+    {
+      "cell_id": "x-072_y+047",
+      "ix": -72,
+      "iy": 47,
+      "lat": 40.438102492,
+      "lon": -74.10379985
+    },
+    {
+      "cell_id": "x-076_y+049",
+      "ix": -76,
+      "iy": 49,
+      "lat": 42.518461392,
+      "lon": -78.249466975
+    },
+    {
+      "cell_id": "x-067_y+054",
+      "ix": -67,
+      "iy": 54,
+      "lat": 48.053704875,
+      "lon": -68.921715945
+    },
+    {
+      "cell_id": "x-067_y+056",
+      "ix": -67,
+      "iy": 56,
+      "lat": 50.436929945,
+      "lon": -68.921715945
+    },
+    {
+      "cell_id": "x-064_y+053",
+      "ix": -64,
+      "iy": 53,
+      "lat": 46.902325635,
+      "lon": -65.812465601
+    },
+    {
+      "cell_id": "x-067_y+052",
+      "ix": -67,
+      "iy": 52,
+      "lat": 45.774865507,
+      "lon": -68.921715945
+    },
+    {
+      "cell_id": "x-070_y+055",
+      "ix": -70,
+      "iy": 55,
+      "lat": 49.231106177,
+      "lon": -72.030966288
+    }
+  ],
+  "quartets": [
+    {
+      "target_id": "x-079_y+039",
+      "sources": [
+        {
+          "direction": "N",
+          "source_id": "x-078_y+041",
+          "distance_km": 229.089859855
+        },
+        {
+          "direction": "E",
+          "source_id": "x-077_y+040",
+          "distance_km": 219.324509033
+        },
+        {
+          "direction": "S",
+          "source_id": "x-080_y+037",
+          "distance_km": 226.101130042
+        },
+        {
+          "direction": "W",
+          "source_id": "x-081_y+038",
+          "distance_km": 220.603252738
+        }
+      ]
+    },
+    {
+      "target_id": "x-073_y+049",
+      "sources": [
+        {
+          "direction": "N",
+          "source_id": "x-074_y+051",
+          "distance_km": 253.210629848
+        },
+        {
+          "direction": "E",
+          "source_id": "x-070_y+049",
+          "distance_km": 255.48778647
+        },
+        {
+          "direction": "S",
+          "source_id": "x-072_y+047",
+          "distance_km": 246.729549658
+        },
+        {
+          "direction": "W",
+          "source_id": "x-076_y+049",
+          "distance_km": 255.48778647
+        }
+      ]
+    },
+    {
+      "target_id": "x-067_y+054",
+      "sources": [
+        {
+          "direction": "N",
+          "source_id": "x-067_y+056",
+          "distance_km": 265.049102753
+        },
+        {
+          "direction": "E",
+          "source_id": "x-064_y+053",
+          "distance_km": 267.012035513
+        },
+        {
+          "direction": "S",
+          "source_id": "x-067_y+052",
+          "distance_km": 253.33666005
+        },
+        {
+          "direction": "W",
+          "source_id": "x-070_y+055",
+          "distance_km": 263.872526664
+        }
+      ]
+    }
+  ],
+  "evaluation_years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "year_range": [
+    2001,
+    2024
+  ],
+  "target_csv_sha256": "1e6e982069be203b46013284b46eb2ae2c66ed7b028302e5219ba350cf55008c",
+  "pairs_csv_sha256": "048ca9d5961b1f92ee49de943f26561fc64b1deeed581e2f54a84346ff121330",
+  "cell_csv_sha256": "ced4e1fb21c296f2f509a8c75d3c8819b9102d05230b05925f923d6fd769cb0d",
+  "native_index_sha256": "ee31536fa712d36b9ef929a549807a0c9ff9ef20319ae5b7c82aed9e97c3aff3",
+  "notes": "Three newly supported sites with 24/24 labels. Exact original geometry independently verified by table hashes and all 1515 native indices. Same public archive, UTC, valid>=50/100, no fill. Missing values may limit folds. No score-based selection, no main merge."
+}
