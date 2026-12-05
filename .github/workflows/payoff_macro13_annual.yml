@@ -1,0 +1,68 @@
+name: PAYOFF Macro13 eight-target holdout annual acquisition
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    branches:
+      - analysis/payoff-b-macro12-second-annual-tranche-20261205
+    paths:
+      - '.github/workflows/payoff_macro13_annual.yml'
+      - 'scripts/payoff_macro01/acquire_macro13_annual.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.5.5 pyproj==3.8.0
+      - name: Verify pinned baseline and boundary artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl --fail --silent --show-error --location --max-time 90 -H "Authorization: Bearer $GH_TOKEN" "https://api.github.com/repos/${{ github.repository }}/actions/artifacts/15841025496/zip" -o baseline.zip
+          curl --fail --silent --show-error --location --max-time 90 -H "Authorization: Bearer $GH_TOKEN" "https://api.github.com/repos/${{ github.repository }}/actions/artifacts/15910479622/zip" -o boundary.zip
+          echo 'b3fa256e03978a5efb14959b5184ba1b62c4c7f1b11878fde494eba4e2db395f  baseline.zip' | sha256sum -c
+          echo '237e1fa25156620564df573ca1bb204511bc451d99d4dc1304b7344462cd699a  boundary.zip' | sha256sum -c
+      - name: Baseline-only replay, no new environmental requests
+        run: |
+          for target in 0 1 2 3 4 5 6 7; do
+            python scripts/payoff_macro01/acquire_macro13_annual.py --target "$target" --batch 0 --baseline baseline.zip --boundary boundary.zip --out unused --baseline-only
+          done
+  annual:
+    needs: preflight
+    strategy:
+      fail-fast: true
+      max-parallel: 2
+      matrix:
+        target: [0,1,2,3,4,5,6,7]
+        batch: [0,1,2]
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.5.5 pyproj==3.8.0
+      - name: Read exact baseline and boundary artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl --fail --silent --show-error --location --max-time 90 -H "Authorization: Bearer $GH_TOKEN" "https://api.github.com/repos/${{ github.repository }}/actions/artifacts/15841025496/zip" -o baseline.zip
+          curl --fail --silent --show-error --location --max-time 90 -H "Authorization: Bearer $GH_TOKEN" "https://api.github.com/repos/${{ github.repository }}/actions/artifacts/15910479622/zip" -o boundary.zip
+      - run: python scripts/payoff_macro01/acquire_macro13_annual.py --target ${{ matrix.target }} --batch ${{ matrix.batch }} --baseline baseline.zip --boundary boundary.zip --out macro13_raw
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: macro13-annual-${{ matrix.target }}-${{ matrix.batch }}
+          path: macro13_raw/
+          retention-days: 30
