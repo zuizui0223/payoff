@@ -1,0 +1,81 @@
+{
+  "status": "TWO_NEW_HOLDOUT_SUPPORT_NO_SCORES",
+  "date": "2026-12-05",
+  "source_run": 47504803289,
+  "source_pr": 452,
+  "prior_annual_audit_commit": "60d4fb41b8e7e24fcbb80a2709f7fc95148fa4fe",
+  "frame_targets": 77,
+  "baseline_eligible": 50,
+  "annual_targets_audited": 16,
+  "targets": [
+    "x-082_y+039",
+    "x-083_y+043"
+  ],
+  "evaluation_years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "eligible_folds": 32,
+  "years": 24,
+  "area_rows": 43500,
+  "valid_area_rows": 43500,
+  "min_sample_support": 100,
+  "max_sample_support": 100,
+  "coordinate_residual_deg": 1.1644129216392685e-8,
+  "native_index_sha256": "baaae4e1960d99f2747005dd312aad96ca14327cb8a65e968665cd7134817672",
+  "hourly_expected": 105444000,
+  "hourly_finite": 105444000,
+  "range_requests": 6174,
+  "range_bytes": 403034528,
+  "hashes": {
+    "target": "b420db98b90bb1257f01aa30fc9799212d8ce014c7790c5139ab1939670bfde3",
+    "area": "f2b0f963e5cc9c5d2d911c345f9c0282338f28f1b1ece8cc147ae1b18006cf37",
+    "climate_audit": "c93eb57020cee52077a8d464e1dce8be3fc3dc9410a442a92874f6dbe81a14b3",
+    "script": "f33d228dddd5aee52ed6521fbae57fbda48082ad084f99217cb890438b7287f8",
+    "forecast": "f5c1b8394c608e919fb719b2f1e915d5bdb9935ba3706a361e202f5a5a049717",
+    "shrinkage": "9055fffab0acc94a722b8fadb2047b36e9bc06c846ad9449849b6c65d01b430d",
+    "manifest": "512347b7cd4b58df00178405677ce7b90cfc3d98c77b6614f02461e396cd65bd",
+    "support": "0dadc74b18e4947a61031bda4b17b6da5211de5c91e5f33f26b203d2bcd48144",
+    "prior_predictions": "5bc1a6ace243116459c79a03a381622ccaaea2c155b09b8aac79e35d53ba6b3c"
+  },
+  "support_digest": "d674a5c90c051686cb2204ef8e5c20c24fe79a358dc9b1a386f6fce5fe75fefc",
+  "archives": [
+    [
+      "macro15-next-climate-0.zip",
+      15926461034,
+      "2ade6ea01d501fdda7da78ac648c580edc70547cc7ae849015b7fd7a13433b4d"
+    ],
+    [
+      "macro15-next-climate-1.zip",
+      15925999383,
+      "955ce0a559a3d8a8e60d7fc1582cfea8d82283ea0abd66121d955453df68ec6f"
+    ],
+    [
+      "macro15-next-climate-2.zip",
+      15926715229,
+      "feb6c57751c10f8c8deaa113a72ae328a161b390ca0a4756b75f2297a9d92025"
+    ],
+    [
+      "macro15-next-climate-3.zip",
+      15926635349,
+      "96c28a67d5f8b6bb7e0860bf7439e7eaa05134d6a6378a2e097716cfe5082263"
+    ],
+    [
+      "macro15-next-climate-4.zip",
+      15926740588,
+      "e4af51e692ba47bcdc127ae8934a27eb2f49edd4de9bf84fed3105c4d38c206a"
+    ],
+    [
+      "macro15-next-climate-5.zip",
+      15926094430,
+      "94fa3b854fcbbccc826d682239f04e57eb27f2a915e3cddb528f25e0c4d337e0"
+    ]
+  ],
+  "notes": "Independent container replay passed all six ZIP hashes/CRC, all output member hashes, exact 1010 native indices, hourly to daily and area means, source calendar and UTC chunk continuity, range metadata accounting. Full 24 years, no missing area value. Canonical original annual runner CSV and unchanged Macro02/Macro10 code. No new scores opened before this receipt. Two new targets; combine previous three without modification. No population inference, Earth Engine equivalence or main admission."
+}

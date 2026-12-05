@@ -1,0 +1,103 @@
+{
+  "status": "FOURTH_TRANCHE_FIRST2_RAW_AUDIT",
+  "date": "2026-12-05",
+  "source_run": 47503509990,
+  "frame": 77,
+  "baseline_eligible": 50,
+  "annual_targets_audited": 16,
+  "annual_target_years": 384,
+  "reconstructed": 376,
+  "eligible": 136,
+  "hold": 8,
+  "new_reconstructed": 48,
+  "new_eligible": 48,
+  "source_response_hashes_verified": 45,
+  "witness_checks": 288,
+  "targets": [
+    {
+      "id": "x-082_y+039",
+      "eligible": 24,
+      "mean_valid_fraction": 0.9938754351832889,
+      "possible_eval": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "id": "x-083_y+043",
+      "eligible": 24,
+      "mean_valid_fraction": 0.983410211187989,
+      "possible_eval": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    }
+  ],
+  "archives": [
+    [
+      "macro14-annual-0-0.zip",
+      15925493284,
+      "c38d681bdaf023f1dabe5205c7b3ffb1f7d47c0b8da211c25daf29267ebee518"
+    ],
+    [
+      "macro14-annual-0-1.zip",
+      15925209195,
+      "35e2bdaa52de92d99cc17d689af96fc15ec8b667a092917b9f2d52938fad7763"
+    ],
+    [
+      "macro14-annual-0-2.zip",
+      15925583311,
+      "2ab477b1366b6d0fff7e3b03450b0e6af367e0196e64fa76a271806b588db877"
+    ],
+    [
+      "macro14-annual-1-0.zip",
+      15925387694,
+      "c767b906f89bbb17101507ca726c07e6be46b703bba3320cda1b746a4df02cc3"
+    ],
+    [
+      "macro14-annual-1-1.zip",
+      15926245515,
+      "ff618fa9611d166d09849f4819e4c60fed75d3678192bfa4bd2c6c99b51d7732"
+    ],
+    [
+      "macro14-annual-1-2.zip",
+      15926122093,
+      "d167d2b83ed2c9b857262fb8b97bdfd357d5e62fb66e4bff3fb48de18b39bc05"
+    ]
+  ],
+  "boundary_sensitivity": {
+    "target": "x-083_y+043",
+    "part": 1,
+    "row": 177,
+    "col": 181,
+    "signed_boundary_m": -0.00038858702696239496,
+    "exact_nominal_years": 5,
+    "adjacent_year_matches": 24,
+    "local_different_rows": 19,
+    "max_H_delta_days": 0.00019322071325689194,
+    "max_count_delta": 0,
+    "eligibility_stable": true
+  },
+  "hashes": {
+    "annual_audit": "0d2dce389a826b73b1e0bacf7040295ab3ee9c5d618ab9ebba47ae9509b566c5",
+    "boundary": "13143d690861b344a48c9dc9cd1e798c9811e14a85e39a1f1b500c5cdd492948",
+    "diagnostic": "fb044c13b4359ea600fed03761d594db5fb9c0192e94afcd45b973dfcdab0032",
+    "canonical_16": "b420db98b90bb1257f01aa30fc9799212d8ce014c7790c5139ab1939670bfde3",
+    "canonical_new2": "b36f96d9f6089c2c3e084868db92b8ff9c4f95be94d5acdf349e8f4c6eb7a051",
+    "local_new2": "2c33dc810b6406688e439b7dec906d64607037f1c696da0e95e9f3d92e9c8192",
+    "audit_script": "ae3a5e10e2829b512918b1d3a371f131098f0cc70025a86e2554814575a8c838"
+  },
+  "notes": "All six archives CRC and digests, successful source member hashes and point values checked. Initial exact replay stopped on 2002 H difference; one fixed point 0.389 mm from native boundary identified from geometry alone. Adjacent-index sensitivity reproduces all 24 original years with unchanged natural/valid/best counts and annual eligibility. Retain canonical runner data; local variant separate. This is coverage support only, no new forecasts. Remaining fourth-tranche targets continue on #450; no repeats."
+}
