@@ -1,0 +1,43 @@
+name: PAYOFF Macro12 fixed first holdout annual tranche
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    branches:
+      - analysis/payoff-b-macro11-holdout-landcover-20261204
+    paths:
+      - '.github/workflows/payoff_macro12_annual.yml'
+      - 'scripts/payoff_macro01/acquire_macro12_annual.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  annual:
+    strategy:
+      fail-fast: true
+      max-parallel: 2
+      matrix:
+        target: [0,1,2]
+        batch: [0,1,2]
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.5.5 pyproj==3.8.0
+      - name: Verify pinned baseline artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl --fail --silent --show-error --location --max-time 90 -H "Authorization: Bearer $GH_TOKEN" "https://api.github.com/repos/${{ github.repository }}/actions/artifacts/15841581165/zip" -o baseline.zip
+          echo '9c970b06ccc99387a5b13b4c2d2ab36a3a4596392db9bf187c3b61be2e0f6ce2  baseline.zip' | sha256sum -c
+      - run: python scripts/payoff_macro01/acquire_macro12_annual.py --target ${{ matrix.target }} --batch ${{ matrix.batch }} --baseline baseline.zip --out macro12_raw
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: macro12-annual-${{ matrix.target }}-${{ matrix.batch }}
+          path: macro12_raw/
+          retention-days: 30
