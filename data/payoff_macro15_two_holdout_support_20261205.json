@@ -1,0 +1,86 @@
+{
+  "status": "TWO_NEW_HOLDOUTS_SUPPORT_NO_SCORES",
+  "date": "2026-12-05",
+  "source_run": 47503709823,
+  "source_pr": 451,
+  "previous_annual_audit": "8d085166898de473fcd9cae756cabd6f54af06af",
+  "frame_targets": 77,
+  "baseline_eligible": 50,
+  "annual_targets_audited": 14,
+  "targets": [
+    "x-106_y+056",
+    "x-097_y+041"
+  ],
+  "evaluation_years": {
+    "x-106_y+056": [
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "x-097_y+041": [
+      2021,
+      2022,
+      2023,
+      2024
+    ]
+  },
+  "eligible_folds": 22,
+  "years": 24,
+  "area_rows": 43500,
+  "valid_area_rows": 43500,
+  "min_sample_support": 100,
+  "max_sample_support": 100,
+  "coordinate_residual_deg": 1.0769049652026297e-8,
+  "native_index_sha256": "4d07656f3d9581574cee37a933a3259d5a72c72462d5a99a2b5fd7b0fd78c548",
+  "hourly_expected": 105444000,
+  "hourly_finite": 105444000,
+  "range_requests": 6783,
+  "range_bytes": 442945952,
+  "hashes": {
+    "target": "61164978b34066ccb1d6ed1712488ac3f304eef2e9eff46bfb4de3fa77087beb",
+    "area": "7e3c6c916ef41f6909493a6b233c9a906b603df9b938610db844b0c3cb65cf6e",
+    "climate_audit": "704e95eb8783ad8c6cb6ee681034a8c838cd2fdd6574d21f40dc7016036c6789",
+    "script": "26e9c6756c92fcdf51e40eed78c51831aefed9a7585004797ce27ad29f5609ee",
+    "forecast": "f5c1b8394c608e919fb719b2f1e915d5bdb9935ba3706a361e202f5a5a049717",
+    "shrinkage": "9055fffab0acc94a722b8fadb2047b36e9bc06c846ad9449849b6c65d01b430d",
+    "manifest": "4c458a56c7c0502b620feb362b505dad12ef9011be912fb7ac343370cf3a8986"
+  },
+  "support_digest": "c13d0fc4c1c3d4ec701e25165dc9aa6be94c0c3db03dcf6fcb417724725b276b",
+  "archives": [
+    [
+      "macro14-climate-repair-0.zip",
+      15925387759,
+      "fab8b31cdb801f5fa96cdb0c444b18906c2d39d4136061f592c6cbddfff9603f"
+    ],
+    [
+      "macro14-climate-repair-1.zip",
+      15925209629,
+      "ea28f11f0e9f62bfecc0cb296838e65905c901b84eda2eff9fd9a197706eecb3"
+    ],
+    [
+      "macro14-climate-repair-2.zip",
+      15925382737,
+      "443e6972fdd10b134b80ae1d8c79b6725347078b98a54ab98aea5df07474fcfa"
+    ],
+    [
+      "macro14-climate-repair-3.zip",
+      15925348213,
+      "dbbea5db27b8614b80c0d1c65ae49d9795f2070d1efa3ac0ff2065a08d4a4610"
+    ],
+    [
+      "macro14-climate-repair-4.zip",
+      15925753625,
+      "bef6f8ea28fc36e45f77008235ce0d37ace8511a43be91c7d2ddb15ed5e5d90b"
+    ],
+    [
+      "macro14-climate-repair-5.zip",
+      15925936812,
+      "0edb1b275373589544aeaaac8d7f4cd3f6663e87d2ed41886e72be990f857dc7"
+    ]
+  ],
+  "notes": "Six repaired climate jobs succeeded. All ZIP digests/CRC and output member hashes, all 1010 exact native sample indices, independently recomputed nearest mapping, UTC annual/chunk date support and range accounting checked in container. Hourly values recomputed to daily and 100-point area means. Original runner annual target CSV is canonical (already audited), local boundary variant retained for sensitivity. Unchanged Macro02 and Macro10 hashes; no new score opened before this receipt. Score two new targets, combine previous first holdout without changing it, report target-equal mean and common 2021–24, chronological fraction. No population inference or main admission. No main merge."
+}
