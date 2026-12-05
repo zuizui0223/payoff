@@ -1,0 +1,140 @@
+{
+  "status": "ANNUAL_FIRST_TRANCHE_AUDIT_NO_SCORES",
+  "date": "2026-12-05",
+  "source_run": 47469549442,
+  "source_pr": 445,
+  "frame_targets": 77,
+  "baseline_eligible": 50,
+  "attempted_targets": 3,
+  "planned_years": 72,
+  "reconstructed": 64,
+  "eligible": 24,
+  "requests": 276,
+  "received": 275,
+  "point_checks": 1888,
+  "summary": [
+    {
+      "target": "x-172_y+067",
+      "reconstructed": 16,
+      "eligible": 0,
+      "hold_years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "possible_eval": [],
+      "maximum_possible_eval_even_if_all_hold_eligible": [],
+      "mean_valid_fraction": 0.09604273722725928
+    },
+    {
+      "target": "x-152_y+067",
+      "reconstructed": 24,
+      "eligible": 0,
+      "hold_years": [],
+      "possible_eval": [],
+      "maximum_possible_eval_even_if_all_hold_eligible": [],
+      "mean_valid_fraction": 0.2600231393028489
+    },
+    {
+      "target": "x-140_y+067",
+      "reconstructed": 24,
+      "eligible": 24,
+      "hold_years": [],
+      "possible_eval": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "maximum_possible_eval_even_if_all_hold_eligible": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "mean_valid_fraction": 0.6507673912493357
+    }
+  ],
+  "failed_request": {
+    "name": "x-172_y+067_p2_h10v02_point_2017_2024",
+    "http_status": 502,
+    "source_refused": false,
+    "affected_years": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "disposition": "HOLD. Missing provenance witness, not ecological quality failure. No immediate retry needed for support: even all 8 held labels eligible cannot yield any fold meeting 15 earlier labels."
+  },
+  "hashes": {
+    "audit": "5977fd8bdfd5e808424f2c7717ebe1c3c1f75164949b9f28b7de6035019d5e4f",
+    "targets_csv": "ebec5716b73441085b06561d5380e48a127d1cc4f5f7c10023c8c3727806af5a",
+    "audit_script": "fca722918a3cf0744ced987ef0a78bef274a7c52d879f2f6fb6006493651d8fe"
+  },
+  "archives": [
+    [
+      "macro12-annual-0-0.zip",
+      15912090253,
+      "ca48529ae8fff7d2965ce113ddcb56a23c54b015fd560e7cef6e21607fa6a9fb"
+    ],
+    [
+      "macro12-annual-0-1.zip",
+      15911791353,
+      "e21056e4bc88f518b3a0b20029ce305f97cecb422341a4f3fb66e1538aa5e5ed"
+    ],
+    [
+      "macro12-annual-0-2.zip",
+      15911442734,
+      "a05c21b0267c668de3b43680271c031bea1969ed406280130c27fba4984e3048"
+    ],
+    [
+      "macro12-annual-1-0.zip",
+      15911977495,
+      "ae6667dad836a92aa6f0e58badcb44cb2c695559cc47016905cb91bc99a4dca9"
+    ],
+    [
+      "macro12-annual-1-1.zip",
+      15912069100,
+      "a9520f8050893eb7cf3c0bd221f25753e19c69593e0db5b3bfea5de5a9ada2ca"
+    ],
+    [
+      "macro12-annual-1-2.zip",
+      15912441323,
+      "4bbf134fd618eb10754a0161e2ac2e56565da536f1b98efd2de468f33933b6dd"
+    ],
+    [
+      "macro12-annual-2-0.zip",
+      15912676169,
+      "aaf56855b6319aac3275cd29d65045300db246c55f0598a1e56fdba564474e8b"
+    ],
+    [
+      "macro12-annual-2-1.zip",
+      15912381807,
+      "e991af9ad759890abfce49ec312787aeed870985afe0854d64179117b046c480"
+    ],
+    [
+      "macro12-annual-2-2.zip",
+      15912756044,
+      "2458cf4fd9b078a7d6126b29758b649e3c1c3bc98a577c8327150d9a54cccb8f"
+    ]
+  ],
+  "notes": "All nine original archive digests/CRC and 275 successful response hashes verified independently in container, all 64 reconstructed target-year counts and labels exactly match runner. 1888 point/array checks. One 502 witness unavailable. All 77 frame retained, 50 baseline eligible; first three tested, remaining 47 pending, 1 new target with possible 8 evaluation years. No scores, climate not yet acquired. Local audit script and full tables retained."
+}
