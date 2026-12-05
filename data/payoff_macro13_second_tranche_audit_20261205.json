@@ -1,0 +1,128 @@
+{
+  "status": "SECOND_TRANCHE_INDEPENDENT_RAW_AUDIT",
+  "date": "2026-12-05",
+  "source_run": 47473449693,
+  "source_pr": 448,
+  "frame": 77,
+  "baseline_eligible": 50,
+  "annual_targets_checked": 6,
+  "annual_target_years": 144,
+  "annual_reconstructed": 136,
+  "annual_eligible": 24,
+  "annual_hold": 8,
+  "new_reconstructed": 72,
+  "new_eligible": 0,
+  "source_responses": 156,
+  "witness_checks": 1152,
+  "summary": [
+    [
+      "x-172_y+067",
+      16,
+      0,
+      8,
+      0.09604273722725926,
+      0.1587882375097527
+    ],
+    [
+      "x-152_y+067",
+      24,
+      0,
+      0,
+      0.26002313930284887,
+      0.4622595847662718
+    ],
+    [
+      "x-140_y+067",
+      24,
+      24,
+      0,
+      0.6507673912493357,
+      0.7685046941822506
+    ],
+    [
+      "x-121_y+057",
+      24,
+      0,
+      0,
+      0.13825723611061294,
+      0.1770022596033141
+    ],
+    [
+      "x-124_y+065",
+      24,
+      0,
+      0,
+      0.10262290363225583,
+      0.1678832116788321
+    ],
+    [
+      "x-111_y+045",
+      24,
+      0,
+      0,
+      0.02109144917233675,
+      0.0368386310551437
+    ]
+  ],
+  "summary_fields": [
+    "target",
+    "reconstructed",
+    "eligible",
+    "hold",
+    "mean_valid_fraction",
+    "max_valid_fraction"
+  ],
+  "archives": [
+    [
+      "macro12-second-annual-0-0.zip",
+      15912194063,
+      "32fb4e8e96c937fdc26da8222be5bd9a81c05a13d77f20dac4d7ab36002f44df"
+    ],
+    [
+      "macro12-second-annual-0-1.zip",
+      15912856563,
+      "adea50e40c02d26aa4783a88bfa4fda767f31544c640c88fddefe12b8e8d8cdf"
+    ],
+    [
+      "macro12-second-annual-0-2.zip",
+      15913425457,
+      "281cf33dcd4983904878e7c7f3f8c678cf5d8a1bbf601b17e7aa6373a1eab623"
+    ],
+    [
+      "macro12-second-annual-1-0.zip",
+      15912828514,
+      "7612bec5e05e6ecb654803fd0bbee5bf0820860cd1b213c0b2299ea8fc640971"
+    ],
+    [
+      "macro12-second-annual-1-1.zip",
+      15913206622,
+      "aa02d3afffff72e5ce7b11b49cebb0401df806fa6780fd85f8749f44f5d9e215"
+    ],
+    [
+      "macro12-second-annual-1-2.zip",
+      15912244671,
+      "470b590464a870c90af4a5a4a483c3a234be725bf71427f548f7b3b3617216d6"
+    ],
+    [
+      "macro12-second-annual-2-0.zip",
+      15912334750,
+      "51b321680ff3ce5cfe21258671e9b62b9170c2b18ae32337081ec1b4dce7d1c7"
+    ],
+    [
+      "macro12-second-annual-2-1.zip",
+      15912969145,
+      "e70dc9107af12434f41405e68172b2959fc68a2b3045dcb2bb1d41a9c3139c8a"
+    ],
+    [
+      "macro12-second-annual-2-2.zip",
+      15913311805,
+      "862083a101990992f955f919914473278a7c1d3a6b1f4e9e6c77620c09523cd5"
+    ]
+  ],
+  "hashes": {
+    "annual_targets_first6": "3a91e8e84271c213509c78b2e7c363941b7369982cf4f7d80fa57f790bf431d2",
+    "second_annual_targets": "f0bccc71d2c7b171e78965db69b3244782105229539e496a661bb6bdca3bb74d",
+    "audit_script": "33f3122bf7521adc9dd31340c3953948debc94874b8faeb075d6601c61238b59"
+  },
+  "notes": "All 9 new ZIP digests and CRC, 156 member digests, native geometry, annual dates and point C061 provenance, and all 72 annual rows exactly reproduced by local independent replay. Prior first-three CSV reused after prior independent audit. Three additional targets have zero eligible years; no weather needed under unchanged 15 earlier-year rule. First independent score remains unchanged, no new score. All 77 frame retained."
+}
