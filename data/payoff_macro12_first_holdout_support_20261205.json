@@ -1,0 +1,65 @@
+{
+  "status": "FIRST_HOLDOUT_SUPPORT_NO_SCORES",
+  "date": "2026-12-05",
+  "target": "x-140_y+067",
+  "source_run": 47473360402,
+  "annual_source_run": 47469549442,
+  "annual_audit_commit": "ecec6846a06c458235e17f0f93fe99585248020c",
+  "source_manifest_sha256": "b55755fa253c9802bb1b6610ea850998045a5607ef8f5658cddf736871e1cbf7",
+  "annual_audit_sha256": "5977fd8bdfd5e808424f2c7717ebe1c3c1f75164949b9f28b7de6035019d5e4f",
+  "point_sha256": "a114e58099d07df54565c014b77a4bbc4f8c6d0370c199d3663d112654020346",
+  "forecast_sha256": "f5c1b8394c608e919fb719b2f1e915d5bdb9935ba3706a361e202f5a5a049717",
+  "shrinkage_sha256": "9055fffab0acc94a722b8fadb2047b36e9bc06c846ad9449849b6c65d01b430d",
+  "validator_sha256": "a6009a51ff43b2908df15eb65a2ee7df67916927501ad8174f020bea591aa2cc",
+  "area_daily_sha256": "b66a903c01ebaa00efaebccac6d4945b1033011103c27acec7a7a36c3e7462be",
+  "support_digest": "1472c582cf4a151f69569fe9a48df28dd0993d3c42257feb1b46db054541b8e0",
+  "years": 24,
+  "area_rows": 21750,
+  "valid_area_rows": 21750,
+  "range_bytes": 245617056,
+  "range_requests": 3772,
+  "eligible_folds": 16,
+  "eval_years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "archives": [
+    [
+      "macro12-first-climate-0.zip",
+      15912986695,
+      "2e9a5e707c0eb8fcb70e5e3c633d1b67ac342c17f32294452595dbaddc8c497a"
+    ],
+    [
+      "macro12-first-climate-1.zip",
+      15912632690,
+      "724971aec67e8fb6402339bda0ff7f378fcc5f4b5cf70955734e80a0429ec2de"
+    ],
+    [
+      "macro12-first-climate-2.zip",
+      15912432928,
+      "c43f2d5235e194b13800f101d8ea4ab0c1809f5bd8c182160b90fbbc02f4bdfb"
+    ],
+    [
+      "macro12-first-climate-3.zip",
+      15912747881,
+      "399e46ae8c6df2523f61380f9c8bc960a0d859321aa55acddb52294dc52a69a7"
+    ],
+    [
+      "macro12-first-climate-4.zip",
+      15913067040,
+      "d5d88803790d5c174ffa8639867a6d4c03333a614f8d17fc04715727496277a7"
+    ],
+    [
+      "macro12-first-climate-5.zip",
+      15912608185,
+      "622fc6086b2dab7f2be5af24bfb97ff888fa3ac43f7f9354b2602d9c751d0d8a"
+    ]
+  ],
+  "notes": "All six climate archive digests and CRC, member hashes, sample geometry, native indices, UTC chunk coverage, daily and area means independently checked from raw hourly arrays. No climate API cross-check at new site; same earlier verified source product, not Earth Engine equivalence. Both nominal/actual supports eligible 2017–24. Same exact frozen Macro02 forecast and Macro10 shrinkage code. No scores opened before receipt, no main admission, 1 of 50 independent baseline candidates currently forecast-ready. Second annual tranche underway."
+}
