@@ -1,0 +1,152 @@
+{
+  "status": "NEXT_TWO_HOLDOUT_CLIMATE_SUPPORT_ONLY",
+  "date": "2026-12-05",
+  "annual_audit_commit": "60d4fb41b8e7e24fcbb80a2709f7fc95148fa4fe",
+  "targets": [
+    "x-082_y+039",
+    "x-083_y+043"
+  ],
+  "cells": [
+    {
+      "cell_id": "x-082_y+039",
+      "ix": -82,
+      "iy": 39,
+      "lat": 32.662975234,
+      "lon": -84.467967661
+    },
+    {
+      "cell_id": "x-081_y+041",
+      "ix": -81,
+      "iy": 41,
+      "lat": 34.537557845,
+      "lon": -83.43155088
+    },
+    {
+      "cell_id": "x-080_y+038",
+      "ix": -80,
+      "iy": 38,
+      "lat": 31.740127558,
+      "lon": -82.395134099
+    },
+    {
+      "cell_id": "x-081_y+037",
+      "ix": -81,
+      "iy": 37,
+      "lat": 30.826210259,
+      "lon": -83.43155088
+    },
+    {
+      "cell_id": "x-084_y+038",
+      "ix": -84,
+      "iy": 38,
+      "lat": 31.740127558,
+      "lon": -86.540801224
+    },
+    {
+      "cell_id": "x-083_y+043",
+      "ix": -83,
+      "iy": 43,
+      "lat": 36.454551562,
+      "lon": -85.504384443
+    },
+    {
+      "cell_id": "x-082_y+045",
+      "ix": -82,
+      "iy": 45,
+      "lat": 38.419301867,
+      "lon": -84.467967661
+    },
+    {
+      "cell_id": "x-080_y+043",
+      "ix": -80,
+      "iy": 43,
+      "lat": 36.454551562,
+      "lon": -82.395134099
+    },
+    {
+      "cell_id": "x-082_y+041",
+      "ix": -82,
+      "iy": 41,
+      "lat": 34.537557845,
+      "lon": -84.467967661
+    },
+    {
+      "cell_id": "x-086_y+043",
+      "ix": -86,
+      "iy": 43,
+      "lat": 36.454551562,
+      "lon": -88.613634786
+    }
+  ],
+  "quartets": [
+    {
+      "target_id": "x-082_y+039",
+      "sources": [
+        {
+          "direction": "N",
+          "source_id": "x-081_y+041",
+          "distance_km": 229.089859855
+        },
+        {
+          "direction": "E",
+          "source_id": "x-080_y+038",
+          "distance_km": 220.603252738
+        },
+        {
+          "direction": "S",
+          "source_id": "x-081_y+037",
+          "distance_km": 226.101130042
+        },
+        {
+          "direction": "W",
+          "source_id": "x-084_y+038",
+          "distance_km": 220.603252738
+        }
+      ]
+    },
+    {
+      "target_id": "x-083_y+043",
+      "sources": [
+        {
+          "direction": "N",
+          "source_id": "x-082_y+045",
+          "distance_km": 236.560023
+        },
+        {
+          "direction": "E",
+          "source_id": "x-080_y+043",
+          "distance_km": 278.7117895
+        },
+        {
+          "direction": "S",
+          "source_id": "x-082_y+041",
+          "distance_km": 232.546751021
+        },
+        {
+          "direction": "W",
+          "source_id": "x-086_y+043",
+          "distance_km": 278.7117895
+        }
+      ]
+    }
+  ],
+  "evaluation_years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "year_range": [
+    2001,
+    2024
+  ],
+  "target_csv_sha256": "1e6e982069be203b46013284b46eb2ae2c66ed7b028302e5219ba350cf55008c",
+  "pairs_csv_sha256": "048ca9d5961b1f92ee49de943f26561fc64b1deeed581e2f54a84346ff121330",
+  "cell_csv_sha256": "ced4e1fb21c296f2f509a8c75d3c8819b9102d05230b05925f923d6fd769cb0d",
+  "native_index_sha256": "baaae4e1960d99f2747005dd312aad96ca14327cb8a65e968665cd7134817672",
+  "notes": "Both new targets pass all 24 years of original fixed satellite QA. Exact fixed Macro10 geometry table hashes verified; no selection by forecast score. Ten cells, 1010 exact native index mapping. Same public annual/chunk retrieval, original bounds and date/area checks; only new targets, no repeat of earlier weather. All 77 retained, no main merge."
+}
