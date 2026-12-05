@@ -1,0 +1,300 @@
+{
+  "status": "THIRD_TRANCHE_RAW_AUDIT_WITH_BOUNDARY_SENSITIVITY",
+  "date": "2026-12-05",
+  "source_run": 47482287493,
+  "source_pr": 449,
+  "frame": 77,
+  "baseline_eligible": 50,
+  "annual_targets_checked": 14,
+  "annual_target_years": 336,
+  "reconstructed": 328,
+  "eligible": 88,
+  "hold": 8,
+  "new_reconstructed": 192,
+  "new_eligible": 64,
+  "new_source_responses": 339,
+  "new_witness_checks": 2400,
+  "archives": [
+    {
+      "file": "macro13-annual-0-0.zip",
+      "id": 15916008480,
+      "sha256": "212130fa1f21ce2f839706d04e2e4d06efa22a9957342e6ded67537e3ffa5c7a",
+      "bytes": 2149904
+    },
+    {
+      "file": "macro13-annual-0-1.zip",
+      "id": 15916369833,
+      "sha256": "905c633c7eb7ae676982caadf73539770eac7e261994d52561a3f90021dd0352",
+      "bytes": 2252879
+    },
+    {
+      "file": "macro13-annual-0-2.zip",
+      "id": 15917310619,
+      "sha256": "78c9dbe9d4a5c5ade1ccbdd3e2207641e629e0515d585085dbe90bb8053db3ab",
+      "bytes": 2305736
+    },
+    {
+      "file": "macro13-annual-1-0.zip",
+      "id": 15917335642,
+      "sha256": "38d1e8f1a7587d2bce733c19df6c4e8dae23f159765350a3312aeece5306ed59",
+      "bytes": 1731552
+    },
+    {
+      "file": "macro13-annual-1-1.zip",
+      "id": 15917425469,
+      "sha256": "cc512ff40c30795238d5cfceb52a73450f628fd0a43b46df718caf06e92811af",
+      "bytes": 1742858
+    },
+    {
+      "file": "macro13-annual-1-2.zip",
+      "id": 15917042478,
+      "sha256": "16425c3c4f9e09b19756269b5ffe22afafc66717daea5d33a4bad4af69217f7f",
+      "bytes": 1814090
+    },
+    {
+      "file": "macro13-annual-2-0.zip",
+      "id": 15917166873,
+      "sha256": "624245eb803b352fcadfaca8d54a14198bd62eedbdc86bd2367b0ed748e1828a",
+      "bytes": 423530
+    },
+    {
+      "file": "macro13-annual-2-1.zip",
+      "id": 15917440746,
+      "sha256": "072f75cf10b2ff7e0480fb4782f46fa24cea5b8c140ee3881394774c3ccb00fd",
+      "bytes": 402271
+    },
+    {
+      "file": "macro13-annual-2-2.zip",
+      "id": 15916029539,
+      "sha256": "a9fa29753e4534e4670b3b21fafcde3d9e9eb342ceb34965dc5088fd82c8f0d6",
+      "bytes": 390255
+    },
+    {
+      "file": "macro13-annual-3-0.zip",
+      "id": 15917142521,
+      "sha256": "c80dab90e2f8a1cc1c2060adaa655a87d844d270e33be99c0bc28243fbbb0d59",
+      "bytes": 1326328
+    },
+    {
+      "file": "macro13-annual-3-1.zip",
+      "id": 15916963014,
+      "sha256": "d5ca673eaee05a684eb8d527a3b436dfaf10e64d320a691513f397f81ac21d41",
+      "bytes": 1387585
+    },
+    {
+      "file": "macro13-annual-3-2.zip",
+      "id": 15916234907,
+      "sha256": "afb4f4d77d3c5b26e545b86a84ac3ce9eb49f17138314f89ccbbee7fc9a9074b",
+      "bytes": 1418798
+    },
+    {
+      "file": "macro13-annual-4-0.zip",
+      "id": 15917506442,
+      "sha256": "5af5ad70623cb1f0c8afdb71094b2e86218d683b7588b25dea22a8e7b10e207e",
+      "bytes": 1894467
+    },
+    {
+      "file": "macro13-annual-4-1.zip",
+      "id": 15917575968,
+      "sha256": "bc0c2c3e54da29888bc5504285d94dc6b143e98c122353681c9eae6ed6f71bd0",
+      "bytes": 2300687
+    },
+    {
+      "file": "macro13-annual-4-2.zip",
+      "id": 15917263163,
+      "sha256": "eba3a4738dfed2ef9adaaedb86320970a855a5e807398c2bf09a1708f06b58f0",
+      "bytes": 2450130
+    },
+    {
+      "file": "macro13-annual-5-0.zip",
+      "id": 15916574813,
+      "sha256": "0cf153860a84b9187c148530d3230682c775f951645c1ede38a767712fcf9c4b",
+      "bytes": 830095
+    },
+    {
+      "file": "macro13-annual-5-1.zip",
+      "id": 15916634500,
+      "sha256": "ce8a8116180db76b783fb96ebe32996c52188ea28102ca29d06603ba442b0cc6",
+      "bytes": 812419
+    },
+    {
+      "file": "macro13-annual-5-2.zip",
+      "id": 15917313552,
+      "sha256": "24c6a5811ca30d2827ddd676b2bf8710e3455dc0d1065657de9573ef0dc8c316",
+      "bytes": 789677
+    },
+    {
+      "file": "macro13-annual-6-0.zip",
+      "id": 15917084457,
+      "sha256": "94a748d41b9fa9a6e0c01a7cbe0e3a749899892abb5a3213385a2f15be31b147",
+      "bytes": 1037265
+    },
+    {
+      "file": "macro13-annual-6-1.zip",
+      "id": 15917725954,
+      "sha256": "b2b73eb8b56d392d430288591e0f9f15f7916abef8bef4d6174122dbf5e2f1c6",
+      "bytes": 971593
+    },
+    {
+      "file": "macro13-annual-6-2.zip",
+      "id": 15917532679,
+      "sha256": "f78803fc1285c14b5b881e807c8f1c3023c76cbb5e13530c2fb03d89583264ea",
+      "bytes": 1024545
+    },
+    {
+      "file": "macro13-annual-7-0.zip",
+      "id": 15917836075,
+      "sha256": "9effe84469185e9ca5b4d5188eeec9132be2bc7acfc5be6fc467528f1a4326d6",
+      "bytes": 2087049
+    },
+    {
+      "file": "macro13-annual-7-1.zip",
+      "id": 15917453232,
+      "sha256": "8e0c714144a201881435c4d9cb39da565771d745e19237bcf181f0620f7c1165",
+      "bytes": 2417165
+    },
+    {
+      "file": "macro13-annual-7-2.zip",
+      "id": 15917732138,
+      "sha256": "fbd86161cea3f6f3967cf8059d882c3ee4d57ecf555f6eaf778828fc2d95cdf0",
+      "bytes": 2501429
+    }
+  ],
+  "fields": [
+    "target",
+    "eligible_years",
+    "possible_eval_years"
+  ],
+  "summary": [
+    [
+      "x-172_y+067",
+      0,
+      []
+    ],
+    [
+      "x-152_y+067",
+      0,
+      []
+    ],
+    [
+      "x-140_y+067",
+      24,
+      [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    ],
+    [
+      "x-121_y+057",
+      0,
+      []
+    ],
+    [
+      "x-124_y+065",
+      0,
+      []
+    ],
+    [
+      "x-111_y+045",
+      0,
+      []
+    ],
+    [
+      "x-111_y+054",
+      15,
+      []
+    ],
+    [
+      "x-112_y+065",
+      0,
+      []
+    ],
+    [
+      "x-105_y+039",
+      0,
+      []
+    ],
+    [
+      "x-106_y+056",
+      23,
+      [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    ],
+    [
+      "x-103_y+065",
+      0,
+      []
+    ],
+    [
+      "x-099_y+039",
+      6,
+      []
+    ],
+    [
+      "x-097_y+041",
+      20,
+      [
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    ],
+    [
+      "x-100_y+065",
+      0,
+      []
+    ]
+  ],
+  "boundary_sensitivity": {
+    "target": "x-106_y+056",
+    "local_runner_different_year_rows": 23,
+    "max_H_difference_days": 0.0010532783287970915,
+    "max_count_difference": 1,
+    "candidates": [
+      {
+        "part": 0,
+        "row": 5,
+        "col": 178,
+        "signed_boundary_m": -0.00009661724610293187
+      },
+      {
+        "part": 1,
+        "row": 119,
+        "col": 1,
+        "signed_boundary_m": -0.00011298632646227836
+      }
+    ],
+    "four_combinations_exact_year_matches": [
+      1,
+      4,
+      2,
+      24
+    ],
+    "all_QA_unchanged": true,
+    "canonical": "Original pinned runner arrays and annual receipt outputs; independent local variant is sensitivity, not substituted or selected by score.",
+    "notes": "Geometry-defined two near-boundary samples; adjacent variants compatible with runner; exact numerical cause not established. Initial strict row equality failed; diagnostic then bounded discrepancy by site/fields and counts, rerun succeeded. No eligibility change."
+  },
+  "hashes": {
+    "audit": "55114fac8980eb0cb0e3143cc3d82f6399236c5018701a6595193917eaf86c86",
+    "audit_script": "318d50a4ae0de952aa4e22d74ff6e901f073cff16bde8b2dd81fbaedb336997b",
+    "canonical_first14_csv": "61164978b34066ccb1d6ed1712488ac3f304eef2e9eff46bfb4de3fa77087beb",
+    "canonical_third_csv": "80e65e3f5e7a277ddaa83b7e835d5cfcd2c757175a7ae164e3f2f1089dad8e9b",
+    "boundary_sensitivity": "366d4d81743401339d361cb7dd9872fc0f815932ed1eed1661af3614bf6da0c5",
+    "boundary_script": "e9c516b773aa401e631bdf4c6eea5d2157165e70049757d4d7cb3e9cf97760d1"
+  },
+  "notes": "All 24 ZIP digests and CRC, 339 successful source response hashes and 2400 C061 point/array checks verified. All 192 annual labels reconstructed. Exact local-runner rows 169/192; 23 small differences on one target documented separately, all eligibility matches. Source provenance and natural masks unchanged; no new forecasts. First holdout scored previously; two additional candidates meet phenology training support. Remaining annual candidates 36."
+}

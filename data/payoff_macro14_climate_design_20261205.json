@@ -1,0 +1,160 @@
+{
+  "status": "TWO_NEW_HOLDOUT_CLIMATE_SUPPORT_BEFORE_SCORES",
+  "date": "2026-12-05",
+  "annual_audit_commit": "8d085166898de473fcd9cae756cabd6f54af06af",
+  "frame_targets": 77,
+  "baseline_eligible": 50,
+  "targets": [
+    "x-106_y+056",
+    "x-097_y+041"
+  ],
+  "evaluation_years": {
+    "x-106_y+056": [
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "x-097_y+041": [
+      2021,
+      2022,
+      2023,
+      2024
+    ]
+  },
+  "cells": [
+    {
+      "cell_id": "x-106_y+056",
+      "ix": -106,
+      "iy": 56,
+      "lat": 50.436929945,
+      "lon": -109.341970408
+    },
+    {
+      "cell_id": "x-106_y+058",
+      "ix": -106,
+      "iy": 58,
+      "lat": 52.94532917,
+      "lon": -109.341970408
+    },
+    {
+      "cell_id": "x-103_y+057",
+      "ix": -103,
+      "iy": 57,
+      "lat": 51.673936916,
+      "lon": -106.232720065
+    },
+    {
+      "cell_id": "x-106_y+054",
+      "ix": -106,
+      "iy": 54,
+      "lat": 48.053704875,
+      "lon": -109.341970408
+    },
+    {
+      "cell_id": "x-109_y+057",
+      "ix": -109,
+      "iy": 57,
+      "lat": 51.673936916,
+      "lon": -112.451220752
+    },
+    {
+      "cell_id": "x-097_y+041",
+      "ix": -97,
+      "iy": 41,
+      "lat": 34.537557845,
+      "lon": -100.014219378
+    },
+    {
+      "cell_id": "x-096_y+043",
+      "ix": -96,
+      "iy": 43,
+      "lat": 36.454551562,
+      "lon": -98.977802597
+    },
+    {
+      "cell_id": "x-095_y+040",
+      "ix": -95,
+      "iy": 40,
+      "lat": 33.595267941,
+      "lon": -97.941385816
+    },
+    {
+      "cell_id": "x-096_y+039",
+      "ix": -96,
+      "iy": 39,
+      "lat": 32.662975234,
+      "lon": -98.977802597
+    },
+    {
+      "cell_id": "x-099_y+040",
+      "ix": -99,
+      "iy": 40,
+      "lat": 33.595267941,
+      "lon": -102.08705294
+    }
+  ],
+  "quartets": [
+    {
+      "target_id": "x-106_y+056",
+      "sources": [
+        {
+          "direction": "N",
+          "source_id": "x-106_y+058",
+          "distance_km": 279.08810259
+        },
+        {
+          "direction": "E",
+          "source_id": "x-103_y+057",
+          "distance_km": 257.770597016
+        },
+        {
+          "direction": "S",
+          "source_id": "x-106_y+054",
+          "distance_km": 265.049102753
+        },
+        {
+          "direction": "W",
+          "source_id": "x-109_y+057",
+          "distance_km": 257.770597016
+        }
+      ]
+    },
+    {
+      "target_id": "x-097_y+041",
+      "sources": [
+        {
+          "direction": "N",
+          "source_id": "x-096_y+043",
+          "distance_km": 232.546751021
+        },
+        {
+          "direction": "E",
+          "source_id": "x-095_y+040",
+          "distance_km": 218.027895357
+        },
+        {
+          "direction": "S",
+          "source_id": "x-096_y+039",
+          "distance_km": 229.089859855
+        },
+        {
+          "direction": "W",
+          "source_id": "x-099_y+040",
+          "distance_km": 218.027895357
+        }
+      ]
+    }
+  ],
+  "target_csv_sha256": "1e6e982069be203b46013284b46eb2ae2c66ed7b028302e5219ba350cf55008c",
+  "pairs_csv_sha256": "048ca9d5961b1f92ee49de943f26561fc64b1deeed581e2f54a84346ff121330",
+  "cell_csv_sha256": "ced4e1fb21c296f2f509a8c75d3c8819b9102d05230b05925f923d6fd769cb0d",
+  "year_range": [
+    2001,
+    2024
+  ],
+  "notes": "Original validation geometry tables hash verified locally. Two additional targets pass fixed historical support only, no skill access. Ten unique cells, 100 equal-area points and one diagnostic center per cell. All 24 years, same public annual/chunk source, no fill, source guards unchanged. Canonical satellite labels are original runner values; explicit local boundary variant retained for later sensitivity. No score or main merge."
+}
