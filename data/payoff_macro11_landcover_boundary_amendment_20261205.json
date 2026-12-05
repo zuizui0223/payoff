@@ -1,0 +1,126 @@
+{
+  "status": "LANDCOVER_FULL_FRAME_AUDIT_WITH_BOUNDARY_AMENDMENT",
+  "date": "2026-12-05",
+  "prior_receipt_blob": "82c50e97a6a2cbb3205e95e4c59743b344232882",
+  "source_run": 47469651330,
+  "source_artifact": 15910479622,
+  "probe_sha256": "237e1fa25156620564df573ca1bb204511bc451d99d4dc1304b7344462cd699a",
+  "point_witnesses_matched": 4,
+  "prior_targets": 77,
+  "reconstructed": 77,
+  "baseline_eligible": 50,
+  "baseline_ineligible": 27,
+  "hold": 0,
+  "eligible_ids": [
+    "x-172_y+067",
+    "x-152_y+067",
+    "x-140_y+067",
+    "x-121_y+057",
+    "x-124_y+065",
+    "x-111_y+045",
+    "x-111_y+054",
+    "x-112_y+065",
+    "x-105_y+039",
+    "x-106_y+056",
+    "x-103_y+065",
+    "x-099_y+039",
+    "x-097_y+041",
+    "x-100_y+065",
+    "x-082_y+039",
+    "x-083_y+043",
+    "x-085_y+067",
+    "x-079_y+039",
+    "x-073_y+049",
+    "x-067_y+054",
+    "x-070_y+066",
+    "x+002_y+050",
+    "x+009_y+065",
+    "x+019_y+049",
+    "x+013_y+066",
+    "x+023_y+067",
+    "x+038_y+065",
+    "x+045_y+045",
+    "x+044_y+055",
+    "x+047_y+066",
+    "x+058_y+065",
+    "x+064_y+052",
+    "x+060_y+066",
+    "x+075_y+055",
+    "x+078_y+066",
+    "x+086_y+039",
+    "x+083_y+066",
+    "x+098_y+039",
+    "x+090_y+065",
+    "x+103_y+039",
+    "x+102_y+067",
+    "x+113_y+055",
+    "x+119_y+065",
+    "x+122_y+066",
+    "x+131_y+055",
+    "x+134_y+067",
+    "x+147_y+065",
+    "x+155_y+067",
+    "x+165_y+066",
+    "x+170_y+067"
+  ],
+  "amended_rows": [
+    {
+      "cell_id": "x-111_y+054",
+      "natural_samples": 36418,
+      "natural_fraction": 0.91045,
+      "classified_samples": 40000,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        36418,
+        36418,
+        36418,
+        36418,
+        36418
+      ],
+      "original_point_class": 1,
+      "original_area_class": 8,
+      "distance_to_boundary_m": 0.12815709465319142,
+      "interior_classes": [
+        8,
+        1
+      ],
+      "overlap_pixel_matches": [
+        1575
+      ],
+      "baseline_archive_sha256": "b3fa256e03978a5efb14959b5184ba1b62c4c7f1b11878fde494eba4e2db395f"
+    },
+    {
+      "cell_id": "x+134_y+067",
+      "natural_samples": 30223,
+      "natural_fraction": 0.755575,
+      "classified_samples": 40000,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        30223,
+        30224,
+        30224,
+        30224,
+        30224
+      ],
+      "original_point_class": 10,
+      "original_area_class": 7,
+      "distance_to_boundary_m": 0.2767887045963516,
+      "interior_classes": [
+        7,
+        10
+      ],
+      "overlap_pixel_matches": [
+        927,
+        816,
+        784
+      ],
+      "baseline_archive_sha256": "92c16de4d844becf67a7057c878fbf73d13949e9338fdd1293249445592f74cc"
+    }
+  ],
+  "local_hashes": {
+    "audit_script": "441b2b55d89d529a9f4c21886bd81c29d0655839b1436c404a547ed1b9c79452",
+    "boundary_result": "28e687a4a59741d7c274c94f5da8382d5381692ffe3e11596dc62b3d58b575de",
+    "coverage_amended": "6057e1a93c829ec4243851f3670aa0ef4e23fbd9dbac306b68c43d45589a5910"
+  },
+  "notes": "Original near-boundary discrepancies preserved, no assertion about provider implementation mechanism. Four independently acquired adjacent native interior point CSVs match original area arrays, dates, C061, tile and production dates; all response hashes and ZIP verified locally. All adjacent strip overlaps exactly equal, all other original witnesses replayed, 40000 centers reconstructed with unchanged nominal mask and corner sensitivity. Only validation witness coordinate replaced in local audit, no source array or sample assignment changed. Both baseline eligible, no annual label or forecast admission. Prior first-three tranche unchanged; remaining 47 now pending annual acquisition. Future annual acquisition for these two must use amended interior witness (or a geometry-defined interior point), not silently reuse ambiguous boundary point. No main merge."
+}
