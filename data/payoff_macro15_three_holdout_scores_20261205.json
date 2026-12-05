@@ -1,0 +1,141 @@
+{
+  "status": "THREE_SPATIAL_HOLDOUTS_DESCRIPTIVE",
+  "date": "2026-12-05",
+  "support_commit": "f5d0b5b4cf63908a17d449fe831d469a612db86e",
+  "support_digest": "c13d0fc4c1c3d4ec701e25165dc9aa6be94c0c3db03dcf6fcb417724725b276b",
+  "frame": 77,
+  "baseline_eligible": 50,
+  "annual_targets_audited_before_score": 14,
+  "independent_scored_targets": 3,
+  "target_years": 19,
+  "forecast_rows": 456,
+  "new_forecast_rows": 264,
+  "calibration_invariance_checks": 66,
+  "primary_fields": [
+    "cell_id",
+    "n_years",
+    "local_mse",
+    "ols_gain",
+    "half_gain",
+    "historical_gain",
+    "pretarget_fraction"
+  ],
+  "primary_rows": [
+    [
+      "x-140_y+067",
+      8,
+      8.052935689008242,
+      0.1995282534972557,
+      0.20663138231690267,
+      0,
+      1
+    ],
+    [
+      "x-106_y+056",
+      7,
+      22.208684,
+      -0.890858,
+      0.504813,
+      -0.3549395146693116,
+      1
+    ],
+    [
+      "x-097_y+041",
+      4,
+      606.616281,
+      86.290848,
+      49.783467,
+      0,
+      0.5
+    ]
+  ],
+  "primary_equal_target": {
+    "calendar_error": 203.26030656308478,
+    "local_error": 212.29263372008336,
+    "combined_error": 183.7594608914122,
+    "remote_gain": 28.53317282867118,
+    "half_gain": 16.83163707475136,
+    "historical_gain": -0.11831317155643721,
+    "pretarget_fraction": 0.8333333333333334,
+    "half_error": 195.460996645332,
+    "historical_error": 212.4109468916398,
+    "alignment": 38.79337547033427,
+    "increment_square": 10.260202641663097
+  },
+  "common_2021_24": {
+    "remote_gain": 27.149467423002637,
+    "half_gain": 16.192586203502376,
+    "historical_gain": -0.20704805022376513,
+    "pretarget_fraction": 0.8333333333333334
+  },
+  "post_score_chronology_diagnostic": {
+    "primary_pretarget_target_years": 17,
+    "primary_all_target_years": 19,
+    "pretarg_only_equal_target": {
+      "local_error": 79.76744306532386,
+      "combined_error": 91.88094049485649,
+      "ols_gain": -12.113497429532643,
+      "half_gain": -4.848198475657921,
+      "historical_gain": -0.11831317155643721
+    },
+    "all_pretarget_sites_only": {
+      "n_targets": 2,
+      "n_target_years": 15,
+      "ols_gain": -0.34566494596194214,
+      "half_gain": 0.35572195587472955,
+      "historical_gain": -0.1774697573346558
+    },
+    "southern_site_years": [
+      {
+        "year": 2021,
+        "H": 70.974221,
+        "cutoff": 72,
+        "ols_gain": 150.187203,
+        "pretarget": false
+      },
+      {
+        "year": 2022,
+        "H": 110.665543,
+        "cutoff": 72,
+        "ols_gain": -69.354029,
+        "pretarget": true
+      },
+      {
+        "year": 2023,
+        "H": 79.346494,
+        "cutoff": 71,
+        "ols_gain": -1.944296,
+        "pretarget": true
+      },
+      {
+        "year": 2024,
+        "H": 55.018922,
+        "cutoff": 72,
+        "ols_gain": 266.274516,
+        "pretarget": false
+      }
+    ],
+    "notes": "Conditioning on realized onset is retrospective; this is a chronology diagnostic, not a prospectively achievable selection policy or replacement for the frozen all-year result."
+  },
+  "primary_historical_choices": {
+    "zero": 15,
+    "quarter": 4
+  },
+  "local_label_sensitivity_max_abs": {
+    "H": 0.0008687493484416109,
+    "calendar": 0.0006962904997180885,
+    "local": 0.0006894231992191635,
+    "local_remote": 0.0007374643819275661,
+    "remote_gain": 0.011518513371186145,
+    "half_gain": 0.00562233221270958,
+    "historical_gain": 0.0018955656633696805
+  },
+  "hashes": {
+    "results": "f8f09981a75eb1594efb1ddb5c852fe51d374d1928e7d413c7bfb2e7499b7a18",
+    "combined_predictions": "5bc1a6ace243116459c79a03a381622ccaaea2c155b09b8aac79e35d53ba6b3c",
+    "new_predictions": "87a0fa425dc0f8125c6671295d29b8bd778bf0969997fd219a9473ce2590134d",
+    "support": "3a3822f96df86914fb405014ea7fa1a51c6f59516be7549401738a79b67c2aef",
+    "local_variant_annual_csv": "e6a4fc83732b4d60f867c03faffcf42d4fc97db4650348e53488ed797020d44c"
+  },
+  "notes": "Exact unchanged Macro02 and Macro10 code, prior first holdout predictions hash verified, two new target-year cohorts scored after support commit; all 456 repeated rows retained. Three spatially disjoint destinations but limited coverage, shared calendar years and different evaluation periods. Nominal25 mean apparent positive gain dominated by x-097_y+041 late-cue years. Historical shrinkage zero in 15/19 target-years; no support for robust actionable improvement. Retrospective pretarget subset negative is not a new primary estimator and cannot establish causal information harm. Local boundary variant negligible compared with contrasts. Not yet 50-target validation or Earth Engine equivalence, no biological behavior/fitness inference. Local exact script, output tables retained; no main merge."
+}
