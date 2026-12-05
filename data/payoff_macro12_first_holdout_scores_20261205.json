@@ -1,0 +1,311 @@
+{
+  "status": "FIRST_SPATIAL_HOLDOUT_DESCRIPTIVE_SCORE",
+  "date": "2026-12-05",
+  "support_commit": "3d57e0db9ed74467b8c78a2a938570efa4393fc9",
+  "support_digest": "1472c582cf4a151f69569fe9a48df28dd0993d3c42257feb1b46db054541b8e0",
+  "target": "x-140_y+067",
+  "target_lat": 66.922321016,
+  "target_lon": -144.580140966,
+  "frame_targets": 77,
+  "baseline_eligible": 50,
+  "annual_targets_attempted": 3,
+  "annual_target_years_reconstructed": 64,
+  "evaluation_years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "prediction_rows": 192,
+  "calibration_invariance_checks": 48,
+  "climate": {
+    "years": 24,
+    "area_rows": 21750,
+    "area_valid": 21750,
+    "hourly_finite": 52304400,
+    "hourly_expected": 52722000,
+    "valid_samples_min": 96,
+    "valid_samples_max": 100
+  },
+  "fields": [
+    "mode",
+    "speed",
+    "calendar_mse",
+    "local_mse",
+    "ols_mse",
+    "ols_gain",
+    "half_mse",
+    "half_gain",
+    "historical_mse",
+    "historical_gain",
+    "alignment",
+    "increment_square",
+    "pretarget",
+    "planned_arrival_by_target"
+  ],
+  "scores": [
+    [
+      "actual",
+      25,
+      12.861058893906195,
+      8.051286077179004,
+      7.9362974499722725,
+      0.11498862720673242,
+      7.83189302002915,
+      0.21939305714985508,
+      8.051286077179004,
+      0,
+      0.7625836013926877,
+      0.6475949741859551,
+      1,
+      0.625
+    ],
+    [
+      "actual",
+      100,
+      12.861058893906195,
+      6.898996229176267,
+      8.638902674224921,
+      -1.739906445048655,
+      7.557790250561515,
+      -0.6587940213852488,
+      6.898996229176267,
+      0,
+      -0.8952696404923398,
+      0.8446368045563152,
+      1,
+      0.625
+    ],
+    [
+      "actual",
+      400,
+      12.861058893906195,
+      6.337854383230537,
+      8.171446041957182,
+      -1.833591658726645,
+      7.041882808300709,
+      -0.7040284250701718,
+      6.337854383230537,
+      0,
+      -0.9825220415540421,
+      0.851069617172603,
+      0.875,
+      0.625
+    ],
+    [
+      "nominal",
+      25,
+      12.861058893906195,
+      8.052935689008242,
+      7.853407435510986,
+      0.1995282534972557,
+      7.84630430669134,
+      0.20663138231690267,
+      8.052935689008242,
+      0,
+      0.6269972757703552,
+      0.42746902227309985,
+      1,
+      0.625
+    ],
+    [
+      "nominal",
+      100,
+      12.861058893906195,
+      6.898996229176267,
+      8.638902674224921,
+      -1.739906445048655,
+      7.557790250561515,
+      -0.6587940213852488,
+      6.898996229176267,
+      0,
+      -0.8952696404923398,
+      0.8446368045563152,
+      1,
+      0.625
+    ],
+    [
+      "nominal",
+      400,
+      12.861058893906195,
+      6.337854383230537,
+      8.171446041957182,
+      -1.833591658726645,
+      7.041882808300709,
+      -0.7040284250701718,
+      6.337854383230537,
+      0,
+      -0.9825220415540421,
+      0.851069617172603,
+      0.875,
+      0.625
+    ]
+  ],
+  "primary_year_fields": [
+    "year",
+    "ols_gain",
+    "half_gain",
+    "historical_gain"
+  ],
+  "primary_years": [
+    [
+      2017,
+      -0.5570781128641221,
+      -0.14396981567547146,
+      0
+    ],
+    [
+      2018,
+      -1.742959255975932,
+      -0.8379352933134314,
+      0
+    ],
+    [
+      2019,
+      0.6726688931355589,
+      0.42493533456213084,
+      0
+    ],
+    [
+      2020,
+      -0.28641533542401715,
+      -0.09321220843234261,
+      0
+    ],
+    [
+      2021,
+      0.9807223196093061,
+      0.6772461304278957,
+      0
+    ],
+    [
+      2022,
+      -0.6460751004357194,
+      -0.306434144244826,
+      0
+    ],
+    [
+      2023,
+      -2.4229079107022313,
+      -0.9358033103469077,
+      0
+    ],
+    [
+      2024,
+      5.598270530635203,
+      2.8682243655581745,
+      0
+    ]
+  ],
+  "primary_direction_fields": [
+    "direction",
+    "ols_gain",
+    "half_gain",
+    "historical_gain"
+  ],
+  "primary_directions": [
+    [
+      "E",
+      0.11255768212735867,
+      0.08563917962224848,
+      0
+    ],
+    [
+      "N",
+      0.3622918636602167,
+      0.23862951807505905,
+      0
+    ],
+    [
+      "S",
+      -0.3250490679068251,
+      -0.15768862125410643,
+      0
+    ],
+    [
+      "W",
+      0.6483125361082724,
+      0.6599454528244098,
+      0
+    ]
+  ],
+  "primary_historical_choices": {
+    "zero": 8,
+    "inner_year_counts": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "fallback": 0
+  },
+  "primary_relative_ols_error_reduction_pct": 2.4777082694153316,
+  "primary_relative_half_error_reduction_pct": 2.565913727573185,
+  "primary_arrival_by_target_years": 5,
+  "hashes": {
+    "scores": "6d7c6aaade3437e64c41162afb7924ea75a3eb5043ab224317441f4178140cfb",
+    "predictions": "7e16d038f22150a2679ed2d7e09761970900a5b40f8ad49c953dc78d56783d32",
+    "full_support": "217d981ade9c11bc795f8b0cfff6e8f0a6264f22176923010d8dee09532428c6",
+    "area_daily": "b66a903c01ebaa00efaebccac6d4945b1033011103c27acec7a7a36c3e7462be",
+    "validator": "a6009a51ff43b2908df15eb65a2ee7df67916927501ad8174f020bea591aa2cc"
+  },
+  "notes": "First spatially disjoint target; one target and 8 distinct evaluation years, not 192 independent replicates. Frozen Macro02 and Macro10 models. Nominal25 positive OLS and fixed half gains depend on one year; historical past-only rule weight zero in all 8 years. Higher speeds negative OLS and half gains; 400 has post-target cutoffs. All years retained in primary. Leave-one-year diagnostic is post-score, not model or sample selection. Same provider, not independent source/EE validation. No population inference or biological claim; no main merge.",
+  "primary_delete_one_year": [
+    {
+      "omitted_year": 2017,
+      "ols_gain": 0.3076148772631669,
+      "half_gain": 0.2567172677443848,
+      "historical_gain": 0
+    },
+    {
+      "omitted_year": 2018,
+      "ols_gain": 0.47702646913628255,
+      "half_gain": 0.3558551931212362,
+      "historical_gain": 0
+    },
+    {
+      "omitted_year": 2019,
+      "ols_gain": 0.1319367335489266,
+      "half_gain": 0.1754451034247273,
+      "historical_gain": 0
+    },
+    {
+      "omitted_year": 2020,
+      "ols_gain": 0.2689487662002947,
+      "half_gain": 0.24946618099536638,
+      "historical_gain": 0
+    },
+    {
+      "omitted_year": 2021,
+      "ols_gain": 0.08792910119553429,
+      "half_gain": 0.1394007040153323,
+      "historical_gain": 0
+    },
+    {
+      "omitted_year": 2022,
+      "ols_gain": 0.3203287326305379,
+      "half_gain": 0.27992645754000683,
+      "historical_gain": 0
+    },
+    {
+      "omitted_year": 2023,
+      "ols_gain": 0.5741619912400395,
+      "half_gain": 0.3698363384117328,
+      "historical_gain": 0
+    },
+    {
+      "omitted_year": 2024,
+      "ols_gain": -0.5717206432367367,
+      "half_gain": -0.17359618671756463,
+      "historical_gain": 0
+    }
+  ]
+}
