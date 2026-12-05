@@ -1,0 +1,1428 @@
+{
+  "status": "LANDCOVER_PARTIAL_FRAME_AUDIT",
+  "date": "2026-12-05",
+  "source_run": 47331534013,
+  "source_pr": 444,
+  "targets": 77,
+  "reconstructed": 75,
+  "baseline_eligible": 48,
+  "baseline_ineligible": 27,
+  "hold": 2,
+  "raw_response_hashes_verified": 406,
+  "local_point_checks": 211,
+  "all_nominal_eligibility_corner_stable": true,
+  "max_local_corner_sample_range": 3,
+  "local_hashes": {
+    "audit_script": "50b8639054a20f96118c83aecdd5b5e979be41d48eb07c3825e0e1b2d792ae01",
+    "coverage_json": "bb4c46d410ef82395bbd1b949d4ecb46423eb5d19382e154870bbf293211c2ee",
+    "coverage_csv": "c7a67f968e6efccc3e6da819b5100afd327875948ce437c0dc1e18adfe490cc2",
+    "manifest": "df3e45eeebd0a35e61102eb7ca95220e8eb5904dfc4f427f913f2a1d3a205eec"
+  },
+  "archives": [
+    [
+      "macro11-landcover-0.zip",
+      15841581165,
+      "9c970b06ccc99387a5b13b4c2d2ab36a3a4596392db9bf187c3b61be2e0f6ce2"
+    ],
+    [
+      "macro11-landcover-1.zip",
+      15841025496,
+      "b3fa256e03978a5efb14959b5184ba1b62c4c7f1b11878fde494eba4e2db395f"
+    ],
+    [
+      "macro11-landcover-2.zip",
+      15841545673,
+      "bcb2a89b994daa5d0c88f7147eeeb8d80ec6c3fbc9f4d581164787ed71a32aae"
+    ],
+    [
+      "macro11-landcover-3.zip",
+      15840571059,
+      "ada93174c2c3067dad1cc80f1393ab26c63ac1763d854a26036739d128d09d28"
+    ],
+    [
+      "macro11-landcover-4.zip",
+      15840963039,
+      "9ed0b28bddc6f3084d3c36bd0e6eaafb7b99f467ee1b9fdf54df2475b10d0d79"
+    ],
+    [
+      "macro11-landcover-5.zip",
+      15840261538,
+      "92c16de4d844becf67a7057c878fbf73d13949e9338fdd1293249445592f74cc"
+    ],
+    [
+      "macro11-landcover-6.zip",
+      15841811235,
+      "2a64242357663ee7f8d7630340b1f7ecd8b8be9f194b103cec44b17367926f58"
+    ]
+  ],
+  "groups": [
+    {
+      "group": 0,
+      "reconstructed": 7,
+      "eligible": 6,
+      "hold": 0,
+      "requests": 64,
+      "bytes": 3257069,
+      "disk_replay": "PASS",
+      "source_refused": false
+    },
+    {
+      "group": 1,
+      "reconstructed": 10,
+      "eligible": 9,
+      "hold": 1,
+      "requests": 59,
+      "bytes": 3994825,
+      "disk_replay": "PASS",
+      "source_refused": false
+    },
+    {
+      "group": 2,
+      "reconstructed": 20,
+      "eligible": 10,
+      "hold": 0,
+      "requests": 65,
+      "bytes": 6301362,
+      "disk_replay": "PASS",
+      "source_refused": false
+    },
+    {
+      "group": 3,
+      "reconstructed": 19,
+      "eligible": 10,
+      "hold": 0,
+      "requests": 60,
+      "bytes": 6990831,
+      "disk_replay": "PASS",
+      "source_refused": false
+    },
+    {
+      "group": 4,
+      "reconstructed": 10,
+      "eligible": 6,
+      "hold": 0,
+      "requests": 58,
+      "bytes": 3732999,
+      "disk_replay": "PASS",
+      "source_refused": false
+    },
+    {
+      "group": 5,
+      "reconstructed": 6,
+      "eligible": 4,
+      "hold": 1,
+      "requests": 53,
+      "bytes": 3175571,
+      "disk_replay": "PASS",
+      "source_refused": false
+    },
+    {
+      "group": 6,
+      "reconstructed": 3,
+      "eligible": 3,
+      "hold": 0,
+      "requests": 47,
+      "bytes": 1525152,
+      "disk_replay": "PASS",
+      "source_refused": false
+    }
+  ],
+  "eligible_ids": [
+    "x-172_y+067",
+    "x-152_y+067",
+    "x-140_y+067",
+    "x-121_y+057",
+    "x-124_y+065",
+    "x-111_y+045",
+    "x-112_y+065",
+    "x-105_y+039",
+    "x-106_y+056",
+    "x-103_y+065",
+    "x-099_y+039",
+    "x-097_y+041",
+    "x-100_y+065",
+    "x-082_y+039",
+    "x-083_y+043",
+    "x-085_y+067",
+    "x-079_y+039",
+    "x-073_y+049",
+    "x-067_y+054",
+    "x-070_y+066",
+    "x+002_y+050",
+    "x+009_y+065",
+    "x+019_y+049",
+    "x+013_y+066",
+    "x+023_y+067",
+    "x+038_y+065",
+    "x+045_y+045",
+    "x+044_y+055",
+    "x+047_y+066",
+    "x+058_y+065",
+    "x+064_y+052",
+    "x+060_y+066",
+    "x+075_y+055",
+    "x+078_y+066",
+    "x+086_y+039",
+    "x+083_y+066",
+    "x+098_y+039",
+    "x+090_y+065",
+    "x+103_y+039",
+    "x+102_y+067",
+    "x+113_y+055",
+    "x+119_y+065",
+    "x+122_y+066",
+    "x+131_y+055",
+    "x+147_y+065",
+    "x+155_y+067",
+    "x+165_y+066",
+    "x+170_y+067"
+  ],
+  "rows": [
+    {
+      "cell_id": "x-172_y+067",
+      "group": 0,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 37169,
+      "natural_fraction": 0.929225,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        37169,
+        37169,
+        37169,
+        37169,
+        37169
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x-152_y+067",
+      "group": 0,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 39255,
+      "natural_fraction": 0.981375,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        39255,
+        39256,
+        39256,
+        39255,
+        39255
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x-140_y+067",
+      "group": 0,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 39517,
+      "natural_fraction": 0.987925,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        39517,
+        39517,
+        39517,
+        39517,
+        39517
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x-121_y+057",
+      "group": 0,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 27881,
+      "natural_fraction": 0.697025,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        27881,
+        27882,
+        27882,
+        27880,
+        27880
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x-124_y+065",
+      "group": 0,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 30688,
+      "natural_fraction": 0.7672,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        30688,
+        30687,
+        30687,
+        30688,
+        30688
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x-111_y+039",
+      "group": 0,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 5838,
+      "natural_fraction": 0.14595,
+      "baseline_eligible": false,
+      "corner_natural_samples": [
+        5838,
+        5836,
+        5836,
+        5838,
+        5838
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x-111_y+045",
+      "group": 0,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 39388,
+      "natural_fraction": 0.9847,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        39388,
+        39388,
+        39388,
+        39388,
+        39388
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x-111_y+054",
+      "group": 1,
+      "status": "HOLD_SOURCE_OR_VALIDATION",
+      "natural_samples": null,
+      "natural_fraction": null,
+      "baseline_eligible": null,
+      "corner_natural_samples": null,
+      "reason": "HOLD: point/area LC mismatch"
+    },
+    {
+      "cell_id": "x-112_y+065",
+      "group": 1,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 34507,
+      "natural_fraction": 0.862675,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        34507,
+        34507,
+        34507,
+        34507,
+        34507
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x-105_y+039",
+      "group": 1,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 39567,
+      "natural_fraction": 0.989175,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        39567,
+        39567,
+        39567,
+        39567,
+        39567
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x-106_y+056",
+      "group": 1,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 33008,
+      "natural_fraction": 0.8252,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        33008,
+        33009,
+        33009,
+        33008,
+        33008
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x-103_y+065",
+      "group": 1,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 37202,
+      "natural_fraction": 0.93005,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        37202,
+        37202,
+        37202,
+        37201,
+        37201
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x-099_y+039",
+      "group": 1,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 34202,
+      "natural_fraction": 0.85505,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        34202,
+        34202,
+        34202,
+        34204,
+        34204
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x-097_y+041",
+      "group": 1,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 35705,
+      "natural_fraction": 0.892625,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        35705,
+        35705,
+        35705,
+        35704,
+        35704
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x-095_y+051",
+      "group": 1,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 1780,
+      "natural_fraction": 0.0445,
+      "baseline_eligible": false,
+      "corner_natural_samples": [
+        1780,
+        1779,
+        1779,
+        1780,
+        1780
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x-100_y+065",
+      "group": 1,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 37725,
+      "natural_fraction": 0.943125,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        37725,
+        37725,
+        37725,
+        37725,
+        37725
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x-082_y+039",
+      "group": 1,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 39064,
+      "natural_fraction": 0.9766,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        39064,
+        39064,
+        39064,
+        39064,
+        39064
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x-083_y+043",
+      "group": 1,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 36855,
+      "natural_fraction": 0.921375,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        36855,
+        36855,
+        36855,
+        36855,
+        36855
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x-085_y+067",
+      "group": 2,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 25740,
+      "natural_fraction": 0.6435,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        25740,
+        25741,
+        25741,
+        25739,
+        25739
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x-079_y+039",
+      "group": 2,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 36481,
+      "natural_fraction": 0.912025,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        36481,
+        36482,
+        36482,
+        36481,
+        36481
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x-073_y+049",
+      "group": 2,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 33976,
+      "natural_fraction": 0.8494,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        33976,
+        33976,
+        33976,
+        33976,
+        33976
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x-067_y+054",
+      "group": 2,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 27306,
+      "natural_fraction": 0.68265,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        27306,
+        27306,
+        27306,
+        27306,
+        27306
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x-070_y+066",
+      "group": 2,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 33346,
+      "natural_fraction": 0.83365,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        33346,
+        33347,
+        33347,
+        33345,
+        33345
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x-045_y+067",
+      "group": 2,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 2,
+      "natural_fraction": 0.00005,
+      "baseline_eligible": false,
+      "corner_natural_samples": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x-039_y+067",
+      "group": 2,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 0,
+      "natural_fraction": 0,
+      "baseline_eligible": false,
+      "corner_natural_samples": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x-004_y+039",
+      "group": 2,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 6380,
+      "natural_fraction": 0.1595,
+      "baseline_eligible": false,
+      "corner_natural_samples": [
+        6380,
+        6379,
+        6379,
+        6380,
+        6380
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x-003_y+040",
+      "group": 2,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 7357,
+      "natural_fraction": 0.183925,
+      "baseline_eligible": false,
+      "corner_natural_samples": [
+        7357,
+        7355,
+        7355,
+        7357,
+        7357
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x-001_y+057",
+      "group": 2,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 15952,
+      "natural_fraction": 0.3988,
+      "baseline_eligible": false,
+      "corner_natural_samples": [
+        15952,
+        15952,
+        15952,
+        15953,
+        15953
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+009_y+039",
+      "group": 2,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 5,
+      "natural_fraction": 0.000125,
+      "baseline_eligible": false,
+      "corner_natural_samples": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+002_y+050",
+      "group": 2,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 28960,
+      "natural_fraction": 0.724,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        28960,
+        28959,
+        28959,
+        28960,
+        28960
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+009_y+065",
+      "group": 2,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 32374,
+      "natural_fraction": 0.80935,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        32374,
+        32375,
+        32375,
+        32374,
+        32374
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+011_y+039",
+      "group": 2,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 1269,
+      "natural_fraction": 0.031725,
+      "baseline_eligible": false,
+      "corner_natural_samples": [
+        1269,
+        1269,
+        1269,
+        1269,
+        1269
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+019_y+049",
+      "group": 2,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 36440,
+      "natural_fraction": 0.911,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        36440,
+        36440,
+        36440,
+        36440,
+        36440
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+018_y+057",
+      "group": 2,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 12150,
+      "natural_fraction": 0.30375,
+      "baseline_eligible": false,
+      "corner_natural_samples": [
+        12150,
+        12150,
+        12150,
+        12148,
+        12148
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+013_y+066",
+      "group": 2,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 36823,
+      "natural_fraction": 0.920575,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        36823,
+        36823,
+        36823,
+        36823,
+        36823
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+026_y+048",
+      "group": 2,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 12151,
+      "natural_fraction": 0.303775,
+      "baseline_eligible": false,
+      "corner_natural_samples": [
+        12151,
+        12151,
+        12151,
+        12150,
+        12150
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+023_y+067",
+      "group": 2,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 39168,
+      "natural_fraction": 0.9792,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        39168,
+        39168,
+        39168,
+        39168,
+        39168
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+039_y+039",
+      "group": 2,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 5298,
+      "natural_fraction": 0.13245,
+      "baseline_eligible": false,
+      "corner_natural_samples": [
+        5298,
+        5298,
+        5298,
+        5297,
+        5297
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+031_y+046",
+      "group": 3,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 12900,
+      "natural_fraction": 0.3225,
+      "baseline_eligible": false,
+      "corner_natural_samples": [
+        12900,
+        12900,
+        12900,
+        12900,
+        12900
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+035_y+057",
+      "group": 3,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 3746,
+      "natural_fraction": 0.09365,
+      "baseline_eligible": false,
+      "corner_natural_samples": [
+        3746,
+        3748,
+        3748,
+        3746,
+        3746
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+038_y+065",
+      "group": 3,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 39854,
+      "natural_fraction": 0.99635,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        39854,
+        39854,
+        39854,
+        39854,
+        39854
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+049_y+039",
+      "group": 3,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 7779,
+      "natural_fraction": 0.194475,
+      "baseline_eligible": false,
+      "corner_natural_samples": [
+        7779,
+        7778,
+        7778,
+        7776,
+        7776
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+045_y+045",
+      "group": 3,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 29445,
+      "natural_fraction": 0.736125,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        29445,
+        29445,
+        29445,
+        29444,
+        29444
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+044_y+055",
+      "group": 3,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 39443,
+      "natural_fraction": 0.986075,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        39443,
+        39444,
+        39444,
+        39441,
+        39441
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+047_y+066",
+      "group": 3,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 39978,
+      "natural_fraction": 0.99945,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        39978,
+        39978,
+        39978,
+        39978,
+        39978
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+054_y+039",
+      "group": 3,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 0,
+      "natural_fraction": 0,
+      "baseline_eligible": false,
+      "corner_natural_samples": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+053_y+043",
+      "group": 3,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 7646,
+      "natural_fraction": 0.19115,
+      "baseline_eligible": false,
+      "corner_natural_samples": [
+        7646,
+        7646,
+        7646,
+        7644,
+        7644
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+058_y+065",
+      "group": 3,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 39986,
+      "natural_fraction": 0.99965,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        39986,
+        39986,
+        39986,
+        39986,
+        39986
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+060_y+039",
+      "group": 3,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 1917,
+      "natural_fraction": 0.047925,
+      "baseline_eligible": false,
+      "corner_natural_samples": [
+        1917,
+        1917,
+        1917,
+        1917,
+        1917
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+064_y+052",
+      "group": 3,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 36227,
+      "natural_fraction": 0.905675,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        36227,
+        36227,
+        36227,
+        36227,
+        36227
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+060_y+066",
+      "group": 3,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 39862,
+      "natural_fraction": 0.99655,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        39862,
+        39862,
+        39862,
+        39862,
+        39862
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+072_y+039",
+      "group": 3,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 13725,
+      "natural_fraction": 0.343125,
+      "baseline_eligible": false,
+      "corner_natural_samples": [
+        13725,
+        13726,
+        13726,
+        13723,
+        13723
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+075_y+055",
+      "group": 3,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 39981,
+      "natural_fraction": 0.999525,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        39981,
+        39981,
+        39981,
+        39981,
+        39981
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+078_y+066",
+      "group": 3,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 38920,
+      "natural_fraction": 0.973,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        38920,
+        38920,
+        38920,
+        38920,
+        38920
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+086_y+039",
+      "group": 3,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 36716,
+      "natural_fraction": 0.9179,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        36716,
+        36716,
+        36716,
+        36716,
+        36716
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+082_y+044",
+      "group": 3,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 1329,
+      "natural_fraction": 0.033225,
+      "baseline_eligible": false,
+      "corner_natural_samples": [
+        1329,
+        1329,
+        1329,
+        1329,
+        1329
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+088_y+051",
+      "group": 3,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 382,
+      "natural_fraction": 0.00955,
+      "baseline_eligible": false,
+      "corner_natural_samples": [
+        382,
+        382,
+        382,
+        382,
+        382
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+083_y+066",
+      "group": 4,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 39704,
+      "natural_fraction": 0.9926,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        39704,
+        39704,
+        39704,
+        39704,
+        39704
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+098_y+039",
+      "group": 4,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 39917,
+      "natural_fraction": 0.997925,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        39917,
+        39917,
+        39917,
+        39917,
+        39917
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+098_y+046",
+      "group": 4,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 62,
+      "natural_fraction": 0.00155,
+      "baseline_eligible": false,
+      "corner_natural_samples": [
+        62,
+        62,
+        62,
+        62,
+        62
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+090_y+065",
+      "group": 4,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 40000,
+      "natural_fraction": 1,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        40000,
+        40000,
+        40000,
+        40000,
+        40000
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+103_y+039",
+      "group": 4,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 35984,
+      "natural_fraction": 0.8996,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        35984,
+        35984,
+        35984,
+        35984,
+        35984
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+103_y+048",
+      "group": 4,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 8210,
+      "natural_fraction": 0.20525,
+      "baseline_eligible": false,
+      "corner_natural_samples": [
+        8210,
+        8210,
+        8210,
+        8210,
+        8210
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+102_y+067",
+      "group": 4,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 39978,
+      "natural_fraction": 0.99945,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        39978,
+        39978,
+        39978,
+        39978,
+        39978
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+111_y+039",
+      "group": 4,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 2528,
+      "natural_fraction": 0.0632,
+      "baseline_eligible": false,
+      "corner_natural_samples": [
+        2528,
+        2529,
+        2529,
+        2528,
+        2528
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+110_y+044",
+      "group": 4,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 8942,
+      "natural_fraction": 0.22355,
+      "baseline_eligible": false,
+      "corner_natural_samples": [
+        8942,
+        8944,
+        8944,
+        8942,
+        8942
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+113_y+055",
+      "group": 4,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 31148,
+      "natural_fraction": 0.7787,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        31148,
+        31148,
+        31148,
+        31147,
+        31147
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+119_y+065",
+      "group": 5,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 39510,
+      "natural_fraction": 0.98775,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        39510,
+        39510,
+        39510,
+        39510,
+        39510
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+120_y+049",
+      "group": 5,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 15224,
+      "natural_fraction": 0.3806,
+      "baseline_eligible": false,
+      "corner_natural_samples": [
+        15224,
+        15224,
+        15224,
+        15224,
+        15224
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+122_y+066",
+      "group": 5,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 39085,
+      "natural_fraction": 0.977125,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        39085,
+        39085,
+        39085,
+        39085,
+        39085
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+133_y+044",
+      "group": 5,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 13274,
+      "natural_fraction": 0.33185,
+      "baseline_eligible": false,
+      "corner_natural_samples": [
+        13274,
+        13274,
+        13274,
+        13274,
+        13274
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+131_y+055",
+      "group": 5,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 37435,
+      "natural_fraction": 0.935875,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        37435,
+        37435,
+        37435,
+        37435,
+        37435
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+134_y+067",
+      "group": 5,
+      "status": "HOLD_SOURCE_OR_VALIDATION",
+      "natural_samples": null,
+      "natural_fraction": null,
+      "baseline_eligible": null,
+      "corner_natural_samples": null,
+      "reason": "HOLD: point/area LC mismatch"
+    },
+    {
+      "cell_id": "x+147_y+065",
+      "group": 5,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 39982,
+      "natural_fraction": 0.99955,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        39982,
+        39982,
+        39982,
+        39982,
+        39982
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+155_y+067",
+      "group": 6,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 39806,
+      "natural_fraction": 0.99515,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        39806,
+        39806,
+        39806,
+        39806,
+        39806
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+165_y+066",
+      "group": 6,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 39722,
+      "natural_fraction": 0.99305,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        39722,
+        39722,
+        39722,
+        39722,
+        39722
+      ],
+      "reason": null
+    },
+    {
+      "cell_id": "x+170_y+067",
+      "group": 6,
+      "status": "RECONSTRUCTED",
+      "natural_samples": 36038,
+      "natural_fraction": 0.90095,
+      "baseline_eligible": true,
+      "corner_natural_samples": [
+        36038,
+        36038,
+        36038,
+        36037,
+        36037
+      ],
+      "reason": null
+    }
+  ],
+  "hold_diagnostic": [
+    {
+      "id": "x-111_y+054",
+      "part": 1,
+      "point_class": 1,
+      "area_class": 8,
+      "x_distance_to_east_pixel_boundary_m": 0.128155,
+      "overlap_matches": [
+        1575,
+        1575
+      ]
+    },
+    {
+      "id": "x+134_y+067",
+      "part": 0,
+      "point_class": 10,
+      "area_class": 7,
+      "x_distance_to_east_pixel_boundary_m": 0.276786,
+      "adjacent_overlap_matches": [
+        927,
+        816,
+        784
+      ]
+    }
+  ],
+  "notes": "All seven ZIP hashes and CRC, all 406 response member hashes, all 75 successfully reconstructed nominal class counts and eligibility independently checked. Two HOLDs have point-area mismatch very near native x boundary; point class equals immediately east/center array pixel, not sufficient evidence to waive mismatch. All adjacent strips' overlapping values equal. Keep both HOLD; use new interior point witnesses in separate diagnostic without changing sample coordinates or QA. No annual phenology accessed or scores. No main merge."
+}
