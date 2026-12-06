@@ -1,0 +1,168 @@
+{
+  "status": "FOURTH_TRANCHE_FINAL_EXACT_REPLAY",
+  "date": "2026-12-06",
+  "source_run": 47503509990,
+  "source_pr": 450,
+  "frame": 77,
+  "baseline_eligible": 50,
+  "annual_audited": 26,
+  "total_rows": 624,
+  "reconstructed": 616,
+  "eligible": 313,
+  "hold": 8,
+  "new_exact_rows": 120,
+  "new_eligible": 105,
+  "source_response_hashes": 123,
+  "witness_checks": 864,
+  "rows": [
+    [
+      "x+002_y+050",
+      24,
+      24,
+      [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    ],
+    [
+      "x+009_y+065",
+      24,
+      16,
+      []
+    ],
+    [
+      "x+019_y+049",
+      24,
+      24,
+      [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    ],
+    [
+      "x+013_y+066",
+      24,
+      17,
+      [
+        2024
+      ]
+    ],
+    [
+      "x+023_y+067",
+      24,
+      24,
+      [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    ]
+  ],
+  "fields": [
+    "target",
+    "reconstructed",
+    "eligible",
+    "possible_eval"
+  ],
+  "archives": [
+    {
+      "file": "macro14-annual-10-0.zip",
+      "id": 15927210195,
+      "sha256": "6499a0d36322f9de73d8370774a17b177331cd4256e6308c7d1abcc57131b6e7"
+    },
+    {
+      "file": "macro14-annual-10-1.zip",
+      "id": 15927225642,
+      "sha256": "ceeb8e87af0ba91d20f9a0196954da6d1bb61419b8f28b1b2c936953790b5486"
+    },
+    {
+      "file": "macro14-annual-10-2.zip",
+      "id": 15926657347,
+      "sha256": "2035c068acea80e2638a507a3817aea5c0a7d828e5f2f5249601c1d9fe14ab15"
+    },
+    {
+      "file": "macro14-annual-11-0.zip",
+      "id": 15926621622,
+      "sha256": "d4d977cdf8e1f11c8f6e70c6daede1aedab12660828c2472594eafaf8408979c"
+    },
+    {
+      "file": "macro14-annual-11-1.zip",
+      "id": 15926314228,
+      "sha256": "01aa318ad57f846b66808bcecbfd2d0f6f44196b506f76c23c8176b7f9cfad30"
+    },
+    {
+      "file": "macro14-annual-11-2.zip",
+      "id": 15926892228,
+      "sha256": "6d15d95acde50d6c34a7521e4e560e99534463137996409b694f9d9a8bb44b32"
+    },
+    {
+      "file": "macro14-annual-7-0.zip",
+      "id": 15925788685,
+      "sha256": "cdb4524cdc23cf0cdd504fe095a41311775791d17a1763bade6300649c6967f7"
+    },
+    {
+      "file": "macro14-annual-7-1.zip",
+      "id": 15926372436,
+      "sha256": "6a5fb8774035212f3ff379c860f4bf78dee7f40e58a9977f0b2371dce73c981c"
+    },
+    {
+      "file": "macro14-annual-7-2.zip",
+      "id": 15925694235,
+      "sha256": "1793046469b1ddc5a5bbea264f58607073dc424e7c0f1ccfc83faccec13c1e41"
+    },
+    {
+      "file": "macro14-annual-8-0.zip",
+      "id": 15926342730,
+      "sha256": "e4b442f2ad17472766ef40becab2426d030f96092033dda7abf9304d2cf437b7"
+    },
+    {
+      "file": "macro14-annual-8-1.zip",
+      "id": 15926382632,
+      "sha256": "cf8d1e0aa71be50efa944e6ec05b6b0af4c1bf059b83c599f8a8a2c73df87048"
+    },
+    {
+      "file": "macro14-annual-8-2.zip",
+      "id": 15926760990,
+      "sha256": "43874c18316769d9ddd8882cca4cfa03ce570c52d4ea861fe362648972833390"
+    },
+    {
+      "file": "macro14-annual-9-0.zip",
+      "id": 15925599799,
+      "sha256": "4032f17310eb2cc6311c16f030d2bf13a02a075ed382e1639521f209bd737f2b"
+    },
+    {
+      "file": "macro14-annual-9-1.zip",
+      "id": 15926820411,
+      "sha256": "3f6e550bef95afc94c111260877e94e13b71f0267c574435b91c71ac19bbc641"
+    },
+    {
+      "file": "macro14-annual-9-2.zip",
+      "id": 15926392804,
+      "sha256": "fdc72d7258d9059ba50346134c0f9435417fefc803e5066f80702da82b35339b"
+    }
+  ],
+  "hashes": {
+    "audit": "8e6cf72e822d9eac6dc58b8e5580fd03bf92e0ffe04126f18fef601fc0a154b7",
+    "script": "945b50b7e798a4234c7ae5d827e3cf88ef3b0ce40a96af79fc00efc95db5954a",
+    "annual_first26": "06c2f1360f73f6b62c86b6f5e11e31c498fd2952357ebfb6044a9676477ec073",
+    "last5": "f8a678143761ebcbdfcf6089bf7ffadb3b601c2a1f7896a9326d1273294afd3f"
+  },
+  "notes": "All 15 final fourth-tranche source ZIP and member hashes/CRC, exact group2 LC, original geometry, annual dates, native-interior point witnesses and unchanged QA independently replayed in local container. All 120 annual rows exactly equal runner receipts, no new boundary differences. Four newly supported sites, 25 potential target-years before climate validation; total 12 supported, eight scored. No weather or score opened for four new sites. All 77 frame retained."
+}
