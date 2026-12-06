@@ -1,0 +1,174 @@
+{
+  "status": "PAIRED_SECONDARY_ORIGIN_ONLY_DESCRIPTIVE",
+  "date": "2026-12-06",
+  "design_commit": "64ce0821734ded9bb0490eeae51ac9cff3477297",
+  "previous_panel_commit": "7372a90bf0868f5d7d0686f3503a71a0f6c16410",
+  "scope": {
+    "targets": 6,
+    "target_years": 30,
+    "primary_rows": 120,
+    "nominal_scenario_rows": 360,
+    "source_bundles": [
+      21,
+      23,
+      24
+    ],
+    "earlier_twelve_not_included": "Full audited input bundles not available locally; no selection by effect."
+  },
+  "verification": {
+    "original_forecasts_replayed": 720,
+    "max_original_prediction_difference_days": 2.842170943040401e-14,
+    "origin_invariance_checks": 1080,
+    "deterministic_recheck": true
+  },
+  "source_bundle_hashes": {
+    "21": "483249a0a1176cf4ed768be5dbe62a42c82483dae6768ab7a569d2aa9e160b22",
+    "23": "38210d1b65f626b45cb6e42ee828105f0dc5e57294d9c0e222711818e875a642",
+    "24": "780b36e4395a023523c9717b4c7287fe9ee53587785cdff0e3dd43a60bcd9e40"
+  },
+  "primary": {
+    "nominal_km": 250,
+    "speed_km_day": 25,
+    "equal_site_mse": {
+      "calendar": 38.42528196020087,
+      "origin": 39.091077638930365,
+      "local": 36.316266810448404,
+      "combined": 34.03685975842226,
+      "historical_median_floor": 26.749736087356823
+    },
+    "origin_gain_calendar": {
+      "mean": -0.6657956787294996,
+      "median": -0.5135930989775541,
+      "positive": 3,
+      "negative": 3,
+      "zero": 0,
+      "leave_one_site_out_range": [
+        -6.645164657211173,
+        6.40184216916162
+      ]
+    },
+    "origin_gain_median": {
+      "mean": -12.341341551573544,
+      "median": 2.4860979869212194,
+      "positive": 4,
+      "negative": 2,
+      "zero": 0
+    },
+    "direction_mean_gain_calendar": {
+      "E": -0.4314925047552383,
+      "N": -0.25903951409863696,
+      "S": -1.4850567568357393,
+      "W": -0.48759393922838035
+    },
+    "site_fields": [
+      "target_id",
+      "origin_gain_calendar",
+      "origin_gain_median",
+      "arrival_gain_calendar",
+      "arrival_gain_median"
+    ],
+    "site_rows": [
+      [
+        "x+038_y+065",
+        29.231049213678872,
+        0.6961846118146844,
+        7.550533408206883,
+        7.550533408206883
+      ],
+      [
+        "x+047_y+066",
+        -2.7432385093281844,
+        4.792733883829126,
+        0,
+        0
+      ],
+      [
+        "x+098_y+039",
+        -1.2403968740937277,
+        4.375133808663745,
+        0,
+        0
+      ],
+      [
+        "x+113_y+055",
+        -36.0039849181851,
+        -82.82750706084924,
+        12.36013787730168,
+        -35.41144983410293
+      ],
+      [
+        "x+119_y+065",
+        6.54858633941252,
+        -5.360605914927338,
+        -1.3895034025804711,
+        -1.3895034025804711
+      ],
+      [
+        "x+131_y+055",
+        0.21321067613861944,
+        4.276011362027754,
+        0,
+        0
+      ]
+    ],
+    "arrival": {
+      "equal_site_mse": {
+        "calendar": 34.711667372590924,
+        "origin": 31.62480605876958,
+        "median_schedule": 26.749736087356823,
+        "local_benchmark": 25.655510803505653,
+        "combined_benchmark": 26.19467653788743,
+        "constrained_oracle": 13.244924845792184
+      },
+      "earliest_after_onset_target_years": 19,
+      "pretarget_target_years": 30,
+      "origin_clipped_rows": 97,
+      "calendar_clipped_rows": 112,
+      "origin_gain_calendar": {
+        "mean": 3.0868613138213488,
+        "positive": 2,
+        "negative": 1,
+        "zero": 3
+      },
+      "origin_gain_median": {
+        "mean": -4.875069971412754,
+        "positive": 1,
+        "negative": 2,
+        "zero": 3
+      },
+      "origin_mean_absolute_error": 4.339472250243954,
+      "median_mean_absolute_error": 4.043124081868715
+    }
+  },
+  "speed_sensitivity": [
+    {
+      "speed": 25,
+      "origin_mse": 39.091077638930365,
+      "origin_gain_calendar": -0.6657956787294996,
+      "origin_arrival_mse": 31.62480605876958,
+      "pretarget_target_years": 30
+    },
+    {
+      "speed": 100,
+      "origin_mse": 44.8692086617156,
+      "origin_gain_calendar": -6.443926701514734,
+      "origin_arrival_mse": 42.49540020849458,
+      "pretarget_target_years": 23
+    },
+    {
+      "speed": 400,
+      "origin_mse": 46.680486791703515,
+      "origin_gain_calendar": -8.255204831502654,
+      "origin_arrival_mse": 43.97584521205377,
+      "pretarget_target_years": 16
+    }
+  ],
+  "hashes": {
+    "script": "c6670c412ecc1c3193f42b2b3b4e4234251bc685a685f09a0f75daf25db6ffda",
+    "full_results_json": "d9b0a02d924f55b7f5c02c30d244c393bb417d88ed54ca9dc35445485a14947c",
+    "predictions_csv": "fd86c64b471bdb9e4f1cc79ea6e4d6b6fef883321f5af1a932d19c5234cfd017",
+    "site_summary_csv": "ca6bf8c6c787ea275af46c57a9bfa208b279864cee69b85ec8d4480d1d19989c",
+    "local_delivery_zip": "b5f36a59e2df467395a5c72efe4078f81e13ef040132259e70d46ef00876b015"
+  },
+  "limitations": "Known-panel secondary analysis, six sites only, no independent holdout or significance claim. Historical destination labels assumed available through t-2. Origin-only regression does not use destination temperature; common support conditional on benchmark covariates. Hypothetical directions, not observed routes. Fixed cutoff mechanically excludes earlier-than-median arrival. Symmetric squared arrival error not measured fitness. No new environmental acquisition, no change to primary Macro24."
+}
