@@ -1,0 +1,66 @@
+{
+  "status": "THREE_NEW_HOLDOUTS_SUPPORT_NO_SCORES",
+  "date": "2026-12-06",
+  "source_run": 47505936683,
+  "source_pr": 453,
+  "annual_audit_commit": "9889bcc8e46e529e88ce07bb792ee9dc85fee9f7",
+  "targets": [
+    "x-079_y+039",
+    "x-073_y+049",
+    "x-067_y+054"
+  ],
+  "frame": 77,
+  "baseline_eligible": 50,
+  "annual_audited": 21,
+  "years": 24,
+  "area_rows": 65250,
+  "area_valid": 65250,
+  "eligible_folds": 48,
+  "evaluation_years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "native_index_sha256": "ee31536fa712d36b9ef929a549807a0c9ff9ef20319ae5b7c82aed9e97c3aff3",
+  "sample_hash": "362469afdd7ce67391d606a6d16af39d4be664e12230499f367f6b5c7c967848",
+  "support_digest": "f5754e243e2574d22a1944049d0ce6264fcc2c63cab30204b762fd2438d59585",
+  "hashes": {
+    "annual_targets": "4a66cedf4b6bc6243ff7cbdb5b9dc81c944e5ba2c22b38a0f9378e4bd4bb8159",
+    "area": "5598de8ab7be4a7e618a0ca1c4f4d5015300ba910f222335d37c8b1bab5ee688",
+    "script": "ef0b2c347b5705b4222d23f742e5be803ca0b075c3d9ca62ed0de6f16fd2d450",
+    "forecast": "f5c1b8394c608e919fb719b2f1e915d5bdb9935ba3706a361e202f5a5a049717",
+    "shrinkage": "9055fffab0acc94a722b8fadb2047b36e9bc06c846ad9449849b6c65d01b430d"
+  },
+  "archives": [
+    [
+      15926986625,
+      "6d6643e8464f16694fc09ff0072e93a01100deb020ff5812f9f03f9d2fa962b2"
+    ],
+    [
+      15926891767,
+      "5f61bbdfff9346ad0f9ac9cca1544650cca4a182016dbe5bbc7a83802a23720d"
+    ],
+    [
+      15926199957,
+      "5f3acbc6e7e6e6d3b1452683f1d8f6d772cc7207e969de417adde68ff118393e"
+    ],
+    [
+      15927096280,
+      "f3c04058c66cc7de12421461ca8cd62cda333f43776cb514f6372aa4392c80a4"
+    ],
+    [
+      15927430464,
+      "8e3767f20775d70ce69ad661d7a68725750516be8ea6e7a3d3e9170350fefd45"
+    ],
+    [
+      15926304912,
+      "28a6a5dc7043257285fe9347904ae1f76605b900f339695df0e73b86054116e2"
+    ]
+  ],
+  "notes": "All six archive hashes/CRC, member hashes, 1515 independently mapped native indices, source time/chunk shape and range metadata, hourly-to-daily and area recomputation verified in local container. Missing ocean samples not filled. All 65250 cell-days valid. Same forecast and shrinkage code hashes verified. No scores calculated before this support commit; prior five predictions remain pinned and unchanged. Public ERA5-Land distribution, no Earth Engine equivalence or main merge."
+}
