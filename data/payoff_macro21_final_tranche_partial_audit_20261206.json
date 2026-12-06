@@ -1,0 +1,77 @@
+{
+  "status": "FINAL_TRANCHE_PARTIAL_OFFLINE_AUDIT",
+  "date": "2026-12-06",
+  "source_run": 47604981924,
+  "annual_design_sha256": "509441fcbfce8783c4f4959226510d2c7c3e3452655823114c1dc0ddb879940b",
+  "prior_annual_targets": 38,
+  "prior_eligible_years": 429,
+  "reviewed_new_full_targets": 1,
+  "reviewed_new_partial_targets": 1,
+  "reviewed_new_rows": 40,
+  "exact_reconstructed": 14,
+  "source_holds": 24,
+  "local_replay_holds": 2,
+  "new_eligible": 0,
+  "targets": [
+    {
+      "id": "x+090_y+065",
+      "reviewed_years": 24,
+      "reconstructed_exact": 14,
+      "source_holds": 8,
+      "local_replay_holds": 2,
+      "eligible": 0,
+      "local_discrepancies": [
+        {
+          "year": 2006,
+          "runner_valid_samples": 8034,
+          "replay_valid_samples": 8033
+        },
+        {
+          "year": 2011,
+          "runner_valid_samples": 10533,
+          "replay_valid_samples": 10534
+        }
+      ],
+      "possible_eval_even_if_holds_resolved": 0,
+      "archives": [
+        [
+          15969001410,
+          "8b7dc15395df5c05f086cbbc3a25278c91b80ab8550915e6b105f28bc84f10e2"
+        ],
+        [
+          15968916869,
+          "1ef727f5130838925c4f39532635f52e67f372119d9aacea4c00910404b9cc4b"
+        ],
+        [
+          15968269390,
+          "d8cad9445fb074e5aa3673b4e9cb0083c92b0a9e049e82b986be00b720ac7d12"
+        ]
+      ]
+    },
+    {
+      "id": "x+103_y+039",
+      "reviewed_years": 16,
+      "reconstructed_exact": 0,
+      "source_holds": 16,
+      "local_replay_holds": 0,
+      "eligible": 0,
+      "unreviewed_years": 8,
+      "archives": [
+        [
+          15968776983,
+          "abfbf6c740586565e727f15ec2afa0a09a92067a0a2b33d137d103c4f7d8b84c"
+        ],
+        [
+          15968876737,
+          "ae011b476a3e3177eb318bd97fefe634d92a343b7b4b69e649a4d77f987af3fd"
+        ]
+      ]
+    }
+  ],
+  "hashes": {
+    "full_annual_progress": "eed528a59c6919fde80420ca07164f57ee7cc4c04924765c7976b849ac2c1f47",
+    "annual_audit_script": "f6d9e1904f4a8257e497f8eb717bc81af3dab2a87c5844317709bf796929ea80",
+    "local_reproducibility_bundle": "483249a0a1176cf4ed768be5dbe62a42c82483dae6768ab7a569d2aa9e160b22"
+  },
+  "notes": "All five downloaded archives independently reviewed. Source HTTP 502/504 errors retained as HOLD, no source re-request or imputation. Two one-pixel valid-count discrepancies preserved as local HOLD (both below original QA threshold in runner and replay); cause not identified. No new annual target admitted to scoring. Remaining final tranche still incomplete. Full replay and scripts retained in the local reproducibility bundle."
+}

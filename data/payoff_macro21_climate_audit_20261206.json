@@ -1,0 +1,49 @@
+{
+  "status": "COMPLETE_ARCHIVE_REPLAY",
+  "date": "2026-12-06",
+  "source_run": 47604981924,
+  "years": 24,
+  "cells": 15,
+  "area_rows": 65250,
+  "area_valid": 65250,
+  "hourly_finite": 158166000,
+  "hourly_expected": 158166000,
+  "range_requests": 9148,
+  "range_bytes": 597938592,
+  "min_valid_fraction": 1,
+  "max_area_replay_difference": 7.105427357601002e-15,
+  "native_indices_sha256": "1291b5ca6cc6ca9506c9148814d3252175bf349aa1c42f521e820fc7b328794e",
+  "archives": [
+    {
+      "group": 0,
+      "artifact_id": 15969285382,
+      "sha256": "57f9713dfb12d9ad7460e1b82ba57ea89e25b9f363ffc48b8e67060bb1d79a01"
+    },
+    {
+      "group": 1,
+      "artifact_id": 15969415163,
+      "sha256": "b832ab1ffc66798fae7b34ee26be22cfc9c1a8365663e957f5abbe67b132f138"
+    },
+    {
+      "group": 2,
+      "artifact_id": 15969425021,
+      "sha256": "765219005a335ede08a0fd2eb3e07079feb331e7f5bed206c1c511e7bcc9420e"
+    },
+    {
+      "group": 3,
+      "artifact_id": 15969036546,
+      "sha256": "102e92ef54edc56e5468c3ad49bb0de594da6b45f24ccfd76b3a9c2cd73afe99"
+    },
+    {
+      "group": 4,
+      "artifact_id": 15969111224,
+      "sha256": "607cc11c1a39b934fad961213293cfafcbe35855cedbec1bbcdd1c32fc0e35fc"
+    },
+    {
+      "group": 5,
+      "artifact_id": 15968776881,
+      "sha256": "817c78aa0ae7adfb7be90864bfa76775ec11857be391bb8e8a5d512c720f0fc4"
+    }
+  ],
+  "notes": "Verified exact ZIP digests, member hashes, range receipt constraints and raw hourly/daily/area reconstruction from archived values, not re-fetch of original compressed source blocks. Existing climate model and QA unchanged."
+}
