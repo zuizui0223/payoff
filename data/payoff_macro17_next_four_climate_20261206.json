@@ -1,0 +1,299 @@
+{
+  "status": "NEXT_FOUR_HOLDOUT_CLIMATE_SUPPORT_ONLY",
+  "date": "2026-12-06",
+  "annual_audit_commit": "86d36fc135b52ca12d1d40e72dfc0dbb4dcf3299",
+  "targets": [
+    "x+002_y+050",
+    "x+019_y+049",
+    "x+013_y+066",
+    "x+023_y+067"
+  ],
+  "cells": [
+    {
+      "cell_id": "x+002_y+050",
+      "ix": 2,
+      "iy": 50,
+      "lat": 43.584491325,
+      "lon": 2.591041953
+    },
+    {
+      "cell_id": "x+002_y+052",
+      "ix": 2,
+      "iy": 52,
+      "lat": 45.774865507,
+      "lon": 2.591041953
+    },
+    {
+      "cell_id": "x+005_y+050",
+      "ix": 5,
+      "iy": 50,
+      "lat": 43.584491325,
+      "lon": 5.700292296
+    },
+    {
+      "cell_id": "x+001_y+048",
+      "ix": 1,
+      "iy": 48,
+      "lat": 41.470061294,
+      "lon": 1.554625172
+    },
+    {
+      "cell_id": "x-001_y+050",
+      "ix": -1,
+      "iy": 50,
+      "lat": 43.584491325,
+      "lon": -0.518208391
+    },
+    {
+      "cell_id": "x+019_y+049",
+      "ix": 19,
+      "iy": 49,
+      "lat": 42.518461392,
+      "lon": 20.210127232
+    },
+    {
+      "cell_id": "x+018_y+051",
+      "ix": 18,
+      "iy": 51,
+      "lat": 44.669469528,
+      "lon": 19.173710451
+    },
+    {
+      "cell_id": "x+022_y+049",
+      "ix": 22,
+      "iy": 49,
+      "lat": 42.518461392,
+      "lon": 23.319377575
+    },
+    {
+      "cell_id": "x+020_y+047",
+      "ix": 20,
+      "iy": 47,
+      "lat": 40.438102492,
+      "lon": 21.246544013
+    },
+    {
+      "cell_id": "x+016_y+050",
+      "ix": 16,
+      "iy": 50,
+      "lat": 43.584491325,
+      "lon": 17.100876889
+    },
+    {
+      "cell_id": "x+013_y+066",
+      "ix": 13,
+      "iy": 66,
+      "lat": 65.018691969,
+      "lon": 13.991626545
+    },
+    {
+      "cell_id": "x+016_y+067",
+      "ix": 16,
+      "iy": 67,
+      "lat": 66.922321016,
+      "lon": 17.100876889
+    },
+    {
+      "cell_id": "x+018_y+066",
+      "ix": 18,
+      "iy": 66,
+      "lat": 65.018691969,
+      "lon": 19.173710451
+    },
+    {
+      "cell_id": "x+016_y+065",
+      "ix": 16,
+      "iy": 65,
+      "lat": 63.241541179,
+      "lon": 17.100876889
+    },
+    {
+      "cell_id": "x+009_y+065",
+      "ix": 9,
+      "iy": 65,
+      "lat": 63.241541179,
+      "lon": 9.845959421
+    },
+    {
+      "cell_id": "x+023_y+067",
+      "ix": 23,
+      "iy": 67,
+      "lat": 66.922321016,
+      "lon": 24.355794356
+    },
+    {
+      "cell_id": "x+025_y+068",
+      "ix": 25,
+      "iy": 68,
+      "lat": 68.986889449,
+      "lon": 26.428627919
+    },
+    {
+      "cell_id": "x+029_y+067",
+      "ix": 29,
+      "iy": 67,
+      "lat": 66.922321016,
+      "lon": 30.574295043
+    },
+    {
+      "cell_id": "x+026_y+066",
+      "ix": 26,
+      "iy": 66,
+      "lat": 65.018691969,
+      "lon": 27.4650447
+    },
+    {
+      "cell_id": "x+017_y+067",
+      "ix": 17,
+      "iy": 67,
+      "lat": 66.922321016,
+      "lon": 18.13729367
+    }
+  ],
+  "quartets": [
+    {
+      "target_id": "x+002_y+050",
+      "sources": [
+        {
+          "direction": "N",
+          "source_id": "x+002_y+052",
+          "distance_km": 243.406471528
+        },
+        {
+          "direction": "E",
+          "source_id": "x+005_y+050",
+          "distance_km": 251.100261828
+        },
+        {
+          "direction": "S",
+          "source_id": "x+001_y+048",
+          "distance_km": 249.832546093
+        },
+        {
+          "direction": "W",
+          "source_id": "x-001_y+050",
+          "distance_km": 251.100261828
+        }
+      ]
+    },
+    {
+      "target_id": "x+019_y+049",
+      "sources": [
+        {
+          "direction": "N",
+          "source_id": "x+018_y+051",
+          "distance_km": 253.210629848
+        },
+        {
+          "direction": "E",
+          "source_id": "x+022_y+049",
+          "distance_km": 255.48778647
+        },
+        {
+          "direction": "S",
+          "source_id": "x+020_y+047",
+          "distance_km": 246.729549658
+        },
+        {
+          "direction": "W",
+          "source_id": "x+016_y+050",
+          "distance_km": 279.61084724
+        }
+      ]
+    },
+    {
+      "target_id": "x+013_y+066",
+      "sources": [
+        {
+          "direction": "N",
+          "source_id": "x+016_y+067",
+          "distance_km": 254.951557372
+        },
+        {
+          "direction": "E",
+          "source_id": "x+018_y+066",
+          "distance_km": 244.228299602
+        },
+        {
+          "direction": "S",
+          "source_id": "x+016_y+065",
+          "distance_km": 249.30280341
+        },
+        {
+          "direction": "W",
+          "source_id": "x+009_y+065",
+          "distance_km": 282.769091042
+        }
+      ]
+    },
+    {
+      "target_id": "x+023_y+067",
+      "sources": [
+        {
+          "direction": "N",
+          "source_id": "x+025_y+068",
+          "distance_km": 246.075248416
+        },
+        {
+          "direction": "E",
+          "source_id": "x+029_y+067",
+          "distance_km": 272.002425984
+        },
+        {
+          "direction": "S",
+          "source_id": "x+026_y+066",
+          "distance_km": 254.951557372
+        },
+        {
+          "direction": "W",
+          "source_id": "x+017_y+067",
+          "distance_km": 272.002425984
+        }
+      ]
+    }
+  ],
+  "potential_evaluation_years": {
+    "x+002_y+050": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "x+019_y+049": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "x+013_y+066": [
+      2024
+    ],
+    "x+023_y+067": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ]
+  },
+  "year_range": [
+    2001,
+    2024
+  ],
+  "target_csv_sha256": "1e6e982069be203b46013284b46eb2ae2c66ed7b028302e5219ba350cf55008c",
+  "pairs_csv_sha256": "048ca9d5961b1f92ee49de943f26561fc64b1deeed581e2f54a84346ff121330",
+  "cell_csv_sha256": "ced4e1fb21c296f2f509a8c75d3c8819b9102d05230b05925f923d6fd769cb0d",
+  "native_index_sha256": "2deeba5db570378e3d13b25e437625e0eca45914ea1a4668a13fb5650012aad5",
+  "notes": "Four newly supported targets including one with only 2024 potential evaluation. Exact fixed geometry verified locally from pinned tables; 2020 sample/center indices independently computed before weather. Same public hourly source and range guard, no fill or model changes."
+}
