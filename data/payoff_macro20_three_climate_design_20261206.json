@@ -1,0 +1,234 @@
+{
+  "status": "THREE_FIXED_SUPPORTED_CLIMATE_QUARTETS_BEFORE_SCORES",
+  "date": "2026-12-06",
+  "prior_audit_commit": "3b59f8905013501f012e2816bb905487291cc711",
+  "targets": [
+    "x+038_y+065",
+    "x+047_y+066",
+    "x+098_y+039"
+  ],
+  "possible_eval": {
+    "x+038_y+065": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "x+047_y+066": [
+      2023
+    ],
+    "x+098_y+039": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ]
+  },
+  "cells": [
+    {
+      "cell_id": "x+038_y+065",
+      "ix": 38,
+      "iy": 65,
+      "lat": 63.241541179,
+      "lon": 39.902046073
+    },
+    {
+      "cell_id": "x+041_y+066",
+      "ix": 41,
+      "iy": 66,
+      "lat": 65.018691969,
+      "lon": 43.011296417
+    },
+    {
+      "cell_id": "x+043_y+065",
+      "ix": 43,
+      "iy": 65,
+      "lat": 63.241541179,
+      "lon": 45.084129979
+    },
+    {
+      "cell_id": "x+041_y+064",
+      "ix": 41,
+      "iy": 64,
+      "lat": 61.567055852,
+      "lon": 43.011296417
+    },
+    {
+      "cell_id": "x+033_y+065",
+      "ix": 33,
+      "iy": 65,
+      "lat": 63.241541179,
+      "lon": 34.719962168
+    },
+    {
+      "cell_id": "x+047_y+066",
+      "ix": 47,
+      "iy": 66,
+      "lat": 65.018691969,
+      "lon": 49.229797103
+    },
+    {
+      "cell_id": "x+050_y+067",
+      "ix": 50,
+      "iy": 67,
+      "lat": 66.922321016,
+      "lon": 52.339047447
+    },
+    {
+      "cell_id": "x+052_y+066",
+      "ix": 52,
+      "iy": 66,
+      "lat": 65.018691969,
+      "lon": 54.411881009
+    },
+    {
+      "cell_id": "x+044_y+065",
+      "ix": 44,
+      "iy": 65,
+      "lat": 63.241541179,
+      "lon": 46.12054676
+    },
+    {
+      "cell_id": "x+042_y+066",
+      "ix": 42,
+      "iy": 66,
+      "lat": 65.018691969,
+      "lon": 44.047713198
+    },
+    {
+      "cell_id": "x+098_y+039",
+      "ix": 98,
+      "iy": 39,
+      "lat": 32.662975234,
+      "lon": 102.08705294
+    },
+    {
+      "cell_id": "x+097_y+041",
+      "ix": 97,
+      "iy": 41,
+      "lat": 34.537557845,
+      "lon": 101.050636159
+    },
+    {
+      "cell_id": "x+100_y+038",
+      "ix": 100,
+      "iy": 38,
+      "lat": 31.740127558,
+      "lon": 104.159886503
+    },
+    {
+      "cell_id": "x+097_y+037",
+      "ix": 97,
+      "iy": 37,
+      "lat": 30.826210259,
+      "lon": 101.050636159
+    },
+    {
+      "cell_id": "x+096_y+038",
+      "ix": 96,
+      "iy": 38,
+      "lat": 31.740127558,
+      "lon": 100.014219378
+    }
+  ],
+  "quartets": [
+    {
+      "target_id": "x+038_y+065",
+      "sources": [
+        {
+          "direction": "N",
+          "source_id": "x+041_y+066",
+          "distance_km": 249.30280341
+        },
+        {
+          "direction": "E",
+          "source_id": "x+043_y+065",
+          "distance_km": 260.348091314
+        },
+        {
+          "direction": "S",
+          "source_id": "x+041_y+064",
+          "distance_km": 246.260788019
+        },
+        {
+          "direction": "W",
+          "source_id": "x+033_y+065",
+          "distance_km": 260.348091314
+        }
+      ]
+    },
+    {
+      "target_id": "x+047_y+066",
+      "sources": [
+        {
+          "direction": "N",
+          "source_id": "x+050_y+067",
+          "distance_km": 254.951557372
+        },
+        {
+          "direction": "E",
+          "source_id": "x+052_y+066",
+          "distance_km": 244.228299602
+        },
+        {
+          "direction": "S",
+          "source_id": "x+044_y+065",
+          "distance_km": 249.30280341
+        },
+        {
+          "direction": "W",
+          "source_id": "x+042_y+066",
+          "distance_km": 244.228299602
+        }
+      ]
+    },
+    {
+      "target_id": "x+098_y+039",
+      "sources": [
+        {
+          "direction": "N",
+          "source_id": "x+097_y+041",
+          "distance_km": 229.089859855
+        },
+        {
+          "direction": "E",
+          "source_id": "x+100_y+038",
+          "distance_km": 220.603252738
+        },
+        {
+          "direction": "S",
+          "source_id": "x+097_y+037",
+          "distance_km": 226.101130042
+        },
+        {
+          "direction": "W",
+          "source_id": "x+096_y+038",
+          "distance_km": 220.603252738
+        }
+      ]
+    }
+  ],
+  "geometry_replay_sha256": {
+    "land_grid.csv": "1406cd6925cef1dc5a6419fc450903026508ffeaf4fe937f877d264f0c406686",
+    "geometry_pairs.csv": "09134347d93edb7e4a23edf7a4861535843bf849b210f64291610704440a45b4",
+    "validation_targets.csv": "1e6e982069be203b46013284b46eb2ae2c66ed7b028302e5219ba350cf55008c",
+    "validation_pairs.csv": "048ca9d5961b1f92ee49de943f26561fc64b1deeed581e2f54a84346ff121330",
+    "validation_cells.csv": "ced4e1fb21c296f2f509a8c75d3c8819b9102d05230b05925f923d6fd769cb0d"
+  },
+  "native_index_count": 1515,
+  "native_index_sha256": "1291b5ca6cc6ca9506c9148814d3252175bf349aa1c42f521e820fc7b328794e",
+  "overlap_with_twelve_scored_quartet_cells": 0,
+  "years": [
+    2001,
+    2024
+  ],
+  "notes": "All five geometry tables exactly regenerated locally; no new coordinate optimization or score access. 15 cells are disjoint from previously scored 12 quartets. Three destinations selected by existing phenology QA alone, max 17 new target-years, pending climate eligibility. Same 100 samples and center per cell, original source bounds and models. No forecast until independent source audit."
+}

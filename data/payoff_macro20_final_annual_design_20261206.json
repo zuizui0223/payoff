@@ -1,0 +1,349 @@
+{
+  "status": "FIXED_FINAL_TRANCHE_BEFORE_OUTCOMES",
+  "date": "2026-12-06",
+  "amended_baseline_blob": "cd2ecce4f098312a6eb00cd52dd18e319da8acb2",
+  "original_baseline_blob": "82c50e97a6a2cbb3205e95e4c59743b344232882",
+  "prior_audit_commit": "3b59f8905013501f012e2816bb905487291cc711",
+  "baseline_eligible_ids": [
+    "x-172_y+067",
+    "x-152_y+067",
+    "x-140_y+067",
+    "x-121_y+057",
+    "x-124_y+065",
+    "x-111_y+045",
+    "x-111_y+054",
+    "x-112_y+065",
+    "x-105_y+039",
+    "x-106_y+056",
+    "x-103_y+065",
+    "x-099_y+039",
+    "x-097_y+041",
+    "x-100_y+065",
+    "x-082_y+039",
+    "x-083_y+043",
+    "x-085_y+067",
+    "x-079_y+039",
+    "x-073_y+049",
+    "x-067_y+054",
+    "x-070_y+066",
+    "x+002_y+050",
+    "x+009_y+065",
+    "x+019_y+049",
+    "x+013_y+066",
+    "x+023_y+067",
+    "x+038_y+065",
+    "x+045_y+045",
+    "x+044_y+055",
+    "x+047_y+066",
+    "x+058_y+065",
+    "x+064_y+052",
+    "x+060_y+066",
+    "x+075_y+055",
+    "x+078_y+066",
+    "x+086_y+039",
+    "x+083_y+066",
+    "x+098_y+039",
+    "x+090_y+065",
+    "x+103_y+039",
+    "x+102_y+067",
+    "x+113_y+055",
+    "x+119_y+065",
+    "x+122_y+066",
+    "x+131_y+055",
+    "x+134_y+067",
+    "x+147_y+065",
+    "x+155_y+067",
+    "x+165_y+066",
+    "x+170_y+067"
+  ],
+  "all_77_frame": [
+    "x-172_y+067",
+    "x-152_y+067",
+    "x-140_y+067",
+    "x-121_y+057",
+    "x-124_y+065",
+    "x-111_y+039",
+    "x-111_y+045",
+    "x-111_y+054",
+    "x-112_y+065",
+    "x-105_y+039",
+    "x-106_y+056",
+    "x-103_y+065",
+    "x-099_y+039",
+    "x-097_y+041",
+    "x-095_y+051",
+    "x-100_y+065",
+    "x-082_y+039",
+    "x-083_y+043",
+    "x-085_y+067",
+    "x-079_y+039",
+    "x-073_y+049",
+    "x-067_y+054",
+    "x-070_y+066",
+    "x-045_y+067",
+    "x-039_y+067",
+    "x-004_y+039",
+    "x-003_y+040",
+    "x-001_y+057",
+    "x+009_y+039",
+    "x+002_y+050",
+    "x+009_y+065",
+    "x+011_y+039",
+    "x+019_y+049",
+    "x+018_y+057",
+    "x+013_y+066",
+    "x+026_y+048",
+    "x+023_y+067",
+    "x+039_y+039",
+    "x+031_y+046",
+    "x+035_y+057",
+    "x+038_y+065",
+    "x+049_y+039",
+    "x+045_y+045",
+    "x+044_y+055",
+    "x+047_y+066",
+    "x+054_y+039",
+    "x+053_y+043",
+    "x+058_y+065",
+    "x+060_y+039",
+    "x+064_y+052",
+    "x+060_y+066",
+    "x+072_y+039",
+    "x+075_y+055",
+    "x+078_y+066",
+    "x+086_y+039",
+    "x+082_y+044",
+    "x+088_y+051",
+    "x+083_y+066",
+    "x+098_y+039",
+    "x+098_y+046",
+    "x+090_y+065",
+    "x+103_y+039",
+    "x+103_y+048",
+    "x+102_y+067",
+    "x+111_y+039",
+    "x+110_y+044",
+    "x+113_y+055",
+    "x+119_y+065",
+    "x+120_y+049",
+    "x+122_y+066",
+    "x+133_y+044",
+    "x+131_y+055",
+    "x+134_y+067",
+    "x+147_y+065",
+    "x+155_y+067",
+    "x+165_y+066",
+    "x+170_y+067"
+  ],
+  "offset": 38,
+  "tranche": [
+    "x+090_y+065",
+    "x+103_y+039",
+    "x+102_y+067",
+    "x+113_y+055",
+    "x+119_y+065",
+    "x+122_y+066",
+    "x+131_y+055",
+    "x+134_y+067",
+    "x+147_y+065",
+    "x+155_y+067",
+    "x+165_y+066",
+    "x+170_y+067"
+  ],
+  "targets": [
+    {
+      "index": 0,
+      "cell_id": "x+090_y+065",
+      "group": 4,
+      "artifact": 15840963039,
+      "archive_sha256": "9ed0b28bddc6f3084d3c36bd0e6eaafb7b99f467ee1b9fdf54df2475b10d0d79",
+      "natural_samples": 40000
+    },
+    {
+      "index": 1,
+      "cell_id": "x+103_y+039",
+      "group": 4,
+      "artifact": 15840963039,
+      "archive_sha256": "9ed0b28bddc6f3084d3c36bd0e6eaafb7b99f467ee1b9fdf54df2475b10d0d79",
+      "natural_samples": 35984
+    },
+    {
+      "index": 2,
+      "cell_id": "x+102_y+067",
+      "group": 4,
+      "artifact": 15840963039,
+      "archive_sha256": "9ed0b28bddc6f3084d3c36bd0e6eaafb7b99f467ee1b9fdf54df2475b10d0d79",
+      "natural_samples": 39978
+    },
+    {
+      "index": 3,
+      "cell_id": "x+113_y+055",
+      "group": 4,
+      "artifact": 15840963039,
+      "archive_sha256": "9ed0b28bddc6f3084d3c36bd0e6eaafb7b99f467ee1b9fdf54df2475b10d0d79",
+      "natural_samples": 31148
+    },
+    {
+      "index": 4,
+      "cell_id": "x+119_y+065",
+      "group": 5,
+      "artifact": 15840261538,
+      "archive_sha256": "92c16de4d844becf67a7057c878fbf73d13949e9338fdd1293249445592f74cc",
+      "natural_samples": 39510
+    },
+    {
+      "index": 5,
+      "cell_id": "x+122_y+066",
+      "group": 5,
+      "artifact": 15840261538,
+      "archive_sha256": "92c16de4d844becf67a7057c878fbf73d13949e9338fdd1293249445592f74cc",
+      "natural_samples": 39085
+    },
+    {
+      "index": 6,
+      "cell_id": "x+131_y+055",
+      "group": 5,
+      "artifact": 15840261538,
+      "archive_sha256": "92c16de4d844becf67a7057c878fbf73d13949e9338fdd1293249445592f74cc",
+      "natural_samples": 37435
+    },
+    {
+      "index": 7,
+      "cell_id": "x+134_y+067",
+      "group": 5,
+      "artifact": 15840261538,
+      "archive_sha256": "92c16de4d844becf67a7057c878fbf73d13949e9338fdd1293249445592f74cc",
+      "natural_samples": 30223
+    },
+    {
+      "index": 8,
+      "cell_id": "x+147_y+065",
+      "group": 5,
+      "artifact": 15840261538,
+      "archive_sha256": "92c16de4d844becf67a7057c878fbf73d13949e9338fdd1293249445592f74cc",
+      "natural_samples": 39982
+    },
+    {
+      "index": 9,
+      "cell_id": "x+155_y+067",
+      "group": 6,
+      "artifact": 15841811235,
+      "archive_sha256": "2a64242357663ee7f8d7630340b1f7ecd8b8be9f194b103cec44b17367926f58",
+      "natural_samples": 39806
+    },
+    {
+      "index": 10,
+      "cell_id": "x+165_y+066",
+      "group": 6,
+      "artifact": 15841811235,
+      "archive_sha256": "2a64242357663ee7f8d7630340b1f7ecd8b8be9f194b103cec44b17367926f58",
+      "natural_samples": 39722
+    },
+    {
+      "index": 11,
+      "cell_id": "x+170_y+067",
+      "group": 6,
+      "artifact": 15841811235,
+      "archive_sha256": "2a64242357663ee7f8d7630340b1f7ecd8b8be9f194b103cec44b17367926f58",
+      "natural_samples": 36038
+    }
+  ],
+  "year_batches": [
+    [
+      2001,
+      2008
+    ],
+    [
+      2009,
+      2016
+    ],
+    [
+      2017,
+      2024
+    ]
+  ],
+  "notes": "Final fixed 12 of 50 baseline-eligible targets; prior 38 audited. Offline independent original-area mask replay passed all 12; original boundary mismatch at x+134_y+067 reproduced and pre-existing adjacent interior witnesses verified, without changing assignments. All 63 native interior round trips passed. 36 annual jobs, max parallel two. Prior HOLDs and 27 landcover-ineligible candidates retained. No new forecast or skill-based selection.",
+  "amended_boundary_target": "x+134_y+067",
+  "boundary_artifact": 15910479622,
+  "boundary_sha256": "237e1fa25156620564df573ca1bb204511bc451d99d4dc1304b7344462cd699a",
+  "local_preflight": {
+    "targets": 12,
+    "original_archive_hashes_verified": true,
+    "mask_counts_reproduced": 12,
+    "interior_witness_roundtrips": 63,
+    "rows": [
+      {
+        "cell_id": "x+090_y+065",
+        "strips": 4,
+        "witnesses": 4,
+        "natural_samples": 40000
+      },
+      {
+        "cell_id": "x+103_y+039",
+        "strips": 2,
+        "witnesses": 4,
+        "natural_samples": 35984
+      },
+      {
+        "cell_id": "x+102_y+067",
+        "strips": 4,
+        "witnesses": 5,
+        "natural_samples": 39978
+      },
+      {
+        "cell_id": "x+113_y+055",
+        "strips": 2,
+        "witnesses": 2,
+        "natural_samples": 31148
+      },
+      {
+        "cell_id": "x+119_y+065",
+        "strips": 4,
+        "witnesses": 4,
+        "natural_samples": 39510
+      },
+      {
+        "cell_id": "x+122_y+066",
+        "strips": 4,
+        "witnesses": 4,
+        "natural_samples": 39085
+      },
+      {
+        "cell_id": "x+131_y+055",
+        "strips": 4,
+        "witnesses": 5,
+        "natural_samples": 37435
+      },
+      {
+        "cell_id": "x+134_y+067",
+        "strips": 4,
+        "witnesses": 4,
+        "natural_samples": 30223
+      },
+      {
+        "cell_id": "x+147_y+065",
+        "strips": 4,
+        "witnesses": 6,
+        "natural_samples": 39982
+      },
+      {
+        "cell_id": "x+155_y+067",
+        "strips": 7,
+        "witnesses": 7,
+        "natural_samples": 39806
+      },
+      {
+        "cell_id": "x+165_y+066",
+        "strips": 7,
+        "witnesses": 8,
+        "natural_samples": 39722
+      },
+      {
+        "cell_id": "x+170_y+067",
+        "strips": 8,
+        "witnesses": 10,
+        "natural_samples": 36038
+      }
+    ]
+  }
+}
