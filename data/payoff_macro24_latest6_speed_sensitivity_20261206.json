@@ -1,0 +1,66 @@
+{
+  "status": "POST_OUTCOME_DESCRIPTIVE_SENSITIVITY_ONLY",
+  "source_prediction_sha256": {
+    "payoff_macro21_results_20261206.zip": "8bf88f35c629f9ded3417aadc3197ce40b4c0241f67caf22f11958787005fd85",
+    "payoff_macro23_results_20261206.zip": "cf383caeee287329e30eb43238264807c7ff33d3d368fa5f6fb3ebbcac3ec169",
+    "macro24_predictions": "346933b3ed826e14717b96874dd91670370cc5e39667b105075098893ad37ebb"
+  },
+  "n_targets": 6,
+  "n_target_years": 30,
+  "scope": "Macro21,23,24 new targets only, excludes the earlier twelve; all matched scenarios retained; nominal distances only; speed is a scenario not measured movement. Planned arrival is fixed historical-median schedule and invariant across speeds. Not independent test or generalization.",
+  "speed_records": [
+    {
+      "speed": 25,
+      "calendar_error": 38.42528196020087,
+      "local_error": 36.316266810448404,
+      "combined_error": 34.03685975842226,
+      "remote_gain": 2.279407052026141,
+      "half_gain": 1.940739995875601,
+      "historical_gain": 1.328966993185252,
+      "pretarget": 1,
+      "planned_arrival_by_target": 0.3263888888888889,
+      "positive_targets": 3,
+      "n_target_years": 30,
+      "pretarget_target_years": 30,
+      "planned_arrival_by_target_years": 11,
+      "joint_positive_targets": 1
+    },
+    {
+      "speed": 100,
+      "calendar_error": 38.42528196020087,
+      "local_error": 43.27265440142693,
+      "combined_error": 39.57378727632619,
+      "remote_gain": 3.6988671251007283,
+      "half_gain": 2.417341549404825,
+      "historical_gain": 1.1047017785877735,
+      "pretarget": 0.8194444444444443,
+      "planned_arrival_by_target": 0.3263888888888889,
+      "positive_targets": 3,
+      "n_target_years": 30,
+      "pretarget_target_years": 23,
+      "planned_arrival_by_target_years": 11,
+      "joint_positive_targets": 0
+    },
+    {
+      "speed": 400,
+      "calendar_error": 38.42528196020087,
+      "local_error": 44.069142813450306,
+      "combined_error": 41.603090951817826,
+      "remote_gain": 2.46605186163248,
+      "half_gain": 1.8437895922914749,
+      "historical_gain": 1.3642472720170662,
+      "pretarget": 0.5277777777777778,
+      "planned_arrival_by_target": 0.3263888888888889,
+      "positive_targets": 3,
+      "n_target_years": 30,
+      "pretarget_target_years": 16,
+      "planned_arrival_by_target_years": 11,
+      "joint_positive_targets": 0
+    }
+  ],
+  "all_speeds_pretarget_target_years": 16,
+  "paired_equal_target_gain_changes_vs25": {
+    "100": 1.419460073074587,
+    "400": 0.18664480960633867
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "status": "SUPPORT_ONLY_NO_SCORES",
+  "source_run": 47625834979,
+  "targets": [
+    "x+131_y+055"
+  ],
+  "support_digest": "46cd8daa73ec9dab12245cad50495cd5a89182705a54eb7d14f1f81c4eafe102",
+  "folds": 16,
+  "eligible_folds": 16,
+  "eligible_years": {
+    "x+131_y+055": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ]
+  },
+  "hashes": {
+    "fold_functions": "47a644b0b0a8c7e8559f63dadb97e0f5d33e5f23f1c45d19806bc885ee24466e",
+    "wrapper": "57a42e062b50601b5b81a0477e9f1b6a2a6d328bd9e3eec94a68ff14f488c17b",
+    "annual_replay6": "a6e29aef9f401ed555214f0ca45a3fb3c7348c5c26cabfa8f677c39c912997ba",
+    "boundary_diagnostic": "038e2388bb86fc0e5cff9e4b785e550e35574244c17f26cf38b1bda8d542c3b4",
+    "geometry": "2dec2705ebf24f6c80c47ea146c08783318bf0b4bf6221e6cc58cb8a0f395230",
+    "area": {
+      "0": "d4764d84ea1e20a30bc9ac2a974141334ede98b024770aa19ef03757c8debb8a",
+      "1": "27c55a871a5c196a56bb982e106fe5a63c2ec1bb69b648fe90e92c6ad585f767",
+      "2": "018d8936e6a61467196288cdc81ea03b49cbb231914e8989f1ce7222feea3501",
+      "3": "0feb7338afb135a95adf61f64ab479f520801ae4facab7835c7a27b1f8922de4",
+      "4": "1a09a07e9f5f4dd1d25f030266794655dfa330513334ea3dd2511582315b8c89",
+      "5": "6225459007a62df3172ba97b4f60e3eb48b9464bc3ba6097612de067d66933a7"
+    }
+  },
+  "notes": "Macro02 fold functions transcribed unchanged; Macro10 shrinkage historical selector reconstructed from frozen design (original local wrapper not available). No outcome prediction before support receipt. All eligible folds retained."
+}

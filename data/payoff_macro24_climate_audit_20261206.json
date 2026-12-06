@@ -1,0 +1,48 @@
+{
+  "status": "FINAL_QUARTET_CLIMATE_REPLAY_COMPLETE",
+  "source_run": 47625834979,
+  "years": 24,
+  "cells": 5,
+  "area_rows": 21750,
+  "area_valid": 21750,
+  "hourly_finite": 52408800,
+  "hourly_expected": 52722000,
+  "range_requests": 3973,
+  "range_bytes": 258789792,
+  "min_valid_fraction": 0.97,
+  "max_area_replay_difference": 7.105427357601002e-15,
+  "audit_script_sha256": "9e72cc26d42b2436b7e39cb69769ea7be5f04537d7f981637a43046f3ccd17eb",
+  "archives": [
+    {
+      "group": 0,
+      "artifact_id": 15977263898,
+      "sha256": "f3cfc08f03911abc4594c2e8962105eb1d889c057e6f42b7ea9750c72ad5366d"
+    },
+    {
+      "group": 1,
+      "artifact_id": 15977552318,
+      "sha256": "1126ab5bc352c58c46cc438b4d2c483552ed42c3195273392b5c4fb95391255c"
+    },
+    {
+      "group": 2,
+      "artifact_id": 15977522452,
+      "sha256": "d450736cb2ab2d3dc99e5e94ea315020b34f9bbe4a03370c564760bbcf11ade7"
+    },
+    {
+      "group": 3,
+      "artifact_id": 15977204590,
+      "sha256": "28836f87bb1ba95291b5066ae2ef1f2f9c657bd4115794271bdadc08efc7c983"
+    },
+    {
+      "group": 4,
+      "artifact_id": 15978130225,
+      "sha256": "ace17158371d547a1825ef23ddb88ad4bdb96b1bd888c69a6a5dbcad2cc07624"
+    },
+    {
+      "group": 5,
+      "artifact_id": 15977178152,
+      "sha256": "bf8b50b137020309bfca72cf7f1954dde61141020f7f56d80c4df91408fedbbb"
+    }
+  ],
+  "notes": "All archive hashes match GitHub API; independent archived hourly-to-daily/area reconstruction, receipt member and range metadata verified. Not independent refetch of source compressed blocks. All five original geometry table hashes match."
+}
