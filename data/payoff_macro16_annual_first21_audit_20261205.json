@@ -1,0 +1,144 @@
+{
+  "status": "FIVE_FURTHER_TARGETS_EXACT_RAW_AUDIT",
+  "date": "2026-12-05",
+  "source_run": 47503509990,
+  "frame": 77,
+  "baseline_eligible": 50,
+  "annual_targets_audited": 21,
+  "annual_target_years": 504,
+  "reconstructed": 496,
+  "eligible": 208,
+  "hold": 8,
+  "new_reconstructed": 120,
+  "new_eligible": 72,
+  "source_response_hashes_verified": 168,
+  "witness_checks": 1152,
+  "rows": [
+    [
+      "x-085_y+067",
+      24,
+      0,
+      0,
+      0.0014779202279202278
+    ],
+    [
+      "x-079_y+039",
+      24,
+      24,
+      8,
+      0.9914121963030983
+    ],
+    [
+      "x-073_y+049",
+      24,
+      24,
+      8,
+      0.9624391727493918
+    ],
+    [
+      "x-067_y+054",
+      24,
+      24,
+      8,
+      0.8703505334602895
+    ],
+    [
+      "x-070_y+066",
+      24,
+      0,
+      0,
+      0.002475309382434675
+    ]
+  ],
+  "fields": [
+    "target",
+    "exact_years",
+    "eligible_years",
+    "possible_eval_years",
+    "mean_valid_fraction"
+  ],
+  "archives": [
+    [
+      "macro14-annual-2-0.zip",
+      15925957835,
+      "3b56abe85ea4aa1850e6620bd12a95834454a0c9a407f3125f989395ff73c462"
+    ],
+    [
+      "macro14-annual-2-1.zip",
+      15926270893,
+      "0638579c34f9ecc2b8ad70eb51cd5dcf05c2cf7a51ef6a49bb83688f5aff894e"
+    ],
+    [
+      "macro14-annual-2-2.zip",
+      15925199161,
+      "5424f322d6a29098d31d4f54de80c8d4a1e0abca0c50d4b7c35d4e177752882b"
+    ],
+    [
+      "macro14-annual-3-0.zip",
+      15926261296,
+      "76be3808df49f279b32a78f9e36836be02d161b96d9f5b60cc5c57df060900fe"
+    ],
+    [
+      "macro14-annual-3-1.zip",
+      15926326063,
+      "b551b6b2e86792fa8f7e894e3c96f48c00b23cf97304a9e8db7380216a190253"
+    ],
+    [
+      "macro14-annual-3-2.zip",
+      15925722850,
+      "dfbc06c7fcca48574823390bcc41866d5b5990b403b533134675ce56abab4037"
+    ],
+    [
+      "macro14-annual-4-0.zip",
+      15925908840,
+      "33428be48f9a2032d45ca5b6feb50d9d944b1237a83884c1eb5198e0378291e5"
+    ],
+    [
+      "macro14-annual-4-1.zip",
+      15925663140,
+      "dd8691241d8db38aec9a5f3c68013bc83be736952edfbab9a7eccf6e68a64b3f"
+    ],
+    [
+      "macro14-annual-4-2.zip",
+      15925713196,
+      "e89e67333029493c3748ee725ffc38977d6bc8cd87fa278da3085819b9e3de63"
+    ],
+    [
+      "macro14-annual-5-0.zip",
+      15925844043,
+      "f40268d92a05743208fca6ee0fefc1ef651c66c8ad1ae1350b275635b671db0f"
+    ],
+    [
+      "macro14-annual-5-1.zip",
+      15926237259,
+      "57f733200946b446f36fa46862002e9fd49b413eee9017292a5d11565928bafc"
+    ],
+    [
+      "macro14-annual-5-2.zip",
+      15926725153,
+      "7a6a48705ce2b1b542a04dd9907de2574b0249080962fa4c2f7da00be8a787d5"
+    ],
+    [
+      "macro14-annual-6-0.zip",
+      15926575698,
+      "1afda1e7aa4ad978bd68d33c2122093b2756c62c6e8e5b7c927521cbf48a08d2"
+    ],
+    [
+      "macro14-annual-6-1.zip",
+      15926840108,
+      "524ff21274ade8d4dd1be29d1ab2583922413c6483bec4260040a3ebb439adba"
+    ],
+    [
+      "macro14-annual-6-2.zip",
+      15925993237,
+      "d0366785cb3477b37780b45900dfb19441d660b14f847a1ca2bd4abd2e1d5693"
+    ]
+  ],
+  "hashes": {
+    "audit": "f30ccb9a66a4d3f2130f76832075d439bef33a5f6d716c0a7534aef7631bba44",
+    "script": "0c8f5cd6170d13bab274519d37beab00cd59e5663e233b1dcb64824bc60cbfb6",
+    "new_exact_csv": "a54a3734d8b9a6b3d75904d85955af4d7979ebc581cd015c0426ae4ade5759ab",
+    "all21_csv": "4a66cedf4b6bc6243ff7cbdb5b9dc81c944e5ba2c22b38a0f9378e4bd4bb8159"
+  },
+  "notes": "15 ZIP and all member hashes/CRC, group2 LC replay, source identity and interior witnesses checked. All 120 rows independently equal original runner rows exactly; no new boundary discrepancy. Initial manifest transcription of digest 2-2 corrected using actual GitHub artifact digest before audit. Three sites meet historical year support; no new forecast scores. All 77 frame retained."
+}
