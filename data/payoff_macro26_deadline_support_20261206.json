@@ -1,0 +1,16 @@
+{
+  "status": "SUPPORT_ONLY_NO_SCORES",
+  "design_commit": "e3bfc3adc5df4fa58f3c8a3c1c62b52053b55487",
+  "source_bundle_hashes": {
+    "21": "483249a0a1176cf4ed768be5dbe62a42c82483dae6768ab7a569d2aa9e160b22",
+    "23": "38210d1b65f626b45cb6e42ee828105f0dc5e57294d9c0e222711818e875a642",
+    "24": "780b36e4395a023523c9717b4c7287fe9ee53587785cdff0e3dd43a60bcd9e40"
+  },
+  "macro25_bundle_hash": "b5f36a59e2df467395a5c72efe4078f81e13ef040132259e70d46ef00876b015",
+  "support_digest": "e1f765fa8304a6427ecf6e898b582d1ba4a113346467718b87c3f4a2d8774944",
+  "candidate_years": 30,
+  "eligible_years": 30,
+  "eligible_targets": 6,
+  "n_windows": 480,
+  "excluded": []
+}
