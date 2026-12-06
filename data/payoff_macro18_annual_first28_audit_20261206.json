@@ -1,0 +1,81 @@
+{
+  "status": "FIFTH_TRANCHE_FIRST_TWO_EXACT_REPLAY",
+  "date": "2026-12-06",
+  "source_run": 47597030565,
+  "source_pr": 454,
+  "frame_targets": 77,
+  "baseline_eligible": 50,
+  "annual_audited": 28,
+  "total_rows": 672,
+  "reconstructed": 664,
+  "eligible": 340,
+  "hold": 8,
+  "new_exact_rows": 48,
+  "new_eligible": 27,
+  "source_response_hashes": 45,
+  "witness_checks": 288,
+  "targets": [
+    {
+      "id": "x+038_y+065",
+      "reconstructed": 24,
+      "eligible": 24,
+      "possible_eval": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "id": "x+045_y+045",
+      "reconstructed": 24,
+      "eligible": 3,
+      "possible_eval": []
+    }
+  ],
+  "supported_targets": 13,
+  "previous_scored": 8,
+  "archives": [
+    [
+      "macro17-annual-0-0.zip",
+      15964679992,
+      "d0853082c7af522f58a76990887fddbb854df693210ee6e6c67a3f3ed29e3360"
+    ],
+    [
+      "macro17-annual-0-1.zip",
+      15965435988,
+      "89fb5ffe352b11c95f1f5e202d2a1fad7a6cf64429392f9c6ce449428b5354c0"
+    ],
+    [
+      "macro17-annual-0-2.zip",
+      15965351649,
+      "54ce9af710e49c83ab9daa1b789c54c505debf773ef1bc6abbe4b179f2d316a7"
+    ],
+    [
+      "macro17-annual-1-0.zip",
+      15965262868,
+      "061751f2e6d45ba54923febf5b1a475f342cf6777cddee74dd0652c64b889568"
+    ],
+    [
+      "macro17-annual-1-1.zip",
+      15965441771,
+      "1ac108cb05dc6ca9fb7a0109a00eb5aced6837ecbaf7d0ce3774b6505a6aaa33"
+    ],
+    [
+      "macro17-annual-1-2.zip",
+      15965850789,
+      "9e3d3e6d41c86cab778a1dd332abb3a374f50981d6492e207185733d898fc3e7"
+    ]
+  ],
+  "hashes": {
+    "audit": "1286506b26df643ab6249d7370bc7c8ce46ffd0d137544c79c6f90bfef6fb52e",
+    "script": "d9f6c56835914a02166f471032da576d4d2e67e8d9674e9da6b5c6446e41d7d7",
+    "annual_first28": "feeee15ae4f5839770694a4103f8cfa907e9ded5db9619017ac0e5124e3fd24d",
+    "first2_runner": "69e33d6e94325c7468d9a87235c630212c728fc3d1974f666b7d7d14dae63e5b"
+  },
+  "notes": "Six original ZIPs and all member hashes/CRC, fixed original group3 landcover mask, native pixel witness identity and all annual quality fields independently reproduced. No changed threshold or model. One additional supported candidate, climate not yet acquired for it. Ongoing fourth climate batch for four previously supported sites is separate. All 77 retained; no main merge."
+}
