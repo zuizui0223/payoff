@@ -1,0 +1,64 @@
+{
+  "status": "FOUR_NEW_HOLDOUTS_SUPPORT_NO_SCORES",
+  "date": "2026-12-06",
+  "source_run": 47597030565,
+  "source_pr": 454,
+  "prior_annual_audit_commit": "86d36fc135b52ca12d1d40e72dfc0dbb4dcf3299",
+  "targets": [
+    "x+002_y+050",
+    "x+019_y+049",
+    "x+013_y+066",
+    "x+023_y+067"
+  ],
+  "frame": 77,
+  "baseline_eligible": 50,
+  "eligible_folds": 50,
+  "area_rows": 87000,
+  "area_valid": 87000,
+  "years": 24,
+  "cells": 20,
+  "native_index_sha256": "2deeba5db570378e3d13b25e437625e0eca45914ea1a4668a13fb5650012aad5",
+  "sample_hash": "bec8ad0d33b284dca1ae5db5d2cdf5cccb75eb56a50a372025c76fa307480122",
+  "support_digest": "4455ff455beb824950f401ee96f974367af97812a6171803e650ef8b0392ccd5",
+  "hashes": {
+    "annual_targets": "06c2f1360f73f6b62c86b6f5e11e31c498fd2952357ebfb6044a9676477ec073",
+    "area": "fe51352d5a39d9241bbec74e34c606bd7dc00c07b20c037a49bcdd214cc474ed",
+    "script": "74b91ff592563444e6eb68dc9051cb3d86d8d29c9a466c6e1570d3132d175227",
+    "forecast": "f5c1b8394c608e919fb719b2f1e915d5bdb9935ba3706a361e202f5a5a049717",
+    "shrinkage": "9055fffab0acc94a722b8fadb2047b36e9bc06c846ad9449849b6c65d01b430d",
+    "prior_predictions": "1fa423e9730e58e47903d539975028123186f92d9719c10b10516a6e89296778"
+  },
+  "archives": [
+    [
+      "macro17-climate-0.zip",
+      15965372004,
+      "3bbdf15963eba6e442f6d925307f16c6169e4b583c49825498be5bd5f650c04f"
+    ],
+    [
+      "macro17-climate-1.zip",
+      15965377095,
+      "87012b1a30d140aba23f116c8e309cf61dc8b4b6e4ded77d05f3fa7dc7267625"
+    ],
+    [
+      "macro17-climate-2.zip",
+      15965241924,
+      "3d4f51385d8b770811004f28b252d916f92b5b65639930f05d086505821a8b9a"
+    ],
+    [
+      "macro17-climate-3.zip",
+      15965254095,
+      "af5a03a325b51b09906faffc03fb82c4dbf9d295ca694cb5e7acf484f4d2d452"
+    ],
+    [
+      "macro17-climate-4.zip",
+      15965307095,
+      "dbcd79d79532fcc2b243d7324ca13d02a6dda8bc8682f2235c233970c8dac770"
+    ],
+    [
+      "macro17-climate-5.zip",
+      15965512044,
+      "6e982588929ce559e500bf668b68ab0cfbc35543cd09fd8e0be30a09d142c3f9"
+    ]
+  ],
+  "notes": "All six climate ZIP hashes, CRC, member hashes, exact 2020 native indices, source range and UTC date coverage, hourly-to-daily-to-area recomputation independently checked. All 87000 daily area values valid. Same pinned annual receipts and exact forecast/shrinkage scripts. 50 eligible nominal/actual folds; no score computed before support commit. Earlier eight holdouts remain unchanged. No main admission or merge, no causal or population inference."
+}

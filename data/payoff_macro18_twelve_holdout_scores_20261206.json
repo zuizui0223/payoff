@@ -1,0 +1,212 @@
+{
+  "status": "TWELVE_SPATIAL_HOLDOUTS_DESCRIPTIVE",
+  "date": "2026-12-06",
+  "support_commit": "11f4ad6deab17d51aa458d510aa354dbaac80217",
+  "support_digest": "4455ff455beb824950f401ee96f974367af97812a6171803e650ef8b0392ccd5",
+  "source_run": 47597030565,
+  "frame_targets": 77,
+  "baseline_eligible": 50,
+  "annual_audited_at_scoring": 26,
+  "scored_targets": 12,
+  "target_years": 84,
+  "forecast_rows": 2016,
+  "new_forecast_rows": 600,
+  "new_calibration_invariance_checks": 150,
+  "climate_new": {
+    "area_rows": 87000,
+    "area_valid": 87000,
+    "min_valid_sample_fraction": 0.78,
+    "hourly_finite": 203580000,
+    "hourly_expected": 210888000,
+    "range_requests": 12426,
+    "range_bytes": 812765600
+  },
+  "primary_fields": [
+    "target_id",
+    "calendar_mse",
+    "local_mse",
+    "combined_mse",
+    "ols_gain",
+    "half_gain",
+    "historical_gain",
+    "pretarget_fraction"
+  ],
+  "primary": [
+    [
+      "x+002_y+050",
+      21.21109169818302,
+      27.28799450866999,
+      29.803562134415696,
+      -2.5155676257457085,
+      -1.1125831791708303,
+      -0.5199914311599092,
+      1
+    ],
+    [
+      "x+013_y+066",
+      70.46615822734728,
+      11.630019098918144,
+      25.299037313436678,
+      -13.669018214518534,
+      -5.460612165043915,
+      0,
+      1
+    ],
+    [
+      "x+019_y+049",
+      51.078508154468544,
+      27.221353385520395,
+      28.80246323289541,
+      -1.581109847375015,
+      -0.19927867058726154,
+      -0.21459984790062475,
+      1
+    ],
+    [
+      "x+023_y+067",
+      20.341044152319157,
+      14.793616811648027,
+      15.24292210200559,
+      -0.44930529035756217,
+      -0.0957313440631738,
+      0,
+      1
+    ],
+    [
+      "x-067_y+054",
+      49.63422348780475,
+      23.502625504772507,
+      22.964799128013844,
+      0.537826376758662,
+      0.7666503963576259,
+      0,
+      0.875
+    ],
+    [
+      "x-073_y+049",
+      17.22116118071137,
+      17.899436353150584,
+      18.837788324337446,
+      -0.9383519711868644,
+      -0.3138889127645301,
+      -0.04684078060891131,
+      1
+    ],
+    [
+      "x-079_y+039",
+      20.472331878374654,
+      29.722110069475676,
+      31.30244423096566,
+      -1.5803341614899837,
+      -0.6559251836763177,
+      0,
+      1
+    ],
+    [
+      "x-082_y+039",
+      23.553750521323693,
+      28.937245735998058,
+      38.52414972240458,
+      -9.586903986406519,
+      -3.636824520187597,
+      0,
+      1
+    ],
+    [
+      "x-083_y+043",
+      12.456700284498208,
+      17.740373499965273,
+      19.658746925670762,
+      -1.918373425705491,
+      -0.7674215691192802,
+      0,
+      1
+    ],
+    [
+      "x-097_y+041",
+      576.7177399606078,
+      606.6162812502105,
+      520.325432872273,
+      86.29084837793742,
+      49.78346731250463,
+      0,
+      0.5
+    ],
+    [
+      "x-106_y+056",
+      20.20212083474043,
+      22.208684221031387,
+      23.09954236645253,
+      -0.89085814542114,
+      0.5048125294325564,
+      -0.3549395146693116,
+      1
+    ],
+    [
+      "x-140_y+067",
+      12.861058893906195,
+      8.052935689008242,
+      7.853407435510986,
+      0.1995282534972557,
+      0.20663138231690267,
+      0,
+      1
+    ]
+  ],
+  "primary_equal_target": {
+    "calendar_mse": 74.68465743952375,
+    "local_mse": 69.63438967736407,
+    "combined_mse": 65.14285798236519,
+    "ols_gain": 4.491531694998877,
+    "half_gain": 3.2516080063332335,
+    "historical_gain": -0.09469763119489642,
+    "pretarget_fraction": 0.9479166666666666,
+    "planned_arrival_by_target_fraction": 0.38095238095238093
+  },
+  "new_four": {
+    "target_years": 25,
+    "calendar_mse": 40.7742005580795,
+    "local_mse": 20.233245951189136,
+    "combined_mse": 24.786996195688342,
+    "ols_gain": -4.553750244499204,
+    "half_gain": -1.7170513397162952,
+    "historical_gain": -0.1836478197651335,
+    "pretarget_fraction": 1,
+    "planned_arrival_by_target_fraction": 0.3125
+  },
+  "common_2021_24": {
+    "ols_gain": 3.333459342628673,
+    "half_gain": 2.7281505357081595,
+    "historical_gain": -0.15600334583621941
+  },
+  "chronology_diagnostics": {
+    "pretarget_target_years": 81,
+    "total_target_years": 84,
+    "planned_arrival_by_target_years": 35,
+    "pretarg_only_equal_target": {
+      "ols_gain": -5.49039227004377,
+      "half_gain": -2.079010553106945,
+      "historical_gain": -0.09469763119489642
+    },
+    "all_pretarget_sites": {
+      "n_targets": 10,
+      "n_target_years": 72,
+      "ols_gain": -3.2930294414709556,
+      "half_gain": -1.1530821632863446,
+      "historical_gain": -0.1136371574338757
+    }
+  },
+  "historical_choices": {
+    "zero": 67,
+    "quarter": 15,
+    "half": 2
+  },
+  "hashes": {
+    "results": "de19fe9b84dfae1248d60b14fcf35271f517f0e829c6b5427ca3e7ff64c0b23e",
+    "support": "3c99da6630a7d1078d73845797be557f49bd7d1ad6d614ed1fcdf31a40aa978b",
+    "predictions": "c587f4bb3fd92ca9fa6c275c55eaa2e2807d5a485825e2302f89c456b89c6aa8",
+    "new_predictions": "ef12e766d1ae2dc682f906333f183bc6b5e6eed08a87c138e022b28fb2a2274c",
+    "wrapper": "74b91ff592563444e6eb68dc9051cb3d86d8d29c9a466c6e1570d3132d175227"
+  },
+  "notes": "All six climate artifacts and raw daily/area reconstruction audited. Fixed forecast and shrinkage hashes, four additional targets scored after support commit, previous 1416 rows unchanged. New sites all have nominal25 pretarget deadlines in all evaluated years, yet mean OLS and half-shrink gains negative in all four. One site has only one evaluation year, not evidence of temporal generality. Full positive mean remains influenced by southern-US high-error late-deadline site; realized-onset conditioning is retrospective, not prospective selection or causal inference. Planned arrival by onset separately only 35/84 target-years. Historical choices zero 67/84, not evidence of animal cognition. Source and eligibility selection limit population generality; no main admission or merge."
+}
