@@ -1,0 +1,141 @@
+{
+  "status": "PAIRED_FIXED_SPEED_DEADLINE_DESCRIPTIVE",
+  "date": "2026-12-06",
+  "design_commit": "e3bfc3adc5df4fa58f3c8a3c1c62b52053b55487",
+  "support_commit": "0a387383f324d013f5df45fcfeb5e380071b9bf0",
+  "support_digest": "e1f765fa8304a6427ecf6e898b582d1ba4a113346467718b87c3f4a2d8774944",
+  "scope": {
+    "targets": 6,
+    "target_years": 30,
+    "directions": 4,
+    "offsets_days": [
+      0,
+      7,
+      14,
+      21
+    ],
+    "speed_km_day": 25,
+    "distance_km": 250,
+    "rows": 480,
+    "all_common_support": true
+  },
+  "verification": {
+    "baseline_rows_replayed": 120,
+    "max_baseline_difference_days": 2.842170943040401e-14,
+    "invariance_checks": 1440,
+    "decomposition_rows": 360,
+    "deterministic_recheck": true
+  },
+  "deadline_fields": [
+    "days_earlier_than_original",
+    "forecast_mse",
+    "arrival_mse",
+    "calendar_arrival_mse",
+    "median_arrival_mse",
+    "oracle_loss",
+    "earliest_after_onset_years",
+    "clipped_rows"
+  ],
+  "deadline_rows": [
+    [
+      21,
+      40.08998,
+      40.08998,
+      38.42528,
+      26.74974,
+      0,
+      0,
+      0
+    ],
+    [
+      14,
+      45.30725,
+      45.30725,
+      38.42528,
+      26.74974,
+      0,
+      0,
+      0
+    ],
+    [
+      7,
+      43.05662,
+      42.98847,
+      38.1898,
+      26.74974,
+      0.47283,
+      3,
+      6
+    ],
+    [
+      0,
+      39.09108,
+      31.62481,
+      34.71167,
+      26.74974,
+      13.24492,
+      19,
+      97
+    ]
+  ],
+  "waiting_contrasts": [
+    {
+      "early_delta": 7,
+      "forecast_gain_wait": 3.965546689242297,
+      "arrival_gain_wait": 11.363667843697455,
+      "oracle_cost_wait": 12.772094955786196,
+      "excess_gain_wait": 24.135762799483654,
+      "forecast_change_fixed_early_bound": 5.166629721635354,
+      "restriction_cost_fixed_late_forecast": -6.197038122062101,
+      "positive_forecast_sites": 3,
+      "positive_arrival_sites": 4,
+      "negative_arrival_sites": 2,
+      "leave_one_site_out_arrival_gain_range": [
+        7.2840127176661795,
+        14.678215689919401
+      ]
+    },
+    {
+      "early_delta": 14,
+      "forecast_gain_wait": 6.216168508152258,
+      "arrival_gain_wait": 13.682440088313045,
+      "oracle_cost_wait": 13.244924845792184,
+      "excess_gain_wait": 26.927364934105228,
+      "forecast_change_fixed_early_bound": 6.234277584426599,
+      "restriction_cost_fixed_late_forecast": -7.44816250388645,
+      "positive_forecast_sites": 3,
+      "positive_arrival_sites": 4,
+      "negative_arrival_sites": 2,
+      "leave_one_site_out_arrival_gain_range": [
+        9.239658236251014,
+        17.424224363135625
+      ]
+    },
+    {
+      "early_delta": 21,
+      "forecast_gain_wait": 0.9989058751918272,
+      "arrival_gain_wait": 8.465177455352618,
+      "oracle_cost_wait": 13.244924845792184,
+      "excess_gain_wait": 21.7101023011448,
+      "forecast_change_fixed_early_bound": 0.9989058751918272,
+      "restriction_cost_fixed_late_forecast": -7.4662715801607895,
+      "positive_forecast_sites": 2,
+      "positive_arrival_sites": 3,
+      "negative_arrival_sites": 3,
+      "leave_one_site_out_arrival_gain_range": [
+        3.205801153013547,
+        11.448658490275252
+      ]
+    }
+  ],
+  "hashes": {
+    "script": "d5b1516b52a2ac92712e4250aace76c9852fd84c1f1a3d926023cfa6d3404755",
+    "full_results": "ce9d3f162b6a4bbd0e2b798e7d8e1988f2bfbeed09dac66731c575fa4f062fb0",
+    "predictions": "e9d9c18a76431f4c8cbcddf8e3d0c3a9850bb45c1a529d04e430d79bbd66db52",
+    "site_summary": "736425ff5be43ed5fa7a18f401a56e8efe0e9c101d42521661a6a75fa0836264",
+    "waiting_contrasts": "6f2dcedac87f98bbc62e48ab445b947c8c92ff10a514fdbf5f4e12217db92dfa",
+    "site_waiting_contrasts": "18409505f05a7f151f9380496764ae7a460a9aee8efb276477f8e1f963461ff5",
+    "local_bundle": "11d184515d83f445ae231ef2b9b1ebe0600899528ed57324f09a4bc0ed909131"
+  },
+  "limitations": "Rounded deadline table; full precision in local bundle. Paired known panel, different rolling windows, not nested information. Fixed travel time and symmetric loss assumptions. Counterfactual projection identity not causal; stricter bounds may suppress premature noisy predictions, but oracle cost cannot decrease. No animal fitness, behavior or optimal-deadline inference. Original 18-site panel unchanged; no main merge."
+}
