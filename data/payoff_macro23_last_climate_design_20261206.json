@@ -1,0 +1,97 @@
+{
+  "status": "FINAL_SUPPORTED_CLIMATE_QUARTET_BEFORE_SCORES",
+  "date": "2026-12-06",
+  "targets": [
+    "x+131_y+055"
+  ],
+  "possible_eval": {
+    "x+131_y+055": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ]
+  },
+  "cells": [
+    {
+      "cell_id": "x+131_y+055",
+      "ix": 131,
+      "iy": 55,
+      "lat": 49.231106177,
+      "lon": 136.288806717
+    },
+    {
+      "cell_id": "x+131_y+057",
+      "ix": 131,
+      "iy": 57,
+      "lat": 51.673936916,
+      "lon": 136.288806717
+    },
+    {
+      "cell_id": "x+134_y+056",
+      "ix": 134,
+      "iy": 56,
+      "lat": 50.436929945,
+      "lon": 139.398057061
+    },
+    {
+      "cell_id": "x+131_y+053",
+      "ix": 131,
+      "iy": 53,
+      "lat": 46.902325635,
+      "lon": 136.288806717
+    },
+    {
+      "cell_id": "x+128_y+056",
+      "ix": 128,
+      "iy": 56,
+      "lat": 50.436929945,
+      "lon": 133.179556374
+    }
+  ],
+  "quartets": [
+    {
+      "target_id": "x+131_y+055",
+      "sources": [
+        {
+          "direction": "N",
+          "source_id": "x+131_y+057",
+          "distance_km": 271.734977768
+        },
+        {
+          "direction": "E",
+          "source_id": "x+134_y+056",
+          "distance_km": 260.780986103
+        },
+        {
+          "direction": "S",
+          "source_id": "x+131_y+053",
+          "distance_km": 258.940846227
+        },
+        {
+          "direction": "W",
+          "source_id": "x+128_y+056",
+          "distance_km": 260.780986103
+        }
+      ]
+    }
+  ],
+  "geometry_replay_sha256": {
+    "land_grid.csv": "1406cd6925cef1dc5a6419fc450903026508ffeaf4fe937f877d264f0c406686",
+    "geometry_pairs.csv": "09134347d93edb7e4a23edf7a4861535843bf849b210f64291610704440a45b4",
+    "validation_targets.csv": "1e6e982069be203b46013284b46eb2ae2c66ed7b028302e5219ba350cf55008c",
+    "validation_pairs.csv": "048ca9d5961b1f92ee49de943f26561fc64b1deeed581e2f54a84346ff121330",
+    "validation_cells.csv": "ced4e1fb21c296f2f509a8c75d3c8819b9102d05230b05925f923d6fd769cb0d"
+  },
+  "native_index_count": 505,
+  "native_index_sha256": "864175d9c08db4f941ffcd26bf4cba4b4b9623ae02d0556f5414545715ff18a0",
+  "overlap_with_seventeen_scored_quartet_cells": 0,
+  "years": [
+    2001,
+    2024
+  ]
+}

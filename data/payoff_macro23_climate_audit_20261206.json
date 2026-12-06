@@ -1,0 +1,47 @@
+{
+  "status": "TWO_QUARTETS_CLIMATE_REPLAY_COMPLETE",
+  "source_run": 47607782843,
+  "years": 24,
+  "cells": 10,
+  "area_rows": 43500,
+  "area_valid": 43500,
+  "hourly_finite": 105339600,
+  "hourly_expected": 105444000,
+  "range_requests": 6893,
+  "range_bytes": 450154912,
+  "min_valid_fraction": 0.99,
+  "max_area_replay_difference": 7.105427357601002e-15,
+  "archives": [
+    {
+      "group": 0,
+      "artifact_id": 15970410759,
+      "sha256": "1ba401077983421bc1f7c9466852eaf54dc08e616dbd362d91bc2530ec7e31b5"
+    },
+    {
+      "group": 1,
+      "artifact_id": 15969264982,
+      "sha256": "63621a7a20476b716eb432f7f34cb8ef180049a91fbab93b7d8046848bb88aac"
+    },
+    {
+      "group": 2,
+      "artifact_id": 15969049315,
+      "sha256": "131818a662e02038e81f97d8a840cdc8a096183f29233a53036d689d481203c8"
+    },
+    {
+      "group": 3,
+      "artifact_id": 15970320801,
+      "sha256": "ca490b57487362752a92c179e19a0b170c1796789e0a0efcd7e685532383f457"
+    },
+    {
+      "group": 4,
+      "artifact_id": 15970306039,
+      "sha256": "d9c570b296c4647ebb6226be31930ac976aaa3e2bfa36a0c51c858b1c3d21044"
+    },
+    {
+      "group": 5,
+      "artifact_id": 15970516044,
+      "sha256": "34bcfc9bf7b923270d3953eec72fb70a822c14acaee460f95ce36ffcf770c475"
+    }
+  ],
+  "audit_script_sha256": "0ab36b9a5d82147ed1dfccfa4af2b9f6c6511b0dc0b88bf97fa157e2fefa3efb"
+}
