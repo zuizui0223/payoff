@@ -1,0 +1,332 @@
+{
+  "status": "FIFTH_TRANCHE_FINAL_RAW_REPLAY_WITH_SOURCE_HOLDS",
+  "date": "2026-12-06",
+  "source_run": 47597030565,
+  "parent_commit": "c5165fc6c0cfe5a74190b68a070ec7bf5e5bac06",
+  "design_sha256": "da92f08ac0e2316282acc0c13a2c0852d002c9752c366f949fcfa41d1caeedc9",
+  "targets": [
+    {
+      "index": 2,
+      "id": "x+044_y+055",
+      "status": "EXACT_REPLAY",
+      "reconstructed": 24,
+      "eligible": 15,
+      "possible_eval": [],
+      "request_hashes": 18,
+      "witness_checks": 192,
+      "archives": [
+        {
+          "name": "macro17-annual-2-0.zip",
+          "artifact_id": 15965113214,
+          "sha256": "1955501b61c0f30cd090381c70ecd3cda7cbad6bac96bb506225acc6fc6f60e6"
+        },
+        {
+          "name": "macro17-annual-2-1.zip",
+          "artifact_id": 15965442232,
+          "sha256": "9059d661c484b6f818f870c147c8f708be7f76e85f94fc104b9cbd7917392c83"
+        },
+        {
+          "name": "macro17-annual-2-2.zip",
+          "artifact_id": 15964934840,
+          "sha256": "ca04cf93999482dbba4dd17a8e66ca5d4a33c481d554a1a9bacbc478dd302c4b"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "x+047_y+066",
+      "status": "EXACT_REPLAY",
+      "reconstructed": 24,
+      "eligible": 16,
+      "possible_eval": [
+        2023
+      ],
+      "request_hashes": 33,
+      "witness_checks": 288,
+      "archives": [
+        {
+          "name": "macro17-annual-3-0.zip",
+          "artifact_id": 15965557048,
+          "sha256": "c2377f42bb08d75c796057568b5e9a7623bfe05ebe31373c16a04d4cf45e88b2"
+        },
+        {
+          "name": "macro17-annual-3-1.zip",
+          "artifact_id": 15966365344,
+          "sha256": "62710b71d8dc10d24a54b98d5fbc3d1e36ffd6dad48fc5286591628b3dbc45d2"
+        },
+        {
+          "name": "macro17-annual-3-2.zip",
+          "artifact_id": 15966291207,
+          "sha256": "091f4f09253a8647be680213106e9f956e50a042db0225cb2e59e530820cd63e"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "x+058_y+065",
+      "status": "EXACT_REPLAY",
+      "reconstructed": 24,
+      "eligible": 15,
+      "possible_eval": [],
+      "request_hashes": 30,
+      "witness_checks": 192,
+      "archives": [
+        {
+          "name": "macro17-annual-4-0.zip",
+          "artifact_id": 15965557516,
+          "sha256": "3ee00f2e2eb8f8a3dd6976879a93ef4f8b062431662900be42f805702d000289"
+        },
+        {
+          "name": "macro17-annual-4-1.zip",
+          "artifact_id": 15965353309,
+          "sha256": "f07f6f94844045bd4b137ecdcd400a704c6b1c7af9888886dee36aef4a348802"
+        },
+        {
+          "name": "macro17-annual-4-2.zip",
+          "artifact_id": 15966062314,
+          "sha256": "0e680c924d8d00519c49c371fd07dab2930a80c7de64643ca76bef95cd8e2e75"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "x+064_y+052",
+      "status": "EXACT_REPLAY",
+      "reconstructed": 24,
+      "eligible": 0,
+      "possible_eval": [],
+      "request_hashes": 30,
+      "witness_checks": 192,
+      "archives": [
+        {
+          "name": "macro17-annual-5-0.zip",
+          "artifact_id": 15965912832,
+          "sha256": "3b5dc25ea9f0c7359a0864832fee8af20a9b00565d83175d2a720589e02e7774"
+        },
+        {
+          "name": "macro17-annual-5-1.zip",
+          "artifact_id": 15965479066,
+          "sha256": "310cbbba51b3e5996e31ebcb4e58cfd6c186b0d9c7099a26848e1ec2afe3cd7f"
+        },
+        {
+          "name": "macro17-annual-5-2.zip",
+          "artifact_id": 15966112166,
+          "sha256": "617b50143d11d31dc7e6cb6af600a7b3a5aeced874834a45a0f6faca6e819315"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "x+060_y+066",
+      "status": "EXACT_REPLAY",
+      "reconstructed": 24,
+      "eligible": 8,
+      "possible_eval": [],
+      "request_hashes": 30,
+      "witness_checks": 192,
+      "archives": [
+        {
+          "name": "macro17-annual-6-0.zip",
+          "artifact_id": 15965727743,
+          "sha256": "0ac2e847a19afd6bd7ebc615ca7ee9ab1e27fc3b6e9edf125a6802458c0b1104"
+        },
+        {
+          "name": "macro17-annual-6-1.zip",
+          "artifact_id": 15965569311,
+          "sha256": "488bbf4d63d2a8a04df21a67f0c6c6032ea6bdf97cee79d15a9d57a06d743ee3"
+        },
+        {
+          "name": "macro17-annual-6-2.zip",
+          "artifact_id": 15966318076,
+          "sha256": "8fe6638e5ec145867494c2b125070672eeb41d610ccf4663dce7e90442597ed2"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "x+075_y+055",
+      "status": "EXACT_REPLAY",
+      "reconstructed": 24,
+      "eligible": 1,
+      "possible_eval": [],
+      "request_hashes": 30,
+      "witness_checks": 192,
+      "archives": [
+        {
+          "name": "macro17-annual-7-0.zip",
+          "artifact_id": 15965874090,
+          "sha256": "76747b4fa70d1f461d1394977af66830b936d8c5dfb5b4c2fcc5735927a383e8"
+        },
+        {
+          "name": "macro17-annual-7-1.zip",
+          "artifact_id": 15966455789,
+          "sha256": "4ba4688564a0fa388992bb0ca3185438e0ac9973f4d938482be20da888b23864"
+        },
+        {
+          "name": "macro17-annual-7-2.zip",
+          "artifact_id": 15966264387,
+          "sha256": "c30ec9e6dfb1b1dd1bbdf5d067ac58f667a19538bf25946ebbc4967b5b39c4cb"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "x+078_y+066",
+      "status": "EXACT_REPLAY",
+      "reconstructed": 24,
+      "eligible": 9,
+      "possible_eval": [],
+      "request_hashes": 30,
+      "witness_checks": 192,
+      "archives": [
+        {
+          "name": "macro17-annual-8-0.zip",
+          "artifact_id": 15966113214,
+          "sha256": "132c265ef09c560ffac86925c62baad9e2650706ef6415f9d4700c8814155fa5"
+        },
+        {
+          "name": "macro17-annual-8-1.zip",
+          "artifact_id": 15966775725,
+          "sha256": "9757317480787dbac07de8f6464f1c19a3e352f92b9986288c8dc837d2f7ff47"
+        },
+        {
+          "name": "macro17-annual-8-2.zip",
+          "artifact_id": 15966541578,
+          "sha256": "7962deb63ed3376f73855cfbd581e4a5a3689b6187e1f7d9cdc86847b5305557"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "id": "x+086_y+039",
+      "status": "EXACT_REPLAY",
+      "reconstructed": 24,
+      "eligible": 0,
+      "possible_eval": [],
+      "request_hashes": 30,
+      "witness_checks": 192,
+      "archives": [
+        {
+          "name": "macro17-annual-9-0.zip",
+          "artifact_id": 15967320204,
+          "sha256": "76c580ed86010c87517528e16ac36a1d48a4079a55635050383689f476ac96d2"
+        },
+        {
+          "name": "macro17-annual-9-1.zip",
+          "artifact_id": 15966482434,
+          "sha256": "69381489db7f2dd5af8c24db76e03e39fd6186e44d37682d4aa7a75b6ee2a1c4"
+        },
+        {
+          "name": "macro17-annual-9-2.zip",
+          "artifact_id": 15966756675,
+          "sha256": "ea171177df63b8bdaafa6c24ac4c62d9bf6a7f5c945f4be172659f7da28c1e7e"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "x+083_y+066",
+      "status": "EXACT_REPLAY_WITH_SOURCE_HOLD",
+      "reconstructed": 8,
+      "eligible": 1,
+      "possible_eval": [],
+      "request_hashes": 55,
+      "witness_checks": 320,
+      "archives": [
+        {
+          "name": "macro17-annual-10-0.zip",
+          "artifact_id": 15967475569,
+          "sha256": "e1b5941bbe4f64878eeb46196ac3a13076d1a9e21b8c413f512eebcaa58ee638"
+        },
+        {
+          "name": "macro17-annual-10-1.zip",
+          "artifact_id": 15967257221,
+          "sha256": "808bba5c834ecdaf562249f644ae59adee627f0ed0774996d8fe45e799cd9620"
+        },
+        {
+          "name": "macro17-annual-10-2.zip",
+          "artifact_id": 15967053454,
+          "sha256": "f69ce712cf1803ba00496a9aa5e8123ee05422159544d97bb529ad298dab7e5d"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "x+098_y+039",
+      "status": "EXACT_REPLAY",
+      "reconstructed": 24,
+      "eligible": 24,
+      "possible_eval": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "request_hashes": 30,
+      "witness_checks": 192,
+      "archives": [
+        {
+          "name": "macro17-annual-11-0.zip",
+          "artifact_id": 15967023397,
+          "sha256": "6a78d16f1204cfb3265593adb8a0e278845669634c9422460ae98f20cfb673ff"
+        },
+        {
+          "name": "macro17-annual-11-1.zip",
+          "artifact_id": 15967541402,
+          "sha256": "af09dec0886e00be1ee77d947671eb5da07cc302f0ea19908a9f15bec7fca141"
+        },
+        {
+          "name": "macro17-annual-11-2.zip",
+          "artifact_id": 15967328277,
+          "sha256": "406af384c9b6b292342cb6e6dae8ef9e15be59868b84883414e45bc5174bd604"
+        }
+      ]
+    }
+  ],
+  "new_rows": 240,
+  "new_reconstructed": 224,
+  "new_eligible": 89,
+  "new_source_holds": 16,
+  "annual_audited": 38,
+  "total_rows": 912,
+  "reconstructed": 888,
+  "eligible": 429,
+  "hold": 24,
+  "supported_targets": 15,
+  "scored_targets": 12,
+  "new_request_hashes": 316,
+  "new_witness_checks": 2144,
+  "audit_script_sha256": "8a5a89dc7b305fa4ae908f105379898337443baa632aa8482c84c8418b22ebd5",
+  "full_audit_sha256": "9cd423e47575d03ec5903150395abc00d449346ad3ca6360b4f2c7711fa41274",
+  "local_bundle_sha256": "205f907f0405186758f35326d0d6aa5f30dda462fd72cc12a3976e36c355f6c5",
+  "next_climate_targets": {
+    "x+038_y+065": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "x+047_y+066": [
+      2023
+    ],
+    "x+098_y+039": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ]
+  },
+  "notes": "Offline replay of archived source data. All 240 runner rows reproduced, including 16 explicitly retained HTTP 502 HOLD rows, 224 reconstructed. Original labels, QC, models and prior score receipts unchanged. No new source requests or forecasts. Full independent audit script, per-year receipt and logs in the local delivery bundle, not committed here. Two failed source requests in x+083_y+066: p3 overall 2009–2016 and p1 detailed 2017–2024."
+}
