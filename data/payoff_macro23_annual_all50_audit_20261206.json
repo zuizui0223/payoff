@@ -1,0 +1,93 @@
+{
+  "status": "ALL_FIFTY_BASELINE_ELIGIBLE_CANDIDATES_REVIEWED",
+  "date": "2026-12-06",
+  "source_run": 47604981924,
+  "prior_reviewed": 44,
+  "reviewed": 50,
+  "frame": 77,
+  "total_rows": 1200,
+  "prior_reconstructed": 998,
+  "new_exact_reconstructed": 117,
+  "new_boundary_compatible": 19,
+  "new_source_holds": 8,
+  "reconstructed_or_boundary_compatible": 1134,
+  "eligible": 490,
+  "hold": 66,
+  "phenology_supported": 18,
+  "scored": 17,
+  "final_supported_target": "x+131_y+055",
+  "possible_eval": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "targets": [
+    {
+      "id": "x+131_y+055",
+      "exact": 5,
+      "boundary_compatible": 19,
+      "eligible": 24,
+      "source_holds": 0
+    },
+    {
+      "id": "x+134_y+067",
+      "exact": 24,
+      "eligible": 0,
+      "source_holds": 0
+    },
+    {
+      "id": "x+147_y+065",
+      "exact": 24,
+      "eligible": 0,
+      "source_holds": 0
+    },
+    {
+      "id": "x+155_y+067",
+      "exact": 24,
+      "eligible": 1,
+      "source_holds": 0
+    },
+    {
+      "id": "x+165_y+066",
+      "exact": 24,
+      "eligible": 0,
+      "source_holds": 0
+    },
+    {
+      "id": "x+170_y+067",
+      "exact": 16,
+      "eligible": 0,
+      "source_holds": 8
+    }
+  ],
+  "boundary_diagnostic": {
+    "target": "x+131_y+055",
+    "part": 2,
+    "row": 149,
+    "col": 187,
+    "distance_m": 0.00022695279046078737,
+    "nominal_native_index": [
+      5,
+      155
+    ],
+    "adjacent_native_index": [
+      5,
+      154
+    ],
+    "exact_before": 5,
+    "exact_after": 24,
+    "maximum_onset_difference_days": 0.00013658963011664582,
+    "max_valid_count_difference": 0,
+    "max_best_count_difference": 1,
+    "all_eligibility_unchanged": true,
+    "canonical_runner_labels_retained": true,
+    "diagnostic_sha256": "038e2388bb86fc0e5cff9e4b785e550e35574244c17f26cf38b1bda8d542c3b4",
+    "admitted_rows_sha256": "a6e29aef9f401ed555214f0ca45a3fb3c7348c5c26cabfa8f677c39c912997ba"
+  },
+  "notes": "All 18 final annual archive SHA256s verified against source API. Post-discrepancy nearest-boundary sensitivity exactly reproduces all 24 original runner summaries, with unchanged land cover and annual eligibility. Compatibility, not proof of provider mechanism; original canonical runner labels retained. Prior 58 HOLDs unchanged. No duplicate requests or score-based selection."
+}
