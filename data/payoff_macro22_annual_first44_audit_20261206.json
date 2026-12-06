@@ -1,0 +1,232 @@
+{
+  "status": "SIX_FINAL_TRANCHE_TARGETS_REVIEWED",
+  "date": "2026-12-06",
+  "source_run": 47604981924,
+  "previous_full_annual_targets": 38,
+  "reviewed_full_targets": 44,
+  "baseline_eligible": 50,
+  "frame": 77,
+  "final_tranche_reviewed": 6,
+  "final_tranche_rows": 144,
+  "final_tranche_reconstructed": 110,
+  "final_tranche_eligible": 36,
+  "final_tranche_source_holds": 32,
+  "final_tranche_local_holds": 2,
+  "all_reviewed_rows": 1056,
+  "all_reconstructed": 998,
+  "all_eligible": 465,
+  "all_holds": 58,
+  "phenology_supported_targets": 17,
+  "already_scored_targets": 15,
+  "next_climate_targets": {
+    "x+113_y+055": [
+      2022,
+      2023,
+      2024
+    ],
+    "x+119_y+065": [
+      2021,
+      2023
+    ]
+  },
+  "request_hashes": 267,
+  "witness_checks": 1760,
+  "targets": [
+    {
+      "index": 0,
+      "id": "x+090_y+065",
+      "reconstructed": 14,
+      "eligible": 0,
+      "possible_eval": [],
+      "source_holds": 8,
+      "local_replay_holds": 2,
+      "request_hashes": 44,
+      "witness_checks": 256,
+      "archives": [
+        {
+          "artifact_id": 15969001410,
+          "file": "macro20-annual-0-0.zip",
+          "sha256": "8b7dc15395df5c05f086cbbc3a25278c91b80ab8550915e6b105f28bc84f10e2"
+        },
+        {
+          "artifact_id": 15968916869,
+          "file": "macro20-annual-0-1.zip",
+          "sha256": "1ef727f5130838925c4f39532635f52e67f372119d9aacea4c00910404b9cc4b"
+        },
+        {
+          "artifact_id": 15968269390,
+          "file": "macro20-annual-0-2.zip",
+          "sha256": "d8cad9445fb074e5aa3673b4e9cb0083c92b0a9e049e82b986be00b720ac7d12"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "x+103_y+039",
+      "reconstructed": 0,
+      "eligible": 0,
+      "possible_eval": [],
+      "source_holds": 24,
+      "local_replay_holds": 0,
+      "request_hashes": 10,
+      "witness_checks": 64,
+      "archives": [
+        {
+          "artifact_id": 15968776983,
+          "file": "macro20-annual-1-0.zip",
+          "sha256": "abfbf6c740586565e727f15ec2afa0a09a92067a0a2b33d137d103c4f7d8b84c"
+        },
+        {
+          "artifact_id": 15968876737,
+          "file": "macro20-annual-1-1.zip",
+          "sha256": "ae011b476a3e3177eb318bd97fefe634d92a343b7b4b69e649a4d77f987af3fd"
+        },
+        {
+          "artifact_id": 15969481308,
+          "file": "macro20-annual-1-2.zip",
+          "sha256": "e9dfeaf1cee13c8c3cdb4d9bcba4c15deb9bf92d3d76fc5188ab4fc33e00eb1a"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "x+102_y+067",
+      "reconstructed": 24,
+      "eligible": 0,
+      "possible_eval": [],
+      "source_holds": 0,
+      "local_replay_holds": 0,
+      "request_hashes": 63,
+      "witness_checks": 480,
+      "archives": [
+        {
+          "artifact_id": 15969560832,
+          "file": "macro20-annual-2-0.zip",
+          "sha256": "e543be6106349907f077b620e5619c43dc9b6be7b63f19d4be4b57318af212c6"
+        },
+        {
+          "artifact_id": 15968424847,
+          "file": "macro20-annual-2-1.zip",
+          "sha256": "8ec2dc819d6ac86ad67d7c2b4ae0d825f65268e9e8ec1340ca6eadd55c8b1d0d"
+        },
+        {
+          "artifact_id": 15969063069,
+          "file": "macro20-annual-2-2.zip",
+          "sha256": "101a868455d6ba1bbdd255da7a2b845dac4dabf363a3506b721db3591583ef69"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "x+113_y+055",
+      "reconstructed": 24,
+      "eligible": 19,
+      "possible_eval": [
+        2022,
+        2023,
+        2024
+      ],
+      "source_holds": 0,
+      "local_replay_holds": 0,
+      "request_hashes": 30,
+      "witness_checks": 192,
+      "archives": [
+        {
+          "artifact_id": 15969517035,
+          "file": "macro20-annual-3-0.zip",
+          "sha256": "bfc38adda942a5139e4f562f55d686b9bb45f3bd2fe216495369a08aec9c7d28"
+        },
+        {
+          "artifact_id": 15969063220,
+          "file": "macro20-annual-3-1.zip",
+          "sha256": "025facd91a5eda21d77f37b54e3c621e693e9b2fc06726b91199dec166f700ca"
+        },
+        {
+          "artifact_id": 15969790381,
+          "file": "macro20-annual-3-2.zip",
+          "sha256": "bf27d0d9ca835836eeeb2558a6701432a9cc8e868f7104b438990a02943b3c5f"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "x+119_y+065",
+      "reconstructed": 24,
+      "eligible": 17,
+      "possible_eval": [
+        2021,
+        2023
+      ],
+      "source_holds": 0,
+      "local_replay_holds": 0,
+      "request_hashes": 60,
+      "witness_checks": 384,
+      "archives": [
+        {
+          "artifact_id": 15969672031,
+          "file": "macro20-annual-4-0.zip",
+          "sha256": "feace17bb99050d996999aa4e38ae6eaec398051cd4b2d53274cd522e387811a"
+        },
+        {
+          "artifact_id": 15968694082,
+          "file": "macro20-annual-4-1.zip",
+          "sha256": "ddb23d21c6bd0000a3690839358bd3b04f0916cedf504a70383f7495960e6b86"
+        },
+        {
+          "artifact_id": 15969268687,
+          "file": "macro20-annual-4-2.zip",
+          "sha256": "1c94324f5bf8457f2d62580b26218912353c2ef5a4c604449fe6feac9dcd6d53"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "x+122_y+066",
+      "reconstructed": 24,
+      "eligible": 0,
+      "possible_eval": [],
+      "source_holds": 0,
+      "local_replay_holds": 0,
+      "request_hashes": 60,
+      "witness_checks": 384,
+      "archives": [
+        {
+          "artifact_id": 15968843751,
+          "file": "macro20-annual-5-0.zip",
+          "sha256": "2fd72bebc6b9152ca6d8c3415b56cae7793e5723a4476beadf079a51b75a4707"
+        },
+        {
+          "artifact_id": 15969776518,
+          "file": "macro20-annual-5-1.zip",
+          "sha256": "bfddba99056392db34b80ee1f69761a1c4ce1738d85900f19881ac4525f1526a"
+        },
+        {
+          "artifact_id": 15969791627,
+          "file": "macro20-annual-5-2.zip",
+          "sha256": "f66f91be6274600205405932ed605f35863bb0fb67d430f0ef426a5634df64f0"
+        }
+      ]
+    }
+  ],
+  "local_replay_discrepancies": [
+    {
+      "target": "x+090_y+065",
+      "year": 2006,
+      "runner_valid_samples": 8034,
+      "replay_valid_samples": 8033
+    },
+    {
+      "target": "x+090_y+065",
+      "year": 2011,
+      "runner_valid_samples": 10533,
+      "replay_valid_samples": 10534
+    }
+  ],
+  "hashes": {
+    "full_annual_audit.json": "49cda05650d0a728a1cdd7283720fca1fc26bf286a5c30885020050307ad1f4c",
+    "audit_annual.py": "05f8193903e8c931891d882bbc28bc9648f2bcba878f64da18256a8498cc16c0",
+    "prepare_geometry.py": "49e2847692db8b26e4f8ed20db5bce26c8d468def9ea6d0c3299c35298d77b39",
+    "climate_design.json": "6d4e0794ca5d7e51dc543fa08345e3be815d7d3a2ac654bb4a7ddcf7b7a3702a"
+  },
+  "notes": "All 18 ZIP digests verified against original GitHub API values, including 5 previously audited. Of 120 reviewed rows at indices 1–5, 16 were rechecked (prior partial target), 104 newly reviewed; 96 reconstructed, 24 HTTP 502 holds. No imputation, re-fetch or alteration of prior outcomes. Prior two one-pixel local discrepancies retained as HOLD, both below QA threshold. Remaining six candidates continue on original Macro20 job. Full rows and audit scripts retained in local reproducibility bundle."
+}

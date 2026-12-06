@@ -1,0 +1,158 @@
+{
+  "status": "TWO_FIXED_SUPPORTED_CLIMATE_QUARTETS_BEFORE_SCORES",
+  "date": "2026-12-06",
+  "targets": [
+    "x+113_y+055",
+    "x+119_y+065"
+  ],
+  "possible_eval": {
+    "x+113_y+055": [
+      2022,
+      2023,
+      2024
+    ],
+    "x+119_y+065": [
+      2021,
+      2023
+    ]
+  },
+  "cells": [
+    {
+      "cell_id": "x+113_y+055",
+      "ix": 113,
+      "iy": 55,
+      "lat": 49.231106177,
+      "lon": 117.633304657
+    },
+    {
+      "cell_id": "x+113_y+057",
+      "ix": 113,
+      "iy": 57,
+      "lat": 51.673936916,
+      "lon": 117.633304657
+    },
+    {
+      "cell_id": "x+116_y+056",
+      "ix": 116,
+      "iy": 56,
+      "lat": 50.436929945,
+      "lon": 120.742555001
+    },
+    {
+      "cell_id": "x+113_y+053",
+      "ix": 113,
+      "iy": 53,
+      "lat": 46.902325635,
+      "lon": 117.633304657
+    },
+    {
+      "cell_id": "x+110_y+056",
+      "ix": 110,
+      "iy": 56,
+      "lat": 50.436929945,
+      "lon": 114.524054314
+    },
+    {
+      "cell_id": "x+119_y+065",
+      "ix": 119,
+      "iy": 65,
+      "lat": 63.241541179,
+      "lon": 123.851805344
+    },
+    {
+      "cell_id": "x+116_y+066",
+      "ix": 116,
+      "iy": 66,
+      "lat": 65.018691969,
+      "lon": 120.742555001
+    },
+    {
+      "cell_id": "x+124_y+065",
+      "ix": 124,
+      "iy": 65,
+      "lat": 63.241541179,
+      "lon": 129.03388925
+    },
+    {
+      "cell_id": "x+116_y+064",
+      "ix": 116,
+      "iy": 64,
+      "lat": 61.567055852,
+      "lon": 120.742555001
+    },
+    {
+      "cell_id": "x+114_y+065",
+      "ix": 114,
+      "iy": 65,
+      "lat": 63.241541179,
+      "lon": 118.669721438
+    }
+  ],
+  "quartets": [
+    {
+      "target_id": "x+113_y+055",
+      "sources": [
+        {
+          "direction": "N",
+          "source_id": "x+113_y+057",
+          "distance_km": 271.734977768
+        },
+        {
+          "direction": "E",
+          "source_id": "x+116_y+056",
+          "distance_km": 260.780986103
+        },
+        {
+          "direction": "S",
+          "source_id": "x+113_y+053",
+          "distance_km": 258.940846227
+        },
+        {
+          "direction": "W",
+          "source_id": "x+110_y+056",
+          "distance_km": 260.780986103
+        }
+      ]
+    },
+    {
+      "target_id": "x+119_y+065",
+      "sources": [
+        {
+          "direction": "N",
+          "source_id": "x+116_y+066",
+          "distance_km": 249.30280341
+        },
+        {
+          "direction": "E",
+          "source_id": "x+124_y+065",
+          "distance_km": 260.348091314
+        },
+        {
+          "direction": "S",
+          "source_id": "x+116_y+064",
+          "distance_km": 246.260788019
+        },
+        {
+          "direction": "W",
+          "source_id": "x+114_y+065",
+          "distance_km": 260.348091314
+        }
+      ]
+    }
+  ],
+  "geometry_replay_sha256": {
+    "land_grid.csv": "1406cd6925cef1dc5a6419fc450903026508ffeaf4fe937f877d264f0c406686",
+    "geometry_pairs.csv": "09134347d93edb7e4a23edf7a4861535843bf849b210f64291610704440a45b4",
+    "validation_targets.csv": "1e6e982069be203b46013284b46eb2ae2c66ed7b028302e5219ba350cf55008c",
+    "validation_pairs.csv": "048ca9d5961b1f92ee49de943f26561fc64b1deeed581e2f54a84346ff121330",
+    "validation_cells.csv": "ced4e1fb21c296f2f509a8c75d3c8819b9102d05230b05925f923d6fd769cb0d"
+  },
+  "native_index_count": 1010,
+  "native_index_sha256": "218de5659179b19c7942ea90b8540afc8df376de6d849a2fa5180b56c14f91d9",
+  "overlap_with_fifteen_scored_quartet_cells": 0,
+  "years": [
+    2001,
+    2024
+  ],
+  "notes": "Same frozen geometry and MODIS coverage rule. No replacement, scoring, model change or previous climate cell retrieval. 5 potential evaluation years. Original two-model and chronology diagnostics retained."
+}
