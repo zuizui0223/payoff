@@ -1,0 +1,24 @@
+{
+  "status": "SUPPORT_ONLY_NO_NEW_POLICY_SCORES",
+  "design_commit": "81ec2ae341d88faacd1b9134845a82aaf7579bd5",
+  "source_bundles": {
+    "25": "b5f36a59e2df467395a5c72efe4078f81e13ef040132259e70d46ef00876b015",
+    "26": "11d184515d83f445ae231ef2b9b1ebe0600899528ed57324f09a4bc0ed909131",
+    "28": "9947d810008346d22d85e81b1eb1e6ce29adb063b1f3267da1a4ba64fe608828"
+  },
+  "normalized_bundles": {
+    "21": "483249a0a1176cf4ed768be5dbe62a42c82483dae6768ab7a569d2aa9e160b22",
+    "23": "38210d1b65f626b45cb6e42ee828105f0dc5e57294d9c0e222711818e875a642",
+    "24": "780b36e4395a023523c9717b4c7287fe9ee53587785cdff0e3dd43a60bcd9e40"
+  },
+  "macro26_support_digest": "e1f765fa8304a6427ecf6e898b582d1ba4a113346467718b87c3f4a2d8774944",
+  "support_digest": "e1f765fa8304a6427ecf6e898b582d1ba4a113346467718b87c3f4a2d8774944",
+  "eligible_targets": 6,
+  "eligible_target_years": 30,
+  "window_checks": 480,
+  "old_forecasts_replayed": 720,
+  "old_forecast_max_diff": 2.842170943040401e-14,
+  "old_symmetric_rows_replayed": 480,
+  "old_symmetric_max_diff": 2.842170943040401e-14,
+  "excluded": []
+}
