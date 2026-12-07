@@ -1,0 +1,125 @@
+{
+  "status": "TEN_PREVIOUSLY_SCORED_SITES_COST_AWARE_DESCRIPTIVE",
+  "date": "2026-12-07",
+  "design_commit": "81ec2ae341d88faacd1b9134845a82aaf7579bd5",
+  "support_commit": "7cfbb1c6e132caa7e50ec6adcb5b9aadde9c4812",
+  "scope": {
+    "targets": 10,
+    "target_years": 55,
+    "scenario_rows": 2640,
+    "new_targets": 6,
+    "new_target_years": 30,
+    "new_rows": 1440,
+    "ratios": [
+      0.25,
+      1,
+      4
+    ],
+    "deltas": [
+      0,
+      7,
+      14,
+      21
+    ]
+  },
+  "verification": {
+    "prior_forecasts_replayed": 720,
+    "prior_symmetric_policies_replayed": 480,
+    "maximum_difference": 2.842170943040401e-14,
+    "window_checks": 480,
+    "invariance_checks": 4320,
+    "symmetric_parity_checks": 1440,
+    "oracle_checks": 7200,
+    "max_irls_gradient": 5.719869022868806e-13,
+    "max_irls_iterations": 4,
+    "identical_score_rerun": true
+  },
+  "waiting14_fields": [
+    "ratio",
+    "macro28_four_mean",
+    "new_six_mean",
+    "ten_mean",
+    "ten_median",
+    "ten_positive",
+    "ten_negative",
+    "ten_loo_min",
+    "ten_loo_max",
+    "oracle_cost",
+    "excess_gain"
+  ],
+  "waiting14": [
+    [
+      0.25,
+      6.027460095621028,
+      6.897382347749449,
+      6.549413446898081,
+      5.976647456246598,
+      8,
+      2,
+      4.438408080876915,
+      9.18413158640443,
+      3.9759285619736127,
+      10.525342008871693
+    ],
+    [
+      1,
+      2.557426164860766,
+      13.682440088313117,
+      9.23243451893218,
+      8.620984247604131,
+      6,
+      4,
+      6.269777315633153,
+      10.816758497235746,
+      15.903714247894447,
+      25.13614876682663
+    ],
+    [
+      4,
+      -45.77432546945184,
+      18.680110333360954,
+      -7.101663987764162,
+      -8.131759002867541,
+      4,
+      6,
+      -18.68593471786552,
+      6.149286114458088,
+      63.61485699157779,
+      56.513193003813626
+    ]
+  ],
+  "r4_14": {
+    "climatology_loss": 50.47663554228097,
+    "trend_loss": 77.57570210410564,
+    "origin_loss": 78.36287949464933,
+    "median_loss": 75.76100620232197,
+    "symmetric_origin_loss": 119.58453435588508,
+    "gain_vs_climatology": {
+      "mean": -27.886243952368364,
+      "median": -10.367451017836885,
+      "positive": 2,
+      "negative": 8,
+      "loo_min": -32.510373535117495,
+      "loo_max": -14.662779596924528
+    },
+    "gain_vs_symmetric_origin": {
+      "mean": 41.22165486123576,
+      "median": 2.1895033187289106,
+      "positive": 6,
+      "negative": 4,
+      "loo_min": 15.353229828958742,
+      "loo_max": 51.94225418894834
+    }
+  },
+  "hashes": {
+    "bundle": "8609f4f1f86c8f85c09f0b19b9635416c1ea8f1aae154f286277fdbceec96178",
+    "extension_script": "57585b7422f1fb123874865f11f913874cd83c51801965037bd3b9c4f0144589",
+    "synthesis_script": "edc0ddbad2e1e329f97e3e544bcfdd16efbf33b9463fdf5c4f043552159ec26c",
+    "full_results": "4bea1f184b196555c2b84fb5cddffc7d194e2b91bc0decd6b30d87d9d54043d1",
+    "ten_site_summary": "b1281655f159dfa0f32a0c363fd574aa0f09e7585716a1556b7ff50af1074bc5",
+    "ten_site_waiting": "ff7693cd8c02d4976cebe4e49dc4b1b4adfbdc2b643e9c7a920999239765e0ba",
+    "new_results": "75e19ea339e2f4a0168d18400e3dc9f6625285f8493a6caa6ff12046df2a6039",
+    "new_predictions": "a26bfec59d54baf1e91cedf83102574c04463b95ff80dbab78c113d931879b55"
+  },
+  "limitations": "Previously opened environmental sites. Same estimator, same scenarios; hypothetical losses, no measured fitness, no independent animal validation. Opposite sign in r=4 across batches. No main merge. Remaining eight archived sites not scored in Macro29. A variable-shadowing error during packaging was repaired before verifying ZIP; scoring outputs unaffected."
+}
