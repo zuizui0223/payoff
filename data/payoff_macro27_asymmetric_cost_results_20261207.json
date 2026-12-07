@@ -1,0 +1,194 @@
+{
+  "status": "FIXED_POLICY_ASYMMETRIC_COST_DESCRIPTIVE",
+  "date": "2026-12-07",
+  "design_commit": "b5d04f5d9a97f7724b65293c09443cd246814a14",
+  "source_bundle_sha256": "11d184515d83f445ae231ef2b9b1ebe0600899528ed57324f09a4bc0ed909131",
+  "source_predictions_sha256": "e9d9c18a76431f4c8cbcddf8e3d0c3a9850bb45c1a529d04e430d79bbd66db52",
+  "scope": {
+    "targets": 6,
+    "target_years": 30,
+    "directions": 4,
+    "decision_offsets": [
+      0,
+      7,
+      14,
+      21
+    ],
+    "predictions": 480,
+    "refits": 0
+  },
+  "verification": {
+    "row_loss_replays": 1440,
+    "equal_site_loss_replays": 12,
+    "decomposition_site_checks": 252,
+    "byte_identical_output_files": 8,
+    "byte_identical_stdout": true,
+    "archive_CRC_pass": true
+  },
+  "primary": {
+    "early_delta": 14,
+    "late_delta": 0,
+    "definition": "G(r)=B+r*C; positive favors waiting; early cost 1, late cost r; equal destination weighting",
+    "squared": {
+      "B": 11.833270372914933,
+      "C": 1.8491697153981281,
+      "positive_crossing": null,
+      "waiting_favored_all_positive_ratios_in_pool": true,
+      "oracle_cost_slope": 13.244924845792175,
+      "site_crossings_approx": [
+        [
+          "x+038_y+065",
+          5.793333
+        ],
+        [
+          "x+047_y+066",
+          null
+        ],
+        [
+          "x+098_y+039",
+          0.577157
+        ],
+        [
+          "x+113_y+055",
+          null
+        ],
+        [
+          "x+119_y+065",
+          9.644208
+        ],
+        [
+          "x+131_y+055",
+          0.499292
+        ]
+      ],
+      "site_crossing_direction": "Below crossing wait, above early; null means waiting across positive ratios",
+      "leave_one_site_out_crossings": [
+        [
+          "x+047_y+066",
+          4.370200318723409
+        ],
+        [
+          "x+113_y+055",
+          21.524833449679956
+        ]
+      ],
+      "remaining_four_leave_one_out": "No positive crossing; waiting remains lower loss."
+    },
+    "linear": {
+      "B": 1.3473375987032543,
+      "C": -0.5325708980197988,
+      "crossing": 2.5298746208493834,
+      "below": "wait",
+      "above": "early",
+      "oracle_cost_slope": 2.3544019051106138,
+      "site_crossings_approx": [
+        [
+          "x+038_y+065",
+          2.828494
+        ],
+        [
+          "x+047_y+066",
+          null
+        ],
+        [
+          "x+098_y+039",
+          0.719571
+        ],
+        [
+          "x+113_y+055",
+          1.876248
+        ],
+        [
+          "x+119_y+065",
+          2.509956
+        ],
+        [
+          "x+131_y+055",
+          0.581719
+        ]
+      ],
+      "leave_one_site_out_crossing_range": [
+        1.3364770883641834,
+        6.387308156534061
+      ]
+    },
+    "fields": [
+      "late_early_cost_ratio",
+      "linear_gain_wait",
+      "linear_wait_sites",
+      "squared_gain_wait",
+      "squared_wait_sites"
+    ],
+    "rows": [
+      [
+        0.25,
+        1.2141948741983046,
+        6,
+        12.295562801764465,
+        6
+      ],
+      [
+        0.5,
+        1.081052149693355,
+        6,
+        12.757855230613998,
+        5
+      ],
+      [
+        1,
+        0.8147667006834555,
+        4,
+        13.682440088313061,
+        4
+      ],
+      [
+        2,
+        0.2821958026636566,
+        3,
+        15.53160980371119,
+        4
+      ],
+      [
+        4,
+        -0.7829459933759411,
+        1,
+        19.229949234507444,
+        4
+      ],
+      [
+        8,
+        -2.913229585455136,
+        1,
+        26.626628096099957,
+        3
+      ],
+      [
+        16,
+        -7.173796769613527,
+        1,
+        41.41998581928498,
+        2
+      ]
+    ]
+  },
+  "secondary": {
+    "squared_crossing_7_day_wait": 12.810441327867549,
+    "squared_crossing_21_day_wait": 3.4009138281775257,
+    "linear_crossing_7_day_wait": 1.5229190253926648,
+    "linear_crossing_21_day_wait": 1.110612346254023,
+    "median_schedule_best_squared_grid": "All 28 ratio/offset combinations compared with both frozen origin-only and calendar-trend policies; not a fitted asymmetric policy.",
+    "mean_positive_lateness_days": {
+      "early14": 2.2498022372793725,
+      "late0": 2.782373135299172
+    },
+    "notes": "Squared late-error component declines despite increased mean lateness and late frequency; tail sensitivity matters. Main result is conditional on fixed forecasts and actions, not general evolutionary favorability."
+  },
+  "hashes": {
+    "script": "93363b725aa1879fd023c8ca0eec9a637dad5d322972b7d8adaab08b8e140101",
+    "full_results": "743e8d7b32bd54c520a506123d427edcea926c688110fb09150c96ef2979238b",
+    "site_breakpoints": "e272d487ac537f8ba39f619a225b6197006f2bb877b632ad2c5b47b409097758",
+    "policy_comparison": "75635136b304cac7ef205e625a3c7413cea6ccdacf030fe2da229d702ea3b13e",
+    "bundle": "f137f68bb55f409734d4ae4854ecb82e344c079663e8ff61c02f8e1f31e81375"
+  },
+  "limitations": "Known six-site panel. Cost ratios, loss powers and hypothetical schedule are analyst-defined. No measured cost/fitness, animal decisions, independent validation, refits or optimized policy. Previous results unchanged; no main merge."
+}
