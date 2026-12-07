@@ -1,0 +1,354 @@
+{
+  "status": "ARCHIVED_SPATIAL_EXTENSION_COST_AWARE_DESCRIPTIVE",
+  "date": "2026-12-07",
+  "design_commit": "016aa1832abd44c2dd8538b718e4a44aefdf86c1",
+  "support_commit": "784c3e5fce94d1a015e13ab9edbdda12a3093921",
+  "support_digest": "eca93048da81c7f1f81273a714b96df854ef04a1adff5bbe1942f5bd5aa7a0f8",
+  "targets": [
+    "x+002_y+050",
+    "x+019_y+049",
+    "x+013_y+066",
+    "x+023_y+067"
+  ],
+  "target_year_counts": [
+    8,
+    8,
+    1,
+    8
+  ],
+  "disjoint_from_macro25_27": true,
+  "previous_standard_ols_outcomes_known": true,
+  "scope": {
+    "target_years": 25,
+    "directions": 4,
+    "offsets": [
+      0,
+      7,
+      14,
+      21
+    ],
+    "ratios": [
+      0.25,
+      1,
+      4
+    ],
+    "scenario_rows": 1200,
+    "nominal_distance_km": 250,
+    "speed_km_day": 25
+  },
+  "verification": {
+    "original_archives_hash_verified": 18,
+    "geometry_files_hash_verified": 5,
+    "area_rows": 87000,
+    "area_valid": 87000,
+    "hourly_finite": 203580000,
+    "hourly_expected": 210888000,
+    "range_requests": 12426,
+    "range_bytes": 812765600,
+    "max_area_replay_difference": 3.552713678800501e-15,
+    "old_primary_rows_replayed": 100,
+    "old_max_site_mean_difference": 7.460698725481052e-14,
+    "matched_window_checks": 400,
+    "excluded_target_years": 0,
+    "max_irls_gradient": 1.5409895581797173e-12,
+    "max_irls_iterations": 4,
+    "invariance_checks": 3600,
+    "symmetric_parity_checks": 1200,
+    "oracle_checks": 6000,
+    "rerun_all_outputs_and_stdout_identical": true
+  },
+  "fields": [
+    "ratio",
+    "delta",
+    "climatology_loss",
+    "trend_loss",
+    "origin_loss",
+    "fixed_median_loss",
+    "symmetric_origin_loss",
+    "oracle_loss",
+    "earliest_after_onset_years",
+    "pretarget_years"
+  ],
+  "rows": [
+    [
+      0.25,
+      0,
+      19.813508371742838,
+      20.6111636427215,
+      18.056497968450525,
+      15.08113075227541,
+      15.885618545754149,
+      4.97297458776196,
+      15,
+      25
+    ],
+    [
+      0.25,
+      7,
+      19.813508371742838,
+      20.6111636427215,
+      17.25390693171431,
+      15.08113075227541,
+      17.31312225474951,
+      0.05058401785611463,
+      1,
+      25
+    ],
+    [
+      0.25,
+      14,
+      19.813508371742838,
+      20.6111636427215,
+      24.083958064071556,
+      15.08113075227541,
+      23.565251888251712,
+      0,
+      0,
+      25
+    ],
+    [
+      0.25,
+      21,
+      19.813508371742838,
+      20.6111636427215,
+      22.569741190011598,
+      15.08113075227541,
+      21.556923910517934,
+      0,
+      0,
+      25
+    ],
+    [
+      1,
+      0,
+      36.82555531188225,
+      38.93691469999297,
+      43.17807696380467,
+      30.00005451556129,
+      43.17807696380482,
+      19.89189835104784,
+      15,
+      25
+    ],
+    [
+      1,
+      7,
+      36.69491941234641,
+      40.774200558079386,
+      33.41843490580327,
+      30.00005451556129,
+      33.41843490580332,
+      0.20233607142445853,
+      1,
+      25
+    ],
+    [
+      1,
+      14,
+      36.69491941234641,
+      40.774200558079386,
+      45.735503128665435,
+      30.00005451556129,
+      45.73550312866558,
+      0,
+      0,
+      25
+    ],
+    [
+      1,
+      21,
+      36.69491941234641,
+      40.774200558079386,
+      38.88689949343312,
+      30.00005451556129,
+      38.886899493433205,
+      0,
+      0,
+      25
+    ],
+    [
+      4,
+      0,
+      89.67574956870482,
+      89.81310846451163,
+      109.89275154181178,
+      89.67574956870482,
+      152.34791063600753,
+      79.56759340419136,
+      15,
+      25
+    ],
+    [
+      4,
+      7,
+      54.823509737887726,
+      59.87159063592483,
+      53.95860712292138,
+      89.67574956870482,
+      97.8396855100186,
+      0.8093442856978341,
+      1,
+      25
+    ],
+    [
+      4,
+      14,
+      54.823509737887726,
+      59.87159063592483,
+      64.11842607235991,
+      89.67574956870482,
+      134.41650809032103,
+      0,
+      0,
+      25
+    ],
+    [
+      4,
+      21,
+      54.823509737887726,
+      59.87159063592483,
+      53.408847693933076,
+      89.67574956870482,
+      108.20680182509429,
+      0,
+      0,
+      25
+    ]
+  ],
+  "waiting_fields": [
+    "ratio",
+    "early_delta",
+    "mean_gain_wait",
+    "positive_sites",
+    "negative_sites",
+    "oracle_cost_wait",
+    "excess_gain_wait",
+    "leave_one_site_out_min",
+    "leave_one_site_out_max"
+  ],
+  "waiting": [
+    [
+      0.25,
+      7,
+      -0.802591036736215,
+      3,
+      1,
+      4.922390569905845,
+      4.1197995331696315,
+      -2.3889182288751214,
+      2.233521669125027
+    ],
+    [
+      0.25,
+      14,
+      6.027460095621028,
+      4,
+      0,
+      4.97297458776196,
+      11.00043468338299,
+      5.760584595061953,
+      6.260460503263816
+    ],
+    [
+      0.25,
+      21,
+      4.513243221561067,
+      4,
+      0,
+      4.97297458776196,
+      9.486217809323028,
+      2.413381909384496,
+      6.006283217165816
+    ],
+    [
+      1,
+      7,
+      -9.75964205800141,
+      2,
+      2,
+      19.68956227962338,
+      9.929920221621977,
+      -13.719180242729806,
+      -0.7087996307372672
+    ],
+    [
+      1,
+      14,
+      2.557426164860766,
+      2,
+      2,
+      19.89189835104784,
+      22.449324515908607,
+      -0.4212400087864913,
+      4.771972957457543
+    ],
+    [
+      1,
+      21,
+      -4.291177470371551,
+      2,
+      2,
+      19.89189835104784,
+      15.600720880676294,
+      -11.031242620219503,
+      3.8302075926225103
+    ],
+    [
+      4,
+      7,
+      -55.9341444188904,
+      0,
+      4,
+      78.75824911849352,
+      22.82410469960315,
+      -74.47255128564997,
+      -24.89664231709024
+    ],
+    [
+      4,
+      14,
+      -45.77432546945184,
+      1,
+      3,
+      79.56759340419136,
+      33.79326793473953,
+      -62.698085385697766,
+      -18.912362323347647
+    ],
+    [
+      4,
+      21,
+      -56.483903847878686,
+      1,
+      3,
+      79.56759340419136,
+      23.083689556312684,
+      -76.85192440799794,
+      -21.61080841660952
+    ]
+  ],
+  "primary_r4_early14": {
+    "origin_loss": 64.11842607235991,
+    "climatology_loss": 54.823509737887726,
+    "symmetric_origin_loss": 134.41650809032103,
+    "origin_improvement_vs_sym": 70.29808201796111,
+    "origin_positive_sites_vs_sym": 2,
+    "origin_negative_sites_vs_climatology": 4,
+    "origin_positive_sites_vs_fixed_median": 3
+  },
+  "primary_r4_late0": {
+    "origin_negative_sites_vs_climatology": 4,
+    "origin_positive_sites_vs_sym": 4
+  },
+  "hashes": {
+    "prepare_inputs": "869b3c63698971e20994dfe5641122a5579b5829aa0d1f5baf81285b5f6adab3",
+    "score_script": "5f5fb8ee8fb571d86c7cbc32ea4e9d2fb89e8bd44f877fd9573c67eb8a538d4b",
+    "full_results": "63ffe604fbac4f690c2769aa703c63f26d3b7f66ece07ee1c69e6f8ca656d3d3",
+    "predictions": "c2bee49d6e5f328c3053db9e654f423f00480eb829487701c4d2e3f98564424c",
+    "site_summary": "8f5b45bbd054f8e8a46e5afa84c837df9a38d2cd411e58cd279f979ddf867a4a",
+    "waiting_site": "7da5aec86ed00d3789cb7504deecaa76c20e5f7b51f48ac3d7f1370c927d6459",
+    "direction_summary": "b2d74b02c8b2394277f4577a8aef9a653023cbdb14975a46a150a800e1d8f05e",
+    "delivery_zip": "9947d810008346d22d85e81b1eb1e6ce29adb063b1f3267da1a4ba64fe608828"
+  },
+  "limitations": "Archived four-site batch, previous OLS outcomes known, no pristine independent test. Annual canonical labels reused after prior audit and archive/member integrity verification; no new pixel-level replay. Different 30-day windows, not nested information. Cost ratios assumed, not measured fitness. Unconstrained expectile fitting followed by feasibility projection, not optimized constrained dynamic policy. One site has one evaluation year; no population or animal behavior claim. Earlier eight archived sites reserved; no main merge."
+}
