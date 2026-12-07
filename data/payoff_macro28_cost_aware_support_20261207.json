@@ -1,0 +1,21 @@
+{
+  "status": "SUPPORT_ONLY_NO_NEW_POLICY_SCORES",
+  "design_commit": "016aa1832abd44c2dd8538b718e4a44aefdf86c1",
+  "source_input_hashes": {
+    "geometry.json": "f1c5996151c1355dc88c678a756811f4bcf8193550326d3b29856151e7831e90",
+    "annual_rows.json": "72f9d1f121bedf8ffdf74d7800acfe010af4c2db0350cf2466d607b599df624d",
+    "annual_audit.json": "cfeccc5f5b765ed9b3bc20c716485200d0027951e6c1c50c1e4e06af14031615",
+    "climate_area.csv": "d5d75f5bc75cd63b834fa19af87f1b2448ab25220347ea8c44898ddbb3b9f10a",
+    "climate_audit.json": "16bc73789134cc6de2bc082caecb4c29e89894a9844a51b13cdd0d83c5fd34d1",
+    "forecast_fold.py": "47a644b0b0a8c7e8559f63dadb97e0f5d33e5f23f1c45d19806bc885ee24466e"
+  },
+  "original_support_folds": 50,
+  "old_target_years": 25,
+  "old_primary_rows_replayed": 100,
+  "old_max_site_mean_difference": 7.460698725481052e-14,
+  "eligible_target_years": 25,
+  "eligible_targets": 4,
+  "window_checks": 400,
+  "support_digest": "eca93048da81c7f1f81273a714b96df854ef04a1adff5bbe1942f5bd5aa7a0f8",
+  "excluded": []
+}
