@@ -1,0 +1,31 @@
+name: PAYOFF Macro32 global tracking source gate
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    branches:
+      - analysis/payoff-b-macro31-arctic-tracking-20261209
+    paths:
+      - '.github/workflows/payoff_macro32_global_tracking.yml'
+      - 'scripts/payoff_macro32_global_tracking_gate.py'
+permissions:
+  contents: read
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m py_compile scripts/payoff_macro32_global_tracking_gate.py
+      - run: python scripts/payoff_macro32_global_tracking_gate.py --out "${{ runner.temp }}/macro32_out"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: macro32-global-tracking-source
+          path: ${{ runner.temp }}/macro32_out/
+          retention-days: 30
+          if-no-files-found: error
