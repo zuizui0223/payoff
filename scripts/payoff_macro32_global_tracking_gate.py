@@ -55,7 +55,10 @@ def main():
             f=by[name]
             need(f["checksum"]=="md5:"+md5,"source checksum differs: "+name)
             need(0<int(f["size"])<=MAX,"unexpected source size")
-            raw=get(f["links"]["self"],events,"application/octet-stream")
+            # Macro32 first run returned 406 for the HTML file with octet-stream.
+            # Correct media-type negotiation only; no change of endpoint or access.
+            # Do not retry on HTTP errors in this run.
+            raw=get(f["links"]["self"],events,"text/html" if name.endswith(".html") else "text/csv")
             need(len(raw)==int(f["size"]) and hashlib.md5(raw).hexdigest()==md5,"file size/digest mismatch")
             (src/name).write_bytes(raw)
             row={"name":name,"bytes":len(raw),"md5":md5,"sha256":hashlib.sha256(raw).hexdigest()}
