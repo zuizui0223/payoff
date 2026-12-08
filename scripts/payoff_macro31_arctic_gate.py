@@ -81,11 +81,13 @@ def acquire(out, requests):
         except ValueError:
             raise Hold("expected JSON metadata, received another format")
     meta = jget(endpoint)
+    write(out / "dataset_metadata.json", meta)
     need(str(meta.get("identifier", "")).lower().removeprefix("doi:") == DOI,
          "dataset identifier mismatch")
     need("migratory birds advance spring arrival" in str(meta.get("title", "")).lower(),
          "dataset title mismatch")
     versions = jget(endpoint + "/versions")
+    write(out / "versions_metadata.json", versions)
     vr = versions.get("_embedded", {}).get("stash:versions", [])
     matched = [v for v in vr if str(v.get("versionStatus", "")).lower() == "published"
                and str(v.get("publicationDate", "")).startswith(DATE)]
