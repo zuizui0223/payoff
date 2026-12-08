@@ -1,0 +1,33 @@
+name: PAYOFF Macro31 Arctic migration source and support gate
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    branches:
+      - analysis/payoff-b-macro30-complete-cost-aware-panel-20261208
+    paths:
+      - '.github/workflows/payoff_macro31_arctic_gate.yml'
+      - 'scripts/payoff_macro31_arctic_gate.py'
+permissions:
+  contents: read
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Compile source gate
+        run: python -m py_compile scripts/payoff_macro31_arctic_gate.py
+      - name: Retrieve published public files and audit support only
+        run: python scripts/payoff_macro31_arctic_gate.py --out "${{ runner.temp }}/macro31_out"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: macro31-arctic-source-gate
+          path: ${{ runner.temp }}/macro31_out/
+          retention-days: 30
+          if-no-files-found: error
