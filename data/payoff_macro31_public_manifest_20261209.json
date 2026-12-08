@@ -1,0 +1,77 @@
+{
+  "status": "HOLD_SOURCE_AUTHENTICATION_REQUIRED",
+  "date": "2026-12-09",
+  "doi": "10.5061/dryad.w0vt4b93d",
+  "published_page": "https://datadryad.org/dataset/doi%3A10.5061/dryad.w0vt4b93d",
+  "version": {
+    "id": 357931,
+    "number": 10,
+    "publicationDate": "2025-04-10",
+    "curationStatus": "Published",
+    "visibility": "public",
+    "versionStatus": "submitted",
+    "license": "https://spdx.org/licenses/CC0-1.0.html"
+  },
+  "metadata_digests": {
+    "dataset": "2f21ae885926592bfc9cbf7ea496146feb6c928e1d07dde3ccae6b8e6ff8cc7d",
+    "versions": "5718dbee9a6bd555eac07b5dc0c32701772c8d3c98013ce053fa6d81ba863b4d",
+    "files": "2de9b28361abf162dc360da6763432d1752b2501211805a2a25c59021bbda8f8"
+  },
+  "required_files": [
+    {
+      "name": "1.snowmelt.csv",
+      "id": 4015608,
+      "bytes": 17723,
+      "sha256": "6e9d9172688b30f9e04472f47d2e3ebcb3eb5d86432a30e68959e5b6cc42fc41"
+    },
+    {
+      "name": "2.migration_data.csv",
+      "id": 4015617,
+      "bytes": 111341,
+      "sha256": "3845a83384c56cb106cd4c8f19b50f0e17ba1a3229165bdd291e86e7cf3118bb"
+    },
+    {
+      "name": "6.locations.csv",
+      "id": 4015610,
+      "bytes": 219,
+      "sha256": "2a861c144d45dee697c9f03c688f5ad8bd23fd70b21bc1e89580ebbfdb37a72d"
+    },
+    {
+      "name": "README.md",
+      "id": 4015618,
+      "bytes": 6308,
+      "sha256": "c264be5be6c435d5f62de91265f1c388c86f54eefd80b8fe2773dd19e3c25f97"
+    }
+  ],
+  "published_expected_not_row_verified": {
+    "tracks": 519,
+    "individuals": 274,
+    "populations": 12,
+    "species": 9,
+    "sites": 7
+  },
+  "runs": [
+    {
+      "run_id": 48138748326,
+      "artifact_id": 16204290518,
+      "sha256": "d84b2a88dbb45651461900977e3d787f4ce56145b3619eeda795230e139fddfa",
+      "result": "HOLD version status interpretation"
+    },
+    {
+      "run_id": 48138975295,
+      "artifact_id": 16200974418,
+      "sha256": "b29b6ca6fd47a187d60b7a79bccda314d98c17a8cfa5ab7ba93dce65f22a75fd",
+      "result": "Metadata retained; public curation status and HAL version ID diagnosed"
+    },
+    {
+      "run_id": 48139192429,
+      "artifact_id": 16203352804,
+      "sha256": "532f7b120c71b4d4dcb3125962af050d5c6354e2bc7973534bef7ef06df02e13",
+      "result": "Public version and ten-file manifest confirmed; first file download HTTP 401"
+    }
+  ],
+  "source_files_retrieved": 0,
+  "model_fits": 0,
+  "score_rows": 0,
+  "action": "No automated retry or alternate download route after 401. Use authorized user-supplied original archive; verify the four pinned members, then unchanged coverage gate. Do not fit if gate fails."
+}
