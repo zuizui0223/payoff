@@ -89,18 +89,33 @@ def acquire(out, requests):
     versions = jget(endpoint + "/versions")
     write(out / "versions_metadata.json", versions)
     vr = versions.get("_embedded", {}).get("stash:versions", [])
-    matched = [v for v in vr if str(v.get("versionStatus", "")).lower() == "published"
-               and str(v.get("publicationDate", "")).startswith(DATE)]
-    need(len(matched) == 1, "published 2025-04-10 version not uniquely identified")
+    # The archived public API metadata (Macro31 diagnostic 48138975295)
+    # uses curationStatus=Published and visibility=public, not
+    # versionStatus=published; versionStatus is "submitted" in this record.
+    # Version identity is supplied by HAL links, not an integer id field.
+    vid = 357931
+    expected_link = "/api/v2/versions/" + str(vid)
+    def public_release(v):
+        return (str(v.get("curationStatus", "")).lower() == "published"
+                and str(v.get("visibility", "")).lower() == "public"
+                and str(v.get("publicationDate", "")).startswith(DATE)
+                and v.get("versionNumber") == 10)
+    need(public_release(meta) and meta.get("_links", {}).get("stash:version", {}).get("href") == expected_link,
+         "dataset public release identity differs from diagnostic")
+    matched = [v for v in vr if public_release(v) and
+               v.get("_links", {}).get("self", {}).get("href") == expected_link]
+    need(len(matched) == 1, "locked public version 10 not uniquely identified")
     version = matched[0]
-    vid = version.get("id")
-    need(isinstance(vid, int) and vid > 0, "invalid version id")
-    fm = jget(BASE + "/versions/" + str(vid) + "/files")
+    need(version.get("_links", {}).get("stash:files", {}).get("href") == expected_link + "/files",
+         "locked version file link changed")
+    fm = jget(urljoin(BASE + "/", expected_link + "/files"))
+    write(out / "files_metadata.json", fm)
     fr = fm.get("_embedded", {}).get("stash:files", [])
     need(isinstance(fr, list) and len(fr) > 0, "empty file manifest")
     need(not fm.get("_links", {}).get("next"), "manifest pagination not resolved")
     manifest = {"doi": DOI, "version": {k: version.get(k) for k in
-                ("id", "versionNumber", "versionStatus", "publicationDate")},
+                ("versionNumber", "versionStatus", "curationStatus", "visibility", "publicationDate")},
+                "version_id": vid,
                 "license": meta.get("license"), "files": [], "retrieved": []}
     for row in fr:
         manifest["files"].append({k: row.get(k) for k in
