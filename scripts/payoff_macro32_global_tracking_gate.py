@@ -2,7 +2,7 @@
 """Acquire a fixed public Zenodo release, hashes/schema only; no fitted outcomes."""
 import argparse, csv, hashlib, io, json, sys
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import urlparse, quote
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError
 
@@ -55,10 +55,13 @@ def main():
             f=by[name]
             need(f["checksum"]=="md5:"+md5,"source checksum differs: "+name)
             need(0<int(f["size"])<=MAX,"unexpected source size")
-            # Macro32 first run returned 406 for the HTML file with octet-stream.
-            # Correct media-type negotiation only; no change of endpoint or access.
-            # Do not retry on HTTP errors in this run.
-            raw=get(f["links"]["self"],events,"text/html" if name.endswith(".html") else "text/csv")
+            # Both media types received HTTP 406 at the API content endpoint.
+            # Use the ordinary public record-page download route documented by
+            # Pooch's ZenodoDownloader and the published record's Files table.
+            # Same pinned public record and checksum; no credentials, no retry
+            # on any refusal. Not a retry of the rejected API content route.
+            url="https://zenodo.org/records/"+str(RID)+"/files/"+quote(name,safe="")+"?download=1"
+            raw=get(url,events,"*/*")
             need(len(raw)==int(f["size"]) and hashlib.md5(raw).hexdigest()==md5,"file size/digest mismatch")
             (src/name).write_bytes(raw)
             row={"name":name,"bytes":len(raw),"md5":md5,"sha256":hashlib.sha256(raw).hexdigest()}
