@@ -1,0 +1,279 @@
+{
+  "status": "COMPLETE_ARCHIVED_DESCRIPTIVE_ALIGNMENT",
+  "date": "2026-12-09",
+  "design_commit": "8fe890723923b6095f7378c727c2b405a65833e4",
+  "support_commit": "17891082f34dc8f98b09f6e9a2d17c50f5d95098",
+  "scope": {
+    "global": {
+      "tracks": 1793,
+      "species": 78,
+      "populations": 216,
+      "peer_adjusted_repeated_individuals": 46
+    },
+    "wigeon": {
+      "events": 256,
+      "transitions": 224,
+      "individuals": 28,
+      "route_pairs": 17,
+      "initial_year_transitions": 128,
+      "evaluation_transitions": 90,
+      "evaluation_individuals": 11,
+      "evaluation_pairs": 12,
+      "evaluation_pair_years": 17,
+      "held_later_transitions": 6,
+      "evaluation_year_counts": {
+        "2019": 84,
+        "2020": 6
+      }
+    }
+  },
+  "global_partition_fields": [
+    "stage",
+    "retention_b",
+    "variance_ratio",
+    "inherited_ratio",
+    "residual_ratio",
+    "R2"
+  ],
+  "global_within_population_year": [
+    [
+      "autumn",
+      0.40148984817439365,
+      1.7153474112099438,
+      0.16119409818709765,
+      1.5541533130228462,
+      0.09397169175974517
+    ],
+    [
+      "nonbreeding",
+      -0.01299764596241362,
+      0.7136157402744236,
+      0.00016893880056424707,
+      0.7134468014738594,
+      0.0002367363708923811
+    ],
+    [
+      "spring",
+      0.3304540732598034,
+      0.5006943150511965,
+      0.10919989453399552,
+      0.391494420517201,
+      0.21809693310144673
+    ]
+  ],
+  "global_peer_adjusted_individual": [
+    [
+      "autumn",
+      0.2379576116790047,
+      3.2458843295503432,
+      0.056623824955975996,
+      3.189260504594367,
+      0.017444806778995778
+    ],
+    [
+      "nonbreeding",
+      0.13349092904486354,
+      1.4849432133379057,
+      0.017819828137260792,
+      1.467123385200645,
+      0.012000343162756222
+    ],
+    [
+      "spring",
+      0.2382394245388089,
+      0.26428587178331137,
+      0.056758023404582816,
+      0.20752784837872856,
+      0.21475996057450564
+    ]
+  ],
+  "wigeon_variance_fields": [
+    "surface",
+    "centering",
+    "origin_phase_variance",
+    "destination_phase_variance",
+    "retention_b",
+    "variance_ratio",
+    "calendar_variance_change",
+    "environment_variance_change",
+    "alignment_contribution",
+    "phase_variance_change"
+  ],
+  "wigeon_variance": [
+    [
+      "power",
+      "pair",
+      159.97294436059858,
+      192.8483912744374,
+      0.8322803282499437,
+      1.2055062938626269,
+      11.940600093678682,
+      -8.04771310198339,
+      28.982559922143594,
+      32.87544691383883
+    ],
+    [
+      "era5",
+      "pair",
+      163.80274257860418,
+      187.3383957875621,
+      0.8531405045980968,
+      1.143682900777219,
+      11.940600093678682,
+      -4.593452400209742,
+      16.188505515489027,
+      23.53565320895791
+    ],
+    [
+      "power",
+      "pair_year",
+      137.34953152570995,
+      165.13223865395872,
+      0.8901071394767858,
+      1.2022774072807685,
+      2.4341565695192457,
+      2.3653953007652717,
+      22.983155257964228,
+      27.782707128248774
+    ],
+    [
+      "era5",
+      "pair_year",
+      141.6584615182249,
+      168.8757941823577,
+      0.8903863221842093,
+      1.1921334763376008,
+      2.4341565695192457,
+      6.597993372924066,
+      18.185182721689515,
+      27.21733266413281
+    ]
+  ],
+  "past_only_comparison_fields": [
+    "surface",
+    "weight",
+    "actual_phase_mse",
+    "fixed_elapsed_phase_mse",
+    "calendar_action_phase_mse",
+    "phase_gain",
+    "calendar_gain",
+    "alignment_increment"
+  ],
+  "past_only_comparison": [
+    [
+      "power",
+      "pair_equal",
+      248.4025103265842,
+      233.6942569535224,
+      265.58414866592653,
+      -14.708253373061874,
+      -8.05003452860167,
+      -6.658218844460218
+    ],
+    [
+      "era5",
+      "pair_equal",
+      230.26867240299745,
+      212.38651091548172,
+      282.72681611311833,
+      -17.88216148751579,
+      -8.05003452860167,
+      -9.832126958914131
+    ],
+    [
+      "power",
+      "individual_equal",
+      238.83897147229857,
+      246.39080336529256,
+      223.9174270033591,
+      7.5518318929939685,
+      -5.2145538029976075,
+      12.766385695991605
+    ],
+    [
+      "era5",
+      "individual_equal",
+      265.8902634538684,
+      267.846755316929,
+      319.4591436773799,
+      1.9564918630606698,
+      -5.2145538029976075,
+      7.171045666058285
+    ]
+  ],
+  "pair_equal_sign_and_omission": {
+    "power": {
+      "phase_gain": {
+        "positive": 6,
+        "negative": 6,
+        "leave_pair_out_range": [
+          -21.719688923000533,
+          1.4215127349570815
+        ],
+        "leave_individual_out_range": [
+          -33.32934935603443,
+          6.859654604238173
+        ]
+      },
+      "alignment_increment": {
+        "positive": 5,
+        "negative": 7,
+        "leave_pair_out_range": [
+          -40.53676488727762,
+          10.165694481688673
+        ],
+        "leave_individual_out_range": [
+          -19.78110871122156,
+          32.106001627124044
+        ]
+      }
+    },
+    "era5": {
+      "phase_gain": {
+        "positive": 5,
+        "negative": 7,
+        "leave_pair_out_range": [
+          -26.355219566809488,
+          -7.229094658139649
+        ],
+        "leave_individual_out_range": [
+          -28.574162015855197,
+          8.51190159497979
+        ]
+      },
+      "alignment_increment": {
+        "positive": 5,
+        "negative": 7,
+        "leave_pair_out_range": [
+          -29.76204236839028,
+          2.084877217347332
+        ],
+        "leave_individual_out_range": [
+          -17.164330668343556,
+          16.347620860691844
+        ]
+      }
+    }
+  },
+  "verification": {
+    "global_partitions": 99,
+    "max_r2_identity_error": 1.6653345369377348e-16,
+    "alignment_identity_rows": 180,
+    "max_alignment_identity_error": 6.536993168992922e-13,
+    "nontraining_row_perturbations": 3566,
+    "maximum_phase_join_error": 2.842170943040401e-14,
+    "maximum_connectivity_join_error": 0,
+    "byte_identical_results_predictions_support_stdout": true
+  },
+  "hashes": {
+    "script": "0d54c9c57a0919512ee17b79797736ec15a49d55516908125cf5a571c360caa9",
+    "support": "a3ce8ccff0c5bc84bd676b9aab83cb22d992be824ed055393be8492bec23ea5e",
+    "results": "888efea7216bfc9defdd9ac6c814946f056d06a51231cc12f09bdd72224be651",
+    "predictions": "812098db22bb98cd5c743cd4bcce5bbf4ad9cd7b0a0db705885e67417a4570bf",
+    "bundle": "018d8928ad19b138e60e979ce7da5615fd53fb530391c501335ad80626f0ec78",
+    "source_macro35": "31cf3d036dbe8846b6510c80d94bde612179e2ed0b28447ad2e8278e7a7247d0",
+    "source_wigeon_calibration": "f65dac21dd23cdc38c84b2165daec06c5290688e90992eb824496cca82cf409f",
+    "source_wigeon_connectivity": "323efb5a34b96d5f779340a5ce777a272dd2300ba078eec6fd079b4d3bbec262"
+  },
+  "limits": "Global calendar-date partition and single-species intermediate staging-phase analysis are separate estimands and samples. Regression residual is not an identified biological innovation process. TGS is modeled proxy, not measured food or fitness. Historical phase target is descriptive, not optimal. Actual arrival is an observed action, not a forecast. Prior-year fixed elapsed policy is a counterfactual benchmark, not experimentally available control; no causal feedback inference. Weighting flips sign. Same birds and dates across environmental products; not independent replication. No new source requests or main merge."
+}
