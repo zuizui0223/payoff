@@ -1,0 +1,71 @@
+{
+  "status": "PASS_SUPPORT_NO_NEW_SCORES",
+  "design_commit": "a86b2ee68bbbf25823acd1ba8e3839f98f1043fa",
+  "source": {
+    "run": 48310577575,
+    "artifact": 16286998566,
+    "zip_sha256": "e789aee5a21bbd7a9b28a8043480d1ba826c5364b5f2af8bc9cb4efe201bff5d",
+    "doi": "10.5281/zenodo.10094686",
+    "license": "CC BY 4.0",
+    "all_five_md5_and_sha256": true,
+    "crc": true,
+    "wide_long_identity": true
+  },
+  "counts": {
+    "wide": 102,
+    "long": 204,
+    "unique_birds": 102,
+    "species": 4,
+    "receiver_pairs": 92,
+    "repeated_pair_across_years": 0,
+    "ndvi_complete": 63
+  },
+  "common_panel": {
+    "n": 63,
+    "all_retrospective_ranks_pass": true,
+    "folds": [
+      {
+        "test_year": 2019,
+        "train_years": [
+          2016,
+          2017,
+          2018
+        ],
+        "train": 16,
+        "test": 40,
+        "unknown_species": 7
+      }
+    ],
+    "held_earlier": 16
+  },
+  "full_first_leaf": {
+    "n": 102,
+    "all_retrospective_ranks_pass": true,
+    "folds": [
+      {
+        "test_year": 2018,
+        "train_years": [
+          2016,
+          2017
+        ],
+        "train": 28,
+        "test": 18
+      },
+      {
+        "test_year": 2019,
+        "train_years": [
+          2016,
+          2017,
+          2018
+        ],
+        "train": 46,
+        "test": 49,
+        "unknown_species": 7
+      }
+    ],
+    "held_earlier": 28
+  },
+  "support_sha256": "23938dfa599c03b781e57684476412313d6a01e639b4e2e8eedb0b16e27edc07",
+  "script_sha256": "d0f19a20e529c894fbef4da51890d0a8bbaefc704089ff49acd23d48c1a3c16b",
+  "notes": "Five source hashes, archive CRC, converted long/wide identity, day order and all phase/anomaly identities passed. pyreadr conversion ran in CI; local audit uses its checksum-pinned CSVs, no independent RDS conversion. No fit before support commit. Common test is 2019 only, two species, not a replicated year effect. No repeat route-pair support."
+}
