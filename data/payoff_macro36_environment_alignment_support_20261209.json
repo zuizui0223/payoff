@@ -1,0 +1,29 @@
+{
+  "status": "PASS_SUPPORT_NO_NEW_SCORES",
+  "design_commit": "8fe890723923b6095f7378c727c2b405a65833e4",
+  "inputs": {
+    "macro35_zip": "31cf3d036dbe8846b6510c80d94bde612179e2ed0b28447ad2e8278e7a7247d0",
+    "macro35_results": "4ecd33389947a4f7e62072238e13b8246020a5a34e3389fe80aedf12da479baf",
+    "wigeon_calibration_zip": "f65dac21dd23cdc38c84b2165daec06c5290688e90992eb824496cca82cf409f",
+    "wigeon_connectivity_zip": "323efb5a34b96d5f779340a5ce777a272dd2300ba078eec6fd079b4d3bbec262"
+  },
+  "counts": {
+    "all_events": 256,
+    "all_transitions": 224,
+    "all_individuals": 28,
+    "all_route_pairs": 17,
+    "evaluation_transitions": 90,
+    "evaluation_individuals": 11,
+    "evaluation_pairs": 12,
+    "evaluation_pair_years": 17,
+    "held_later_transitions": 6,
+    "initial_year_transitions": 128,
+    "evaluation_year_counts": {
+      "2019": 84,
+      "2020": 6
+    }
+  },
+  "script_sha256": "0d54c9c57a0919512ee17b79797736ec15a49d55516908125cf5a571c360caa9",
+  "support_sha256": "a3ce8ccff0c5bc84bd676b9aab83cb22d992be824ed055393be8492bec23ea5e",
+  "notes": "Exact archived ZIP and CRC verification; matched event/transition identities and phase algebra passed. Global moment tables verified by checksum; no new contrasts evaluated before support receipt. Frozen 17 route-year folds; same 90 held-out transitions for both products."
+}
