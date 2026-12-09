@@ -1,0 +1,50 @@
+{
+  "status": "PASS_SUPPORT_NO_NEW_SCORES",
+  "date": "2026-12-09",
+  "design_commit": "afb79e29744aa5bd042db7c748c9c434bffeffc6",
+  "source_zip_sha256": "c57880f02fc5cb50bc63f515157cdf29c13a4ca77b87e686451761e577439ae2",
+  "macro33_bundle_sha256": "8cdfa1dc83d2a5880c4321693673486c11f31b83b29d496bd8161eea7165ba65",
+  "macro33_parser_sha256": "c496a5046d3c89f420224e9ccdb5d9b65b39671ad95f8777fabb7867c7645a51",
+  "macro33_support_counts_and_folds_exact": true,
+  "valid_paired_rows": 1793,
+  "primary": {
+    "tracks": 491,
+    "individuals": 475,
+    "species": 26,
+    "populations": 49,
+    "population_years": 86,
+    "studies": 28,
+    "first_year": 2011,
+    "last_year": 2020,
+    "old_overlap": 120,
+    "history_year_counts": {
+      "1": 256,
+      "2": 113,
+      "3": 83,
+      "4": 26,
+      "5": 13
+    }
+  },
+  "transfer": {
+    "tracks": 237,
+    "individuals": 233,
+    "species": 13,
+    "populations": 37,
+    "population_years": 44,
+    "studies": 16,
+    "first_year": 2012,
+    "last_year": 2019,
+    "old_overlap": 0
+  },
+  "held": {
+    "global_years_lt3": 162,
+    "no_population_history_and_no_transfer_support": 903
+  },
+  "transfer_held": {
+    "no_species_history": 641,
+    "species_history_insufficient": 262
+  },
+  "support_sha256": "acc71b7d766efbd386be5c4747fc7572e4e58f602890b8d891a12dbfbeb632ca",
+  "script_sha256": "f9418c756571b7fbc6ccce8dd4521aeacae9c6b6c2c73a3b0bf8e82291e5cef6",
+  "notes": "Original Macro33 source parser, counts, and support folds exactly reconstructed from SHA-pinned local bundle and original archived files. No new hierarchical fits opened before this support receipt. Known and unseen population diagnostics remain separate."
+}
