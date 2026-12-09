@@ -1,0 +1,249 @@
+{
+  "status": "COMPLETE_DESCRIPTIVE_RESOURCE_DEADLINE_BOUNDS",
+  "date": "2026-12-09",
+  "design_commit": "69fab6b63a6a14a4487bafdab64bc673761739d7",
+  "source": {
+    "doi": "10.6084/m9.figshare.28660718.v2",
+    "paper_doi": "10.1111/1365-2435.70183",
+    "run": 48314203542,
+    "artifact": 16290072655,
+    "zip_sha256": "0aa2397cdfdec500363bcb7aa2879b154588f3eb919a759cd5436010688d0b71",
+    "license_metadata": "null",
+    "original_members_verified": 5
+  },
+  "audit": {
+    "combined_rows": 102,
+    "biometric_rows": 2336,
+    "archive_roster_2022_23": 88,
+    "release_date_records": 60,
+    "dual_tagged": 59,
+    "confirmed_spring_dates": 44,
+    "unresolved_tagged": 15,
+    "postcutoff_dated": 1,
+    "jul_conflicts_or_missing_among_confirmed": 2,
+    "multiple_assignment_histories": 2,
+    "raw_mass_observed": 74,
+    "raw_mass_unobserved": 14,
+    "year_aviary_cells": 12
+  },
+  "primary": {
+    "horizon_days": 14,
+    "weighting": "equal aviary within year then equal year",
+    "fields": [
+      "food_access_hours",
+      "tagged_n",
+      "confirmed_by_deadline",
+      "unresolved_spring",
+      "lower",
+      "upper"
+    ],
+    "rows": [
+      [
+        6,
+        21,
+        3,
+        6,
+        0.15625,
+        0.4125
+      ],
+      [
+        12,
+        18,
+        4,
+        3,
+        0.2125,
+        0.375
+      ],
+      [
+        24,
+        20,
+        8,
+        6,
+        0.3875,
+        0.704166666666667
+      ]
+    ],
+    "contrast_fields": [
+      "more_hours",
+      "less_hours",
+      "confirmed_rate_difference",
+      "lower_difference",
+      "upper_difference"
+    ],
+    "contrasts": [
+      [
+        24,
+        12,
+        0.175,
+        0.0125,
+        0.491666666666667
+      ],
+      [
+        12,
+        6,
+        0.05625,
+        -0.2,
+        0.21875
+      ],
+      [
+        24,
+        6,
+        0.23125,
+        -0.025,
+        0.547916666666667
+      ]
+    ]
+  },
+  "contrast_24_vs_12": {
+    "fields": [
+      "cohort",
+      "horizon_days",
+      "confirmed_difference",
+      "lower_difference",
+      "upper_difference"
+    ],
+    "rows": [
+      [
+        "dual_tagged",
+        7,
+        0.2375,
+        0.075,
+        0.554166666666667
+      ],
+      [
+        "dual_tagged",
+        14,
+        0.175,
+        0.0125,
+        0.491666666666667
+      ],
+      [
+        "dual_tagged",
+        21,
+        0,
+        -0.1625,
+        0.316666666666667
+      ],
+      [
+        "dual_tagged",
+        35,
+        -0.091666666666667,
+        -0.254166666666667,
+        0.225
+      ],
+      [
+        "dual_tagged",
+        46,
+        -0.154166666666667,
+        -0.316666666666667,
+        0.1625
+      ],
+      [
+        "dual_tagged_strict_jul",
+        7,
+        0.175,
+        0.0125,
+        0.554166666666667
+      ],
+      [
+        "dual_tagged_strict_jul",
+        14,
+        0.1125,
+        -0.05,
+        0.491666666666667
+      ],
+      [
+        "release_date",
+        14,
+        0.166666666666667,
+        0.004166666666667,
+        0.508333333333333
+      ],
+      [
+        "archive_roster",
+        14,
+        0.129464285714286,
+        -0.348214285714286,
+        0.660714285714286
+      ]
+    ],
+    "notes": "All 60 contrasts across four cohort definitions and five horizons retained in local result package. Bounds are descriptive identification bounds conditional on accepted dates, not confidence intervals."
+  },
+  "mass": {
+    "fields": [
+      "endpoint",
+      "food_access_hours",
+      "roster_n",
+      "measured_or_source_n",
+      "mean_g",
+      "mean_minus_capture_g"
+    ],
+    "rows": [
+      [
+        "raw_april29",
+        6,
+        29,
+        24,
+        136.92708333333334,
+        -1.645833333333334
+      ],
+      [
+        "raw_april29",
+        12,
+        29,
+        25,
+        150.07142857142856,
+        12.563095238095237
+      ],
+      [
+        "raw_april29",
+        24,
+        30,
+        25,
+        154.27678571428572,
+        17.558035714285715
+      ],
+      [
+        "source_combined_april29",
+        6,
+        29,
+        29,
+        135.71875,
+        -1.921428571428571
+      ],
+      [
+        "source_combined_april29",
+        12,
+        29,
+        29,
+        148.14732142857144,
+        11.644642857142857
+      ],
+      [
+        "source_combined_april29",
+        24,
+        30,
+        30,
+        153.16517857142858,
+        15.614285714285716
+      ]
+    ],
+    "notes": "Measured subset 74, all 12 cells represented. Fourteen supplied combined values not reproduced from raw day119 and not called measured. Raw April29 mass 24h vs 12h negative in 2023; mass-minus-capture contrasts positive both years, capture timing not standardized."
+  },
+  "verification": {
+    "all_5_source_members_verified": true,
+    "crc_pass": true,
+    "score_and_rerun_byte_identical_output_files": 9,
+    "stdout_byte_identical": true,
+    "initial_error": "DataFrame.at attribute collided with column name; stopped before scoring; bracket indexing corrected."
+  },
+  "hashes": {
+    "script": "7798bbf163a399d1ed5b22a43fc59b3d124c4eaee98ff3260f1386e06f4007b6",
+    "results": "e83f031edcb00a38d926f24ccdacc07ef0db87f9913095f1c51f37c66cb392d9",
+    "deadline_contrasts": "d473a5fd31cf7d096b1550b4846c66e2042895230188aeaebef86b26d5883481",
+    "deadline_treatments": "2f4a0274f83d63fbb5e6e7334ed465118e354f649fb550d5fdca8f6e9aef775b",
+    "mass_treatments": "62a771d36277a8fa1758f8bdad4f3f7158414fdeb23ce7fea89c96486471d8ca",
+    "delivery_zip": "601e97e7978964b10901588fef7ebfc0fd0650ee701b373d6e46970f9b2c8e4e"
+  },
+  "limitations": "Post-treatment selected tagged release cohort; not verified randomized intention-to-treat. Two differing early assignment histories; archive contains 102 combined rows versus paper's 97 experimental birds, 88 records for 2022–23 not a verified randomized roster. Strict-JUL sensitivity reverses positive 14-day lower bound, all-roster bounds span zero. Unknown event not nondeparture. No independent raw telemetry confirmation, inferred optimal deadline, fitness, causal mediation or environmental information benefit. No main merge."
+}
