@@ -1,0 +1,212 @@
+{
+  "status": "COMPLETE_DESCRIPTIVE_NESTED_TIMING_COVARIANCE",
+  "date": "2026-12-09",
+  "design_commit": "18157896866034f0b35d95b77ce73a282bb7137d",
+  "support_commit": "5589e48ce92fc4f76a7855322cffa53d071a04ce",
+  "source_sha256": "c57880f02fc5cb50bc63f515157cdf29c13a4ca77b87e686451761e577439ae2",
+  "scope": {
+    "tracks": 1793,
+    "species": 78,
+    "populations": 216,
+    "population_years": 379,
+    "individuals": 1737,
+    "studies": 102,
+    "within_population_year_informative": {
+      "population_years": 290,
+      "tracks": 1704,
+      "populations": 171,
+      "species": 69
+    },
+    "fixed_macro34_subset_tracks": 491
+  },
+  "stage_order": [
+    "autumn",
+    "nonbreeding",
+    "spring"
+  ],
+  "primary": {
+    "fields": [
+      "level",
+      "retention_b",
+      "correlation_rho",
+      "output_input_variance_ratio"
+    ],
+    "rows": [
+      [
+        "between_species",
+        [
+          0.408478,
+          0.007255,
+          0.697953
+        ],
+        [
+          0.446131,
+          0.010385,
+          0.646066
+        ],
+        [
+          0.838324,
+          0.48804,
+          1.167077
+        ]
+      ],
+      [
+        "between_populations_within_species",
+        [
+          0.642682,
+          0.269346,
+          0.640004
+        ],
+        [
+          0.492643,
+          0.273796,
+          0.706197
+        ],
+        [
+          1.701874,
+          0.967756,
+          0.821321
+        ]
+      ],
+      [
+        "between_years_within_population",
+        [
+          0.311489,
+          0.046252,
+          0.226885
+        ],
+        [
+          0.236978,
+          0.041301,
+          0.356653
+        ],
+        [
+          1.727704,
+          1.254138,
+          0.404686
+        ]
+      ],
+      [
+        "within_population_year",
+        [
+          0.40149,
+          -0.012998,
+          0.330454
+        ],
+        [
+          0.306548,
+          -0.015386,
+          0.467008
+        ],
+        [
+          1.715347,
+          0.713616,
+          0.500694
+        ]
+      ],
+      [
+        "total",
+        [
+          0.435758,
+          0.057102,
+          0.580262
+        ],
+        [
+          0.422127,
+          0.071009,
+          0.616688
+        ],
+        [
+          1.065626,
+          0.64665,
+          0.885354
+        ]
+      ]
+    ],
+    "rounding": "Six decimals; exact moments in archive.",
+    "within_population_year": {
+      "spring_minus_nonbreeding_b": 0.343451719222217,
+      "leave_one_population_out": [
+        0.32460130363532647,
+        0.35634029189485766
+      ],
+      "leave_one_species_out": [
+        0.32460130363532647,
+        0.4157864847825811
+      ],
+      "species_equal_difference": 0.4464083467098904,
+      "record_equal_difference": 0.33434292585096353,
+      "macro34_subset_difference": 0.2914214178486751
+    }
+  },
+  "longitudinal": {
+    "raw_repeated": {
+      "tracks": 109,
+      "individuals": 53,
+      "species": 10,
+      "populations": 20,
+      "population_years": 52,
+      "retention_b": [
+        0.08399000169462811,
+        0.36369068719299114,
+        0.19369172294987833
+      ],
+      "spring_minus_nonbreeding": -0.1699989642431128
+    },
+    "matched": {
+      "tracks": 95,
+      "individuals": 46,
+      "species": 8,
+      "populations": 13,
+      "population_years": 38,
+      "individuals_two_cycles": 43,
+      "individuals_three_cycles": 3,
+      "raw_b": [
+        0.3059020791415158,
+        0.38333421849275046,
+        0.19846838397585526
+      ],
+      "raw_spring_minus_nonbreeding": -0.1848658345168952,
+      "peer_adjusted_b": [
+        0.2379576116790047,
+        0.13349092904486354,
+        0.2382394245388089
+      ],
+      "peer_adjusted_rho": [
+        0.1320787900421403,
+        0.10954607780635608,
+        0.4634220113185234
+      ],
+      "peer_adjusted_variance_ratio": [
+        3.2458843295503432,
+        1.4849432133379057,
+        0.26428587178331137
+      ],
+      "peer_adjusted_spring_minus_nonbreeding": 0.10474849549394535,
+      "leave_one_focal_individual_out": [
+        0.011808048250208703,
+        0.2926453307151332
+      ],
+      "leave_one_focal_species_out": [
+        0.011808048250208703,
+        0.5760864765799467
+      ],
+      "omission_semantics": "Peer reference dates fixed; removal of focal contributions, not complete deletion of references."
+    }
+  },
+  "verification": {
+    "decompositions": 300,
+    "max_additivity_error": 8.810729923425242e-12,
+    "max_orthogonality_error": 1.103732008594884e-11,
+    "rerun_results_support_and_stdout_byte_identical": true,
+    "duration_identity_verified": true,
+    "macro33_macro34_support_exact": true
+  },
+  "hashes": {
+    "script": "d007accfaf2351e3fc25d419d510da42cf20a1b9129fc38a0955ebc6c484f5fc",
+    "support": "794e4071d29775ce9954f62d80d9d08b3bfcf4bdae4b0675269f2b05a16aa454",
+    "results": "4ecd33389947a4f7e62072238e13b8246020a5a34e3389fe80aedf12da479baf",
+    "bundle": "31cf3d036dbe8846b6510c80d94bde612179e2ed0b28447ad2e8278e7a7247d0"
+  },
+  "limitations": "Descriptive retrospective analysis on previously opened source, not independent validation or causal identification. Pooled weighted moment slopes, not mean population-specific slopes. Small repeated-individual panel, year peer reference is not measured environmental state. Duration slope b-1 algebraically follows from dates; no independent actuator measurement. Temporal retention distinct from variance contraction. Macro31 source hold and prior results unchanged; no main merge."
+}
