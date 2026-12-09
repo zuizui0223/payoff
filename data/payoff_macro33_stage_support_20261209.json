@@ -1,0 +1,66 @@
+{
+  "status": "PASS_SUPPORT_NO_NEW_SCORES",
+  "date": "2026-12-09",
+  "design_commit": "e48c3cf715e48d7ae73349593c850bb635d9f867",
+  "source_run": 48281083701,
+  "source_artifact": 16272346844,
+  "source_zip_sha256": "c57880f02fc5cb50bc63f515157cdf29c13a4ca77b87e686451761e577439ae2",
+  "source_members": [
+    [
+      "Brlik_et_al_Temporal_links_Supplement_20260427.html",
+      3080964,
+      "70055230566b743dbf25698aac3e4c10",
+      "5cfa2bcf5ad96500929b2694d1c3e10af16879bf7e881fc774bb1861b0d30c4e"
+    ],
+    [
+      "dat1_2026-04-27.csv",
+      1406929,
+      "eb5aa082cf5c0a17f827a031f0513529",
+      "def7dc6ab018b5ca5156fce0e6a0af4f3476c7af9ef7aeba2362fa79e58affde"
+    ],
+    [
+      "dat2_2026-04-27.csv",
+      1236920,
+      "d7070a4fa45846be97a68c717cb1f284",
+      "66fce7908b29896e76272f499a8ee460246843e9e3b302c69a4a5c8320a97021"
+    ],
+    [
+      "dat3_2026-04-27.csv",
+      1181217,
+      "8d85beb1adcd7a10f95a26fda3548bc0",
+      "46e26124a65e8b4f7fcb5e839a57a62517ba01d7b8cef3d867dad774850418cf"
+    ],
+    [
+      "dat4_2026-04-27.csv",
+      1059924,
+      "a1761eb57ad179b339b1ee00f9eaa3f7",
+      "7d4c70a65987b64c3a4f60b0b65c1f47c1b25a88c14be5249d77187b3f75df9e"
+    ]
+  ],
+  "counts": {
+    "common_rows": 1799,
+    "valid_rows": 1793,
+    "valid_species": 78,
+    "valid_populations": 216,
+    "valid_individuals": 1737,
+    "excluded_rows": {
+      "cycle_year_inconsistent": 6
+    },
+    "support_exclusions": {
+      "past_years_lt3": 1671,
+      "past_rows_lt10": 2
+    },
+    "calendar_doy_conflict_event_count": 0,
+    "max_calendar_doy_diff_days": 1,
+    "eligible_population_years": 17,
+    "eligible_populations": 10,
+    "eligible_species": 7,
+    "eligible_individuals": 115,
+    "eligible_tracks": 120,
+    "source_species_union": 83
+  },
+  "train_rows_across_folds": 358,
+  "support_sha256": "a3fb3f5f02ad1bcf511f2f766dc49f67fc35dfa8bd1ad9be52718e8a72d3648e",
+  "script_sha256": "c496a5046d3c89f420224e9ccdb5d9b65b39671ad95f8777fabb7867c7645a51",
+  "notes": "All source ZIP CRC and member MD5 independently verified; actual raw day fields agree to within 1 day after cycle filter. All 17 folds matched across three stages. 6 cycle-year-inconsistent records excluded by fixed rule. No new fits or effects computed before this support commit. Complete paired sample not representative of all 83 published species."
+}
