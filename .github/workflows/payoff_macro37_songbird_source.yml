@@ -1,0 +1,31 @@
+name: PAYOFF Macro37 songbird source gate
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    branches:
+      - analysis/payoff-b-macro36-environment-alignment-20261209
+    paths:
+      - '.github/workflows/payoff_macro37_songbird_source.yml'
+      - 'scripts/payoff_macro37_songbird_source.py'
+permissions:
+  contents: read
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pyreadr==0.5.3
+      - run: python scripts/payoff_macro37_songbird_source.py "${{ runner.temp }}/macro37_out"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: macro37-songbird-source
+          path: ${{ runner.temp }}/macro37_out/
+          retention-days: 30
+          if-no-files-found: error
