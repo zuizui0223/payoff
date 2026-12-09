@@ -39,22 +39,36 @@ rc=0
 try:
     latest=json.loads(get(API,2*1024*1024,"application/json"))
     identity(latest)
-    version=int(latest["version"])
+    version=2
+    need(int(latest["version"])==version,"published version changed")
     m=json.loads(get(API+"/versions/"+str(version),2*1024*1024,"application/json"))
     identity(m);need(int(m["version"])==version,"version mismatch")
     save(out/"metadata.json",m)
-    manifest=[{k:f.get(k) for k in ("id","name","size","computed_md5","supplied_md5","downloadUrl")} for f in m["files"]]
+    manifest=[{k:f.get(k) for k in ("id","name","size","computed_md5","supplied_md5","download_url")} for f in m["files"]]
     need(len(manifest)>0 and len(set(f["name"] for f in manifest))==len(manifest),"ambiguous manifest")
     save(out/"manifest.json",{"article_id":ID,"version":version,"doi":m["doi"],"files":manifest,"license":m.get("license")})
     rec.update(version=version,version_doi=m["doi"],title=m["title"],license=m.get("license"))
+    pinned={
+        "4.combined_data.csv":(53244101,24894,"ebaba30449b973fabae4d69d0a4f5195"),
+        "5.determine_onsets.R":(53244104,25594,"21a6cc718d7f2cc513d072b3a20ea229"),
+        "6.statistical_analyses.R":(53244107,58726,"5ddfdb9fc05e2ad20f1b9b069340dd73"),
+        "README.txt":(53244110,4654,"a68e82264362e0c9faf92a450284d974"),
+        "1.biometric_data.csv":(53244113,254639,"858a4a1c259852dc45dbceda7fbd40a3"),
+    }
+    need(m.get("is_public") and not m.get("download_disabled"),"not publicly downloadable")
+    need(set(pinned)<=set(f["name"] for f in manifest),"required members missing")
     total=0
     for f in manifest:
         name=f["name"];size=int(f["size"])
         need(name==PurePosixPath(name).name and name not in (".",".."),"unsafe file name")
+        if name not in pinned:
+            rec["skipped"].append({"name":name,"bytes":size,"reason":"raw telemetry not needed for fixed summary-table analysis"})
+            continue
+        need((int(f["id"]),size,f["computed_md5"])==pinned[name],"pinned v2 member mismatch")
         if size>MAX or total+size>TOTAL:
             rec["skipped"].append({"name":name,"bytes":size,"reason":"bounded source budget"});continue
-        need(0<size<=MAX and f["downloadUrl"],"invalid source member")
-        raw=get(f["downloadUrl"],size,"*/*")
+        need(0<size<=MAX and f["download_url"],"invalid source member")
+        raw=get(f["download_url"],size,"*/*")
         md5=hashlib.md5(raw).hexdigest()
         need(len(raw)==size,"file length mismatch")
         checks=[f[k] for k in ("computed_md5","supplied_md5") if f.get(k)]
@@ -66,8 +80,8 @@ try:
                 row["archive_members"]=[{"name":x.filename,"bytes":x.file_size} for x in z.infolist()[:200]]
                 row["archive_member_count"]=len(z.infolist())
         rec["files"].append(row)
-    rec["status"]="SOURCE_READY_SCHEMA_ONLY" if rec["files"] else "HOLD_NO_BOUNDED_FILES"
-    if not rec["files"]:rc=2
+    need(len(rec["files"])==len(pinned),"incomplete required files")
+    rec["status"]="SOURCE_READY_SCHEMA_ONLY"
 except Exception as e:
     rec.update(status="HOLD_SOURCE",reason=type(e).__name__+": "+str(e)[:300]);rc=2
 save(out/"receipt.json",rec);print(json.dumps(rec,indent=2));sys.exit(rc)
