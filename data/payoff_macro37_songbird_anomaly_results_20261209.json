@@ -1,0 +1,203 @@
+{
+  "status": "COMPLETE_SECONDARY_SONGBIRD_WAVE_ANOMALY_ANALYSIS",
+  "date": "2026-12-09",
+  "design_commit": "a86b2ee68bbbf25823acd1ba8e3839f98f1043fa",
+  "support_commit": "e42c1db5c0b72ca62d4e4387fc2075a43e27032a",
+  "source": {
+    "paper_doi": "10.1111/1365-2656.14025",
+    "data_doi": "10.5281/zenodo.10094686",
+    "version": "v1",
+    "license": "CC BY 4.0",
+    "run": 48310577575,
+    "artifact": 16286998566,
+    "zip_sha256": "e789aee5a21bbd7a9b28a8043480d1ba826c5364b5f2af8bc9cb4efe201bff5d",
+    "verified_original_members": 5
+  },
+  "scope": {
+    "birds": 102,
+    "species": 4,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019
+    ],
+    "unique_receiver_pairs": 92,
+    "receiver_pairs_repeated_across_years": 0,
+    "complete_two_surface_birds": 63
+  },
+  "retrospective_fields": [
+    "panel",
+    "product",
+    "n",
+    "Q_coefficient",
+    "partial_r2",
+    "Q_coefficient_geographic",
+    "Q_coefficient_record_equal",
+    "phase_change_mean",
+    "phase_change_squared_mean"
+  ],
+  "retrospective": [
+    [
+      "common",
+      "leaf",
+      63,
+      -0.1594716143130303,
+      0.05719128122269427,
+      -0.1450467722368899,
+      -0.1589853739889571,
+      -53.54019423558899,
+      3877.361810776944
+    ],
+    [
+      "common",
+      "ndvi",
+      63,
+      -0.07646437382866683,
+      0.007652126660569332,
+      0.1360125800655636,
+      0.0658660229772514,
+      -24.282487468671693,
+      722.8869987468674
+    ],
+    [
+      "leaf_all",
+      "leaf",
+      102,
+      -0.2904170205703686,
+      0.24279094564780462,
+      -0.24807734510125803,
+      -0.22482729710445115,
+      -57.09976387249114,
+      3905.9961957234677
+    ]
+  ],
+  "leave_one_out_Q": {
+    "common_leaf": {
+      "species": {
+        "GCTH": -0.22139041340894264,
+        "NOWA": -0.06899860638334938,
+        "OVEN": -0.10428902229688308,
+        "SWTH": "HOLD_RANK"
+      },
+      "year": {
+        "2016": -0.22139041340894325,
+        "2017": -0.18793959489177503,
+        "2018": -0.08386048940944248,
+        "2019": -0.022360303724419515
+      }
+    },
+    "common_ndvi": {
+      "species": {
+        "GCTH": -0.11801914456427033,
+        "NOWA": -0.008324567748745626,
+        "OVEN": 0.08187288763153532,
+        "SWTH": "HOLD_RANK"
+      },
+      "year": {
+        "2016": -0.11801914456426882,
+        "2017": -0.1801431957193512,
+        "2018": -0.022242637733145505,
+        "2019": 0.16061767839699986
+      }
+    },
+    "leaf_all": {
+      "species": {
+        "GCTH": -0.2542988332336295,
+        "NOWA": -0.22279647930218746,
+        "OVEN": -0.2871158282298424,
+        "SWTH": -0.40386558882140555
+      },
+      "year": {
+        "2016": -0.28349032155167214,
+        "2017": -0.24021175654706825,
+        "2018": -0.16477383633448803,
+        "2019": -0.3746847255341438
+      }
+    }
+  },
+  "temporal_fields": [
+    "panel",
+    "product",
+    "test_birds",
+    "test_years",
+    "baseline_duration_mse",
+    "oracle_duration_mse",
+    "actual_phase_loss",
+    "baseline_phase_loss",
+    "phase_gain",
+    "calendar_gain",
+    "alignment_increment",
+    "record_equal_alignment_increment",
+    "record_equal_phase_gain"
+  ],
+  "temporal": [
+    [
+      "common",
+      "leaf",
+      40,
+      [
+        2019
+      ],
+      104.69478244422335,
+      107.6014896733078,
+      4888.421052631577,
+      3843.6691717009367,
+      -1044.7518809306414,
+      -981.9670327730973,
+      -62.784848157544005,
+      -9.357099758345267,
+      -235.22095833108398
+    ],
+    [
+      "common",
+      "ndvi",
+      40,
+      [
+        2019
+      ],
+      115.69120957593611,
+      104.72760369534295,
+      822.3289473684209,
+      430.448433661599,
+      -391.8805137068219,
+      -531.8134811519014,
+      139.9329674450795,
+      51.28565075095719,
+      -111.0107166028678
+    ],
+    [
+      "leaf_all",
+      "leaf",
+      67,
+      [
+        2018,
+        2019
+      ],
+      35.4846831455548,
+      31.67599798132937,
+      3735.4500432900454,
+      3575.2003144004543,
+      -160.24972888959064,
+      -35.96700432518169,
+      -124.28272456440907,
+      -27.496099464781405,
+      40.50810989973059
+    ]
+  ],
+  "verification": {
+    "prediction_rows": 147,
+    "target_label_perturbation_checks": 294,
+    "max_alignment_identity_error": 1.3784529073745944e-12,
+    "all_outputs_and_stdout_byte_identical": true,
+    "archive_crc": true
+  },
+  "hashes": {
+    "script": "d0f19a20e529c894fbef4da51890d0a8bbaefc704089ff49acd23d48c1a3c16b",
+    "support": "23938dfa599c03b781e57684476412313d6a01e639b4e2e8eedb0b16e27edc07",
+    "results": "3fa331ae4fa3ced1ce9a77c5f6f6be1ae0faaa1acb2c80c1125d8bff33929c33",
+    "predictions": "8feb1c71e7001bfab306f6268a40ca8f9ef97d0cd3abb47ffd260d91607701ad",
+    "bundle": "f42f201cd02afe591ebdf134b3c9a6735c8f2a80d869e69567387a710b8d703d"
+  },
+  "limits": "Distinct source study from wigeon, not verified individual disjointness from Brlik compilation. Paired passage detections not known departures or breeding arrivals. No observed stopovers, prey, fitness or information available before commitment. Historical onset fields supplied by source; underlying climate rasters not independently rebuilt. Original RDS converted by pyreadr in CI, checksum-pinned CSV audited locally, not independently re-decoded. No repeated exact route across years; geographic sorting and year/species imbalance remain. Common temporal test only 2019 and two species (38 SWTH, 2 NOWA); retrospective oracle uses later destination data. Reference target preserves phase, not an ecological optimum. No p values or causal inference. Prior results unchanged, no main merge. Full local ZIP includes source archive and exact executable scorer."
+}
