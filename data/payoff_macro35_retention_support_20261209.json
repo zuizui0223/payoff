@@ -1,0 +1,51 @@
+{
+  "status": "PASS_SUPPORT_NO_NEW_SCORES",
+  "date": "2026-12-09",
+  "design_commit": "18157896866034f0b35d95b77ce73a282bb7137d",
+  "source_sha256": "c57880f02fc5cb50bc63f515157cdf29c13a4ca77b87e686451761e577439ae2",
+  "macro33_bundle": "8cdfa1dc83d2a5880c4321693673486c11f31b83b29d496bd8161eea7165ba65",
+  "macro34_bundle": "f7aa2b68ce397d4846c9e4633f975cb3d3ac4df84ca92a547032b5f5121d15f7",
+  "parser_sha256": "c496a5046d3c89f420224e9ccdb5d9b65b39671ad95f8777fabb7867c7645a51",
+  "script_sha256": "d007accfaf2351e3fc25d419d510da42cf20a1b9129fc38a0955ebc6c484f5fc",
+  "support_sha256": "794e4071d29775ce9954f62d80d9d08b3bfcf4bdae4b0675269f2b05a16aa454",
+  "original_support_exact": true,
+  "primary": {
+    "tracks": 1793,
+    "species": 78,
+    "populations": 216,
+    "population_years": 379,
+    "individuals": 1737,
+    "studies": 102
+  },
+  "macro34_subset": {
+    "tracks": 491,
+    "species": 26,
+    "populations": 49,
+    "population_years": 86,
+    "individuals": 475,
+    "studies": 28
+  },
+  "longitudinal": {
+    "raw_repeated": {
+      "tracks": 109,
+      "individuals": 53,
+      "species": 10,
+      "populations": 20,
+      "population_years": 52
+    },
+    "peer_matched": {
+      "tracks": 95,
+      "individuals": 46,
+      "species": 8,
+      "populations": 13,
+      "population_years": 38
+    },
+    "held": {
+      "records_with_lt2_peers": 11,
+      "individuals_with_lt2_eligible_cycles": 7,
+      "otherwise_eligible_records_in_held_individuals": 3
+    },
+    "status": "PASS_DESCRIPTIVE_LONGITUDINAL"
+  },
+  "notes": "All support before scoring. Same archived data and valid matched rows, no independent validation."
+}
