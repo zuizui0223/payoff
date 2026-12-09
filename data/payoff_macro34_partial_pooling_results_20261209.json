@@ -1,0 +1,346 @@
+{
+  "status": "COMPLETE_PAIRED_HIERARCHICAL_SLOPE_REANALYSIS",
+  "date": "2026-12-09",
+  "design_commit": "afb79e29744aa5bd042db7c748c9c434bffeffc6",
+  "support_commit": "5aa2acca04cda14d82b14737084402a8115f135c",
+  "source_sha256": "c57880f02fc5cb50bc63f515157cdf29c13a4ca77b87e686451761e577439ae2",
+  "scope": {
+    "known_population": {
+      "tracks": 491,
+      "individuals": 475,
+      "species": 26,
+      "populations": 49,
+      "population_years": 86,
+      "study_count": 28,
+      "first_year": 2011,
+      "last_year": 2020,
+      "old_overlap": 120,
+      "history_year_counts": {
+        "1": 256,
+        "2": 113,
+        "3": 83,
+        "4": 26,
+        "5": 13
+      }
+    },
+    "unseen_population": {
+      "tracks": 237,
+      "individuals": 233,
+      "species": 13,
+      "populations": 37,
+      "population_years": 44,
+      "study_count": 16,
+      "first_year": 2012,
+      "last_year": 2019
+    },
+    "held": {
+      "global_years_lt3": 162,
+      "no_population_history_and_no_transfer_support": 903
+    },
+    "rows_total": 2184
+  },
+  "policy": {
+    "baseline": "unpooled past population mean; species past mean only in unseen-population tier",
+    "penalties": {
+      "species_slope": 4,
+      "population_slope": 2
+    },
+    "weights": "one per past population-year, equal populations for summary; species-equal sensitivity",
+    "train": "complete paired records through t-2 only"
+  },
+  "fields": [
+    "stage",
+    "baseline_mse",
+    "hierarchical_mse",
+    "shared_slope_mse",
+    "gain",
+    "positive",
+    "negative",
+    "median_gain",
+    "leave_one_population_out_range",
+    "relative_pooled_gain_pct",
+    "chronology_projected_gain",
+    "chronology_positive",
+    "chronology_loo_range",
+    "species_equal_gain",
+    "species_equal_loo_range"
+  ],
+  "primary": [
+    [
+      "autumn",
+      231.04881519313793,
+      212.76002843385433,
+      214.01939540322257,
+      18.288786759283617,
+      30,
+      19,
+      12.726739476796467,
+      [
+        11.076705234367404,
+        26.305818041920016
+      ],
+      7.915550981724648,
+      17.83492234505861,
+      30,
+      [
+        10.613385311512713,
+        25.842498119065326
+      ],
+      -0.757209422778745,
+      [
+        -7.789858324806356,
+        13.873650792600651
+      ]
+    ],
+    [
+      "nonbreeding",
+      435.6528264042447,
+      475.64856907374536,
+      447.1819910465653,
+      -39.99574266950065,
+      26,
+      23,
+      0.13406477435048103,
+      [
+        -45.251313422118706,
+        -6.457790274490272
+      ],
+      -9.180645744827187,
+      -39.99574266950065,
+      26,
+      [
+        -45.251313422118706,
+        -6.457790274490272
+      ],
+      -48.98172950396276,
+      [
+        -54.28849137923322,
+        -15.432609014918103
+      ]
+    ],
+    [
+      "spring",
+      214.70547331412675,
+      183.73749896332956,
+      193.2533455085556,
+      30.967974350797203,
+      32,
+      17,
+      16.75097579997204,
+      [
+        -6.958914102148575,
+        76.90141610671193
+      ],
+      14.423467586915786,
+      18.947930114262466,
+      30,
+      [
+        -19.229375926944453,
+        64.63095428191606
+      ],
+      48.10450047773567,
+      [
+        -24.02966430684268,
+        93.38547210523987
+      ]
+    ]
+  ],
+  "transfer": [
+    [
+      "autumn",
+      700.1337415521225,
+      503.87389486045754,
+      600.1824703568636,
+      196.25984669166493,
+      25,
+      12,
+      48.60122335083682,
+      [
+        135.9179983831999,
+        209.28518673825292
+      ],
+      28.031765224823708,
+      196.25984669166493,
+      25,
+      [
+        135.9179983831999,
+        209.28518673825292
+      ],
+      63.793511572309804,
+      [
+        25.39422970604409,
+        80.44452510214558
+      ]
+    ],
+    [
+      "nonbreeding",
+      761.5933586646702,
+      605.4985575598863,
+      777.9523755148571,
+      156.09480110478384,
+      27,
+      10,
+      11.042411341137665,
+      [
+        108.08244719997928,
+        164.36802204385506
+      ],
+      20.495819629844288,
+      156.09480110478384,
+      27,
+      [
+        108.08244719997928,
+        164.36802204385506
+      ],
+      20.817804335006414,
+      [
+        -15.038631470640773,
+        34.36438408807193
+      ]
+    ],
+    [
+      "spring",
+      550.9912014049795,
+      187.00375556902668,
+      349.37094611041124,
+      363.98744583595277,
+      23,
+      14,
+      29.783049136182115,
+      [
+        256.40709173552665,
+        378.27611147706557
+      ],
+      66.06048243743577,
+      358.0566093171677,
+      22,
+      [
+        250.31150975788643,
+        372.18052949942535
+      ],
+      92.1484225868851,
+      [
+        14.298900728409018,
+        106.77425449262238
+      ]
+    ]
+  ],
+  "paired": {
+    "primary_spring_minus_nonbreeding": {
+      "mean": 70.96371702029785,
+      "median": 35.2045183498785,
+      "positive": 32,
+      "negative": 17,
+      "loo_range": [
+        34.32006292253509,
+        83.35920638120221
+      ]
+    },
+    "primary_spring_minus_nonbreeding_chronology": {
+      "mean": 58.94367278376312,
+      "positive": 29,
+      "negative": 20,
+      "loo_range": [
+        22.049601097739213,
+        71.08874455640633
+      ]
+    },
+    "primary_spring_minus_nonbreeding_species_equal": {
+      "mean": 97.08622998169844,
+      "positive": 16,
+      "negative": 10,
+      "loo_range": [
+        27.775314632449945,
+        108.81808112015798
+      ]
+    },
+    "primary_spring_minus_nonbreeding_species_equal_chronology": {
+      "mean": 90.60099796710983,
+      "positive": 16,
+      "negative": 10,
+      "loo_range": [
+        21.030673337277804,
+        102.07343982498584
+      ]
+    },
+    "primary_autumn_minus_nonbreeding": {
+      "mean": 58.28452942878427,
+      "positive": 30,
+      "negative": 19,
+      "loo_range": [
+        20.61173708936992,
+        66.94993765246556
+      ]
+    },
+    "primary_spring_minus_nonbreeding_relative_population_percent": {
+      "mean": -122.23475531796471,
+      "median": 29.85186933346156,
+      "positive": 32,
+      "negative": 17,
+      "loo_range": [
+        -127.34686272691837,
+        -73.82692237703101
+      ]
+    },
+    "transfer_spring_minus_nonbreeding": {
+      "mean": 207.89264473116896,
+      "positive": 22,
+      "negative": 15,
+      "loo_range": [
+        146.34508074847855,
+        218.2582532940353
+      ]
+    }
+  },
+  "primary_mean_of_population_relative_gain_pct": {
+    "autumn": -13.199476116624233,
+    "nonbreeding": -4.680659426614291,
+    "spring": -126.915414744579
+  },
+  "primary_median_population_relative_gain_pct": {
+    "autumn": 14.071282403119312,
+    "nonbreeding": 0.32744420375701155,
+    "spring": 28.028796013209234
+  },
+  "same120_overlap": {
+    "stage_order": [
+      "autumn",
+      "nonbreeding",
+      "spring"
+    ],
+    "local_macro33_mse": [
+      168.2690729021331,
+      110.47059609961458,
+      71.37288863794645
+    ],
+    "hier_mse": [
+      146.3971851426824,
+      109.72547196814826,
+      66.88702112577676
+    ],
+    "baseline_mse": [
+      171.44332965621555,
+      109.94713731252342,
+      91.32639198814992
+    ]
+  },
+  "verification": {
+    "fit_count": 30,
+    "max_ridge_normal_residual": 7.491923748048634e-14,
+    "nontraining_record_date_perturbations": 25305,
+    "old_baseline_max_abs_diff": 3.410605131648481e-13,
+    "old_baseline_rows": 360,
+    "test_target_perturbations": 2184,
+    "byte_identical_rerun": true
+  },
+  "hashes": {
+    "script": "f9418c756571b7fbc6ccce8dd4521aeacae9c6b6c2c73a3b0bf8e82291e5cef6",
+    "support": "acc71b7d766efbd386be5c4747fc7572e4e58f602890b8d891a12dbfbeb632ca",
+    "results": "be3e2763e826059c74e5062bdeea3cb8182ead87f303bda1eb0807d99b84ecde",
+    "predictions": "b4462bb8a6c15cf1effa5bb29414edaec8d193530a4d6dea25a046157ea1c47b",
+    "calibration": "0da0d9c3894ba32c608df7ae9b3c82a8334d5746d30598a76caa8672f32f5111",
+    "diagnostics": "d0519456d835c48aa7363b84e1acef621f8b00f3bac94953d82600de176f8eae",
+    "bundle": "f7aa2b68ce397d4846c9e4633f975cb3d3ac4df84ca92a547032b5f5121d15f7"
+  },
+  "limitations": "Past-only, fixed regularized slopes not a fully Bayesian model. 491 known-population tracks and 237 unseen-population tracks are separate. Raw squared-day contrasts and population-percent contrasts disagree. Sparse prior histories, unequal baseline variances and influential populations; no population-wide statistical inference, observed environmental cue or fitness. Unseen-population baseline is species history, not local history; spatial differences can drive its larger gains. Earlier results unchanged. No main merge."
+}
