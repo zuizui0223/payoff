@@ -1,0 +1,30 @@
+name: PAYOFF Macro38 red knot experimental resource source
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    branches:
+      - analysis/payoff-b-macro37-songbird-wave-anomalies-20261209
+    paths:
+      - '.github/workflows/payoff_macro38_resource_source.yml'
+      - 'scripts/payoff_macro38_resource_source.py'
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/payoff_macro38_resource_source.py "${{ runner.temp }}/macro38_out"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: macro38-resource-source
+          path: ${{ runner.temp }}/macro38_out/
+          retention-days: 30
+          if-no-files-found: error
