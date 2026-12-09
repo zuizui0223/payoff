@@ -1,0 +1,39 @@
+name: PAYOFF Macro32 global tracking source gate
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    branches:
+      - analysis/payoff-b-macro31-arctic-tracking-20261209
+    paths:
+      - '.github/workflows/payoff_macro32_global_tracking.yml'
+      - 'scripts/payoff_macro32_global_tracking_gate.py'
+      - 'scripts/payoff_macro32_resume.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m py_compile scripts/payoff_macro32_global_tracking_gate.py scripts/payoff_macro32_resume.py
+      - name: Retrieve pinned partial artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl --fail --silent --show-error --location --max-time 90 -H "Authorization: Bearer $GH_TOKEN" "https://api.github.com/repos/${{ github.repository }}/actions/artifacts/16271482102/zip" -o previous.zip
+          echo '8bf2fe108e5effca358143739bf6d2b010d076040055753587f97fd7c6423844  previous.zip' | sha256sum -c
+      - run: python scripts/payoff_macro32_resume.py --previous previous.zip --out "${{ runner.temp }}/macro32_out"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: macro32-global-tracking-source
+          path: ${{ runner.temp }}/macro32_out/
+          retention-days: 30
+          if-no-files-found: error
