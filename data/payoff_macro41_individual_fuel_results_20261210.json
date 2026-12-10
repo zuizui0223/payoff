@@ -1,0 +1,108 @@
+{
+  "status": "COMPLETE_DESCRIPTIVE_INDIVIDUAL_FUEL_TIMING",
+  "date": "2026-12-10",
+  "design_commit": "a243ba7be1d5de2f933ced714ad4e6f1972cb718",
+  "support_commit": "870a0eaf7d69b947b394af325ea927959d27f235",
+  "source": {
+    "paper_doi": "10.1111/1365-2656.13670",
+    "data_doi": "10.5061/dryad.2rbnzs7q3",
+    "zenodo_record": 6086268,
+    "license": "CC0",
+    "run": 48495608537,
+    "artifact": 16376432623,
+    "zip_sha256": "8e258f4c0fc24f0d516660e56cacf9145f1a0db59df5aa0cd61b551cc4cf46f2"
+  },
+  "scope": {
+    "individuals": 90,
+    "site_years": 5,
+    "years": [
+      2017,
+      2018,
+      2019
+    ],
+    "rank": 12,
+    "residual_df": 78,
+    "groups_with_capture_day_variation": 4
+  },
+  "model": "Native minimum stopover duration in days; capture fuel centered within site-year divided by 0.1, capture Julian day centered within site-year divided by 5; site-year FE, age, sex and assigned breeding region.",
+  "primary": {
+    "fuel": -1.377337238312736,
+    "capture": -0.9241802480235538,
+    "interaction": -0.21825936065374277,
+    "partial_r2": 0.0018470086717266572,
+    "scaled_condition_number": 2.8767593196755294,
+    "capture_slopes_at_fuel_centered_minus1_0_plus1": [
+      -0.7059208873698111,
+      -0.9241802480235538,
+      -1.1424396086772965
+    ]
+  },
+  "sensitivity": {
+    "site_year_equal": {
+      "interaction": -0.3411399792436898,
+      "partial_r2": 0.004559737432757212
+    },
+    "supplied_julian_elapsed": {
+      "interaction": -0.21092184437388473,
+      "partial_r2": 0.001750874732472422
+    },
+    "omit2017": {
+      "interaction": -0.21216405386094142,
+      "partial_r2": 0.0017526826151269617
+    },
+    "leave_site_year_out": {
+      "gisp_2018": -0.5612599622728727,
+      "gisp_2019": 0.07588744582981521,
+      "rwr_2017": -0.21216405386094142,
+      "rwr_2018": -0.0595566638246074,
+      "rwr_2019": -0.19283208406553265
+    },
+    "leave_year_out": {
+      "2017": -0.21216405386094142,
+      "2018": 0.24993322926117892,
+      "2019": 0.4722477200784854
+    }
+  },
+  "source_audit": {
+    "daily_rows": 733,
+    "daily_ids": 93,
+    "daily_only_ids": 5,
+    "duration_only_ids": 2,
+    "joined_event_ids": 87,
+    "supplied_depart_julian_minus_calendar": {
+      "0": 8,
+      "1": 77,
+      "16": 1,
+      "-5": 1,
+      "-4": 1,
+      "-3": 1,
+      "-1": 1
+    },
+    "daily_event_counts_per_individual": {
+      "0": 4,
+      "1": 88,
+      "2": 1
+    },
+    "duration_minus_supplied_elapsed": {
+      "0": 86,
+      "1": 4
+    },
+    "downstream_detected": 18,
+    "downstream_joined": 17,
+    "downstream_regression": "HOLD: fewer than 20 records and selected detected subset"
+  },
+  "verification": {
+    "source_zip_crc": true,
+    "source_four_md5_sha256": true,
+    "rank_holds": 0,
+    "departure_identity_error": 2.5340840537069198e-14,
+    "two_json_outputs_and_stdout_byte_identical": true
+  },
+  "hashes": {
+    "script_sha256": "63784284a2743502580f928c0a0d38f59274386d69be96026019e43d69a3f1c6",
+    "support_sha256": "f00a8c9de54133d4426144e9dbb046a1e5e186328d50bf8e4a292a65ea3d2958",
+    "results_sha256": "fa93cb59400e68a32554d3d2567d7f9da00980c30efbb4b22f5eedb6ae3994b4",
+    "local_zip_sha256": "9f7bb8004177cc2879ab53718270c3980f7835d2b8f9a5437862680640d9a572"
+  },
+  "limitations": "Known original main effect, new interaction weak and sign-sensitive. Capture date is not measured spring anomaly or true arrival; capture fuel is not readiness. Selected 90 reliable departures, not all tagged birds. Daily table discrepancies and date conventions unresolved; no use of outcome-time weather as predecision covariate. No downstream fit, causal resource×information, fitness or direct theorem validation. No main merge. Exact executed scoring script supplied in local bundle, not committed in this result receipt."
+}

@@ -1,0 +1,88 @@
+{
+  "status": "PASS_SUPPORT_NO_NEW_SCORES",
+  "date": "2026-12-10",
+  "design_commit": "a243ba7be1d5de2f933ced714ad4e6f1972cb718",
+  "source": {
+    "record": 6086268,
+    "doi": "10.5061/dryad.2rbnzs7q3",
+    "run": 48495608537,
+    "artifact": 16376432623,
+    "zip_sha256": "8e258f4c0fc24f0d516660e56cacf9145f1a0db59df5aa0cd61b551cc4cf46f2",
+    "license": "CC0",
+    "verified_files": 4
+  },
+  "support": {
+    "n": 90,
+    "rank": 12,
+    "df": 78,
+    "group_counts": [
+      [
+        "gisp_2018",
+        19,
+        3
+      ],
+      [
+        "gisp_2019",
+        13,
+        5
+      ],
+      [
+        "rwr_2017",
+        3,
+        1
+      ],
+      [
+        "rwr_2018",
+        21,
+        4
+      ],
+      [
+        "rwr_2019",
+        34,
+        5
+      ]
+    ],
+    "primary_gate": true
+  },
+  "audit": {
+    "daily_rows": 733,
+    "daily_ids": 93,
+    "daily_only_ids": 5,
+    "duration_only_ids": 2,
+    "daily_event_counts_per_id": {
+      "0": 4,
+      "1": 88,
+      "2": 1
+    },
+    "event_join_rows": 88,
+    "event_join_ids": 87,
+    "field_mismatches": {
+      "capture_julian": 1,
+      "age_ind": 1,
+      "sex_ind": 2,
+      "breed_ind": 2,
+      "fuel_gt_1e_8": 1
+    },
+    "site_alias_mismatches": 0,
+    "duration_minus_supplied_elapsed": {
+      "0": 86,
+      "1": 4
+    },
+    "supplied_depart_julian_minus_calendar": {
+      "0": 8,
+      "1": 77,
+      "16": 1,
+      "-5": 1,
+      "-4": 1,
+      "-3": 1,
+      "-1": 1
+    },
+    "nb_rows": 18,
+    "nb_matched": 17,
+    "nb_date_mismatches": 0,
+    "nb_site_mismatches": 0
+  },
+  "script_sha256": "63784284a2743502580f928c0a0d38f59274386d69be96026019e43d69a3f1c6",
+  "support_sha256": "f00a8c9de54133d4426144e9dbb046a1e5e186328d50bf8e4a292a65ea3d2958",
+  "notes": "No new regression effects before support. Native duration table preserved, distinct daily table not merged for scores. Calendar and supplied Julian discrepancies are not repaired."
+}
