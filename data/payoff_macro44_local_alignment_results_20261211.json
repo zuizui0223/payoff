@@ -1,0 +1,118 @@
+{
+  "status": "COMPLETE_SECONDARY_PHYSICAL_REFERENCE",
+  "date": "2026-12-11",
+  "design": "c04f75c9ebc2216976b42526dffaa6271a0cb972",
+  "support": "115f4a7c52d42eca06255bd042bba2ad1add87d5",
+  "resource_pair": {
+    "doi": "10.5063/F12J69B2",
+    "status": "HOLD_SITE_PAIR_IDENTITY",
+    "rows": 1803,
+    "taxon_labels": 86,
+    "groups": 88,
+    "life_history_nonunique_species_event_keys": 96,
+    "missing": "explicit annual site and interaction keys; mdlOutput.csv/intid absent from manifest",
+    "effects_fitted": 0,
+    "artifact": 16423680471,
+    "sha256": "432bbd6763cf51a2d22271ea3664529fd6b6ea737ea56adbf9492427ded1485c"
+  },
+  "source": {
+    "paper": "10.1038/s41597-020-0376-z",
+    "doi": "10.5281/zenodo.3607556",
+    "artifact": 16423646321,
+    "rows": 506186,
+    "sites": 471,
+    "quality_OK": 498949,
+    "inner_sha256": "3f33d44fe11094252f9516a6ac185c4276d843ea1da31c36014d91150e96a3c1"
+  },
+  "complete": {
+    "status": "HOLD_SUPPORT",
+    "sites": 1,
+    "taxa": 0
+  },
+  "snow90": {
+    "status": "COMPLETE_DESCRIPTIVE_PREDECLARED_SECONDARY_ENDPOINT",
+    "plants": 18,
+    "birds": 0,
+    "site_year_taxon_rows": 1304,
+    "sites": 12,
+    "distinct_years": 47,
+    "annual_taxon_cells_per_reference": 449,
+    "columns": [
+      "reference",
+      "weighting",
+      "positive_cov",
+      "positive_gain",
+      "negative_gain",
+      "positive_cov_negative_gain",
+      "median_relative_gain",
+      "median_full_relative_gain",
+      "loo_all_negative"
+    ],
+    "summaries": [
+      [
+        "mean",
+        "year_equal",
+        17,
+        6,
+        12,
+        11,
+        -0.11308836721008875,
+        -0.0729663255028126,
+        9
+      ],
+      [
+        "mean",
+        "site_year_equal",
+        18,
+        5,
+        13,
+        13,
+        -0.1096496764016278,
+        -0.06184970682324507,
+        8
+      ],
+      [
+        "trend",
+        "year_equal",
+        17,
+        5,
+        13,
+        12,
+        -0.16581945215570287,
+        -0.08855312753495859,
+        11
+      ],
+      [
+        "trend",
+        "site_year_equal",
+        18,
+        5,
+        13,
+        13,
+        -0.1575849811295239,
+        -0.08405131682731477,
+        9
+      ]
+    ],
+    "negative_all_four": 12,
+    "positive_cov_negative_gain_both_year_equal": 11,
+    "negative_all_year_omissions_both_year_equal": 9,
+    "positive_both_year_equal": 5
+  },
+  "audit": {
+    "explicit_prior_only_reference_checks": 1304,
+    "max_difference_days": 2.0179413695586845e-12,
+    "byte_identical_outputs": 5,
+    "scorer_sha256": "c4e3e6b278825f4b22e06408c380975ad67c675908ef163e42e6d7c6429eefad",
+    "support_sha256": "708da72d403c3404fa76261fb9b26b30abf5a28e2120a6abdb2208cdb6cfaa12",
+    "results_sha256": "243d5b5275369f98dae98e03ab6da3f618c9e874b0cd493287b95c724233f980",
+    "audit_sha256": "67a02a04ce990c0137002d7386606f694a9a0010735eef2c365200abcb285589"
+  },
+  "delivery": {
+    "zip": "payoff_macro44_local_alignment_20261211.zip",
+    "sha256": "7c4bf7af7efd8f7802ef768e85d876f5f1dee7ad6066242ec14d881b99f5e9e3",
+    "local_scorer_and_audit_included": true,
+    "repository_scorer_not_mirrored": true
+  },
+  "limits": "Observed snow timing, not consumer-resource interaction or fitness optimum. Complete melt and pair transfer HOLD. Exact spring bird encounter 257 records do not join taxonomy identifiers. No substitute label or relaxed support. Same-year observed common shift is retrospective; shared sites and years, no causal or independent-species inference. No main merge."
+}
