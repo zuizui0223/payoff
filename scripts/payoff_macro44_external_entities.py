@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Exact EML-declared KNB entities: discover pinned object checksums, then schema-only acquisition."""
-import hashlib,json,sys,urllib.request,urllib.parse,urllib.error,csv,io
+import hashlib,json,sys,urllib.request,urllib.parse,urllib.error,csv,io,xml.etree.ElementTree as ET
 from pathlib import Path
 PINS={
 'phenologyData.csv':'urn:uuid:e6eb301e-3301-454f-98b1-f43e82f2a698',
@@ -24,7 +24,24 @@ try:
     u='https://cn.dataone.org/cn/v2/query/solr/?'+urllib.parse.urlencode({'q':q,'wt':'json','rows':10})
     raw=get(u);(out/'member_manifest.json').write_bytes(raw)
     docs=json.loads(raw)['response']['docs'];by={d['id']:d for d in docs}
-    assert len(docs)==len(PINS) and set(by)==set(PINS.values())
+    # Original multi-identifier index omitted the exact phenology PID.
+    # Check only the missing pinned object's authoritative system metadata.
+    assert set(by).issubset(set(PINS.values()))
+    for name,pid in PINS.items():
+        if pid in by:continue
+        meta=get('https://knb.ecoinformatics.org/knb/d1/mn/v2/meta/'+urllib.parse.quote(pid,safe=''))
+        (out/'missing_index_system_metadata.xml').write_bytes(meta)
+        t=ET.fromstring(meta)
+        def vals(k):return [x.text for x in t.iter() if x.tag.split('}')[-1]==k]
+        assert vals('identifier')==[pid],vals('identifier')
+        assert 'public' in vals('subject') and 'read' in vals('permission'),'not public'
+        assert vals('archived') in (['false'],[]),'archived'
+        chk=next(x for x in t.iter() if x.tag.split('}')[-1]=='checksum')
+        # Membership and filename were established by the exact checksum-verified EML.
+        by[pid]={'id':pid,'fileName':name,'isPublic':True,'archived':False,'isDocumentedBy':[DOI],
+                 'checksumAlgorithm':chk.attrib['algorithm'],'checksum':chk.text,'size':int(vals('size')[0]),
+                 'identity_basis':'EML member id plus authoritative system metadata, absent in search index'}
+    assert set(by)==set(PINS.values())
     for name,pid in PINS.items():
         d=by[pid]
         assert d['isPublic'] is True and not d.get('archived',False)
@@ -38,7 +55,7 @@ try:
         digest=hashlib.new(d['checksumAlgorithm'].lower().replace('-',''),raw).hexdigest()
         assert digest.lower()==d['checksum'].lower(),(name,'checksum mismatch')
         (src/name).write_bytes(raw)
-        row={'name':name,'pid':pid,'bytes':len(raw),'provider_checksum':d['checksum'],'algorithm':d['checksumAlgorithm'],'indexed_size':d.get('size'),'sha256':hashlib.sha256(raw).hexdigest()}
+        row={'identity_basis':d.get('identity_basis','search index and EML member'),'name':name,'pid':pid,'bytes':len(raw),'provider_checksum':d['checksum'],'algorithm':d['checksumAlgorithm'],'indexed_size':d.get('size'),'sha256':hashlib.sha256(raw).hexdigest()}
         if name.endswith('.csv'):
             txt=raw.decode('utf-8-sig');reader=csv.reader(io.StringIO(txt,newline=''))
             h=next(reader);n=0;bad=0
