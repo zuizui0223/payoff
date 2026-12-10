@@ -1,0 +1,53 @@
+#!/usr/bin/env python3
+"""Exact EML-declared KNB entities: discover pinned object checksums, then schema-only acquisition."""
+import hashlib,json,sys,urllib.request,urllib.parse,urllib.error,csv,io
+from pathlib import Path
+PINS={
+'phenologyData.csv':'urn:uuid:e6eb301e-3301-454f-98b1-f43e82f2a698',
+'lifeHistoryData.csv':'urn:uuid:108f229c-ebeb-4a3e-8ad9-10fa47bfaece',
+'taxonomicData.csv':'urn:uuid:6e32c5b6-94d4-480c-824c-0515d5771e2f',
+'simulationKnownVsRandom.R':'urn:uuid:c996129d-d1ab-4c30-8b5a-2968fbe7ea96'}
+DOI='doi:10.5063/F12J69B2'
+out=Path(sys.argv[1]);out.mkdir(parents=True,exist_ok=False)
+rec={'status':'HOLD','effects_fitted':0,'files':[],'requests':[]}
+def get(url,cap=16000000):
+    item={'url':url};rec['requests'].append(item)
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'PAYOFF-public-data-audit/1.0','Accept':'*/*'}),timeout=45) as f:
+            item['status']=f.status; b=f.read(cap+1)
+            if len(b)>cap:raise ValueError('byte cap')
+            item.update(bytes=len(b),sha256=hashlib.sha256(b).hexdigest());return b
+    except urllib.error.HTTPError as e:
+        item['status']=e.code;raise
+try:
+    q='identifier:('+' OR '.join('"'+v+'"' for v in PINS.values())+')'
+    u='https://cn.dataone.org/cn/v2/query/solr/?'+urllib.parse.urlencode({'q':q,'wt':'json','rows':10})
+    raw=get(u);(out/'member_manifest.json').write_bytes(raw)
+    docs=json.loads(raw)['response']['docs'];by={d['id']:d for d in docs}
+    assert len(docs)==len(PINS) and set(by)==set(PINS.values())
+    for name,pid in PINS.items():
+        d=by[pid]
+        assert d['isPublic'] is True and not d.get('archived',False)
+        assert d['fileName']==name,(name,d['fileName'])
+        assert DOI in d.get('isDocumentedBy',[]),(pid,'not linked to pinned DOI')
+        assert d['checksumAlgorithm'] in ('MD5','SHA-1','SHA-256'),d['checksumAlgorithm']
+    src=out/'source';src.mkdir()
+    for name,pid in PINS.items():
+        d=by[pid]
+        raw=get('https://cn.dataone.org/cn/v2/resolve/'+urllib.parse.quote(pid,safe=''))
+        digest=hashlib.new(d['checksumAlgorithm'].lower().replace('-',''),raw).hexdigest()
+        assert digest.lower()==d['checksum'].lower(),(name,'checksum mismatch')
+        (src/name).write_bytes(raw)
+        row={'name':name,'pid':pid,'bytes':len(raw),'provider_checksum':d['checksum'],'algorithm':d['checksumAlgorithm'],'indexed_size':d.get('size'),'sha256':hashlib.sha256(raw).hexdigest()}
+        if name.endswith('.csv'):
+            txt=raw.decode('utf-8-sig');reader=csv.reader(io.StringIO(txt,newline=''))
+            h=next(reader);n=0;bad=0
+            for rr in reader:
+                n+=1;bad+=len(rr)!=len(h)
+            row.update(headers=h,rows=n,width_mismatch=bad)
+            assert bad==0
+        rec['files'].append(row)
+    rec['status']='SOURCE_READY_SCHEMA_ONLY'
+except Exception as e:
+    rec.update(status='HOLD_SOURCE',reason=type(e).__name__+': '+str(e)[:400])
+(out/'receipt.json').write_text(json.dumps(rec,indent=2,sort_keys=True)+'\n');print(json.dumps(rec,indent=2))
