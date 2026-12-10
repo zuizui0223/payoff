@@ -1,0 +1,40 @@
+{
+  "status": "SUPPORT_FROZEN_BEFORE_SCORING",
+  "design_commit": "c04f75c9ebc2216976b42526dffaa6271a0cb972",
+  "source_sha256": "3f33d44fe11094252f9516a6ac185c4276d843ea1da31c36014d91150e96a3c1",
+  "support_sha256": "708da72d403c3404fa76261fb9b26b30abf5a28e2120a6abdb2208cdb6cfaa12",
+  "local_scorer_sha256": "c4e3e6b278825f4b22e06408c380975ad67c675908ef163e42e6d7c6429eefad",
+  "source_rows": 506186,
+  "source_sites": 471,
+  "quality_OK": 498949,
+  "admitted_biological_candidate_rows": 71500,
+  "biological_candidates_group": "plants only",
+  "bird_reason": "257 rows for exact spring occurrence label, no join to source taxonomy table by identifier; do not guess species from names",
+  "endpoints": {
+    "complete": {
+      "status": "HOLD_SUPPORT",
+      "climate_keys": 15,
+      "distinct_project_sites": 1,
+      "paired_rows": 843,
+      "paired_taxa": 85,
+      "after_history_calendar": 200,
+      "after_two_sites": 0,
+      "admitted_taxa": 0
+    },
+    "snow90": {
+      "status": "PASS_SUPPORT_SECONDARY_ENDPOINT",
+      "climate_keys": 371,
+      "paired_rows": 6825,
+      "paired_taxa": 222,
+      "after_history_calendar": 3399,
+      "after_two_sites": 1688,
+      "candidate_taxa": 40,
+      "admitted_taxa": 18,
+      "admitted_species_site_years": 1304,
+      "distinct_sites": 12,
+      "distinct_years": 47,
+      "group": "plants"
+    }
+  },
+  "no_score_opened": true
+}
