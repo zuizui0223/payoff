@@ -1,0 +1,138 @@
+name: PAYOFF November source-to-score replay
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    branches:
+      - analysis/payoff-b-macro42-factorial-identification-20261210
+    paths:
+      - '.github/workflows/payoff_november_source_replay.yml'
+permissions:
+  contents: read
+jobs:
+  forest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: a03ca50e37dd8656e221a4bca3626a303586e774
+          persist-credentials: false
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: 'release'
+      - name: Exact original source and model
+        run: |
+          test "$(git rev-parse HEAD)" = a03ca50e37dd8656e221a4bca3626a303586e774
+          Rscript --version
+          Rscript analysis/movement_phenology/payoff_b_modis_deadline_delay_grid_20261129.R --synthetic-only
+          Rscript analysis/movement_phenology/payoff_b_modis_deadline_delay_grid_20261129.R
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: november-replay-forest
+          path: |
+            outputs/payoff_b_modis_deadline_delay_grid_period.csv
+            outputs/payoff_b_modis_deadline_delay_grid_change.csv
+          if-no-files-found: error
+          retention-days: 30
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 7faaf06f7bd973b5f7449e296feeea0644beb315
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: 'release'
+      - name: Exact original source and model
+        run: |
+          test "$(git rev-parse HEAD)" = 7faaf06f7bd973b5f7449e296feeea0644beb315
+          Rscript scripts/payoff_b_radar_passage_decision_gate_20261129.R --synthetic-only
+          python - <<'PY'
+          from pathlib import Path
+          from hashlib import sha256
+          from scripts.payoff_b_radar_source_gate_20261122 import bounded_download
+          raw=bounded_download("https://ndownloader.figshare.com/files/47109769")
+          assert sha256(raw).hexdigest()=="1751ca4cd523d632368ba7fbb27987c2d6c1cc4c1a9c75b8c67255476d799900"
+          p=Path("outputs/private_original_rdata");p.mkdir(parents=True,exist_ok=True)
+          (p/"data_2003_2018.Rda").write_bytes(raw)
+          PY
+          Rscript scripts/payoff_b_radar_window_extract_private_20261124.R outputs/private_original_rdata/data_2003_2018.Rda outputs/private_original_rdata/private_radar_window.csv
+          Rscript scripts/payoff_b_radar_passage_decision_gate_20261129.R outputs/private_original_rdata/private_radar_window.csv outputs/radar_decision_gate
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: november-replay-radar
+          path: outputs/radar_decision_gate/*.csv
+          if-no-files-found: error
+          retention-days: 30
+  deer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: b194309c62fff241e2e3d0e6fbe3fd525d0f02dc
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.3.5 openpyxl==3.1.5
+      - name: Exact original workbook, fixed effects, full bootstrap, support-only discrimination
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+        run: |
+          test "$(git rev-parse HEAD)" = b194309c62fff241e2e3d0e6fbe3fd525d0f02dc
+          python - <<'PY'
+          import json,hashlib,urllib.request
+          from pathlib import Path
+          c=json.loads(Path("data/payoff_b_ortega_within_animal_contract_v2_20261122.json").read_text())
+          with urllib.request.urlopen(urllib.request.Request(c["source_url"],headers={"User-Agent":"PAYOFF-source-replay/1.0"}),timeout=60) as r:
+              raw=r.read(c["source_max_bytes"]+1)
+          assert len(raw)<=c["source_max_bytes"] and hashlib.sha256(raw).hexdigest()==c["source_sha256"]
+          Path("outputs").mkdir(exist_ok=True);Path("outputs/private_deer.xlsx").write_bytes(raw)
+          PY
+          python scripts/payoff_b_ortega_within_animal.py --source outputs/private_deer.xlsx --contract data/payoff_b_ortega_within_animal_contract_v2_20261122.json --output outputs/deer_replay.json
+          python scripts/payoff_b_deer_calendar_discrimination.py --source outputs/private_deer.xlsx --contract data/payoff_b_deer_calendar_discrimination_contract_20261122.json --support-only --output outputs/deer_calendar_support.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: november-replay-deer
+          path: |
+            outputs/deer_replay.json
+            outputs/deer_calendar_support.json
+          if-no-files-found: error
+          retention-days: 30
+  tit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 495af79135fb360216801d98b99028d3a76a5078
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.3.5 openpyxl==3.1.5
+      - name: Exact original source and frozen contrast
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+        run: |
+          test "$(git rev-parse HEAD)" = 495af79135fb360216801d98b99028d3a76a5078
+          python -m scripts.payoff_b_tit_pair_tracking_20261130 --synthetic-only
+          python -m scripts.payoff_b_tit_pair_tracking_20261130 --output outputs/tit_pair_tracking_20261130.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: november-replay-tit
+          path: outputs/tit_pair_tracking_20261130.json
+          if-no-files-found: error
+          retention-days: 30
