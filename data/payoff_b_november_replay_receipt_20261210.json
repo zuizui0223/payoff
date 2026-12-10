@@ -1,0 +1,180 @@
+{
+  "status": "PASS_NOVEMBER_SOURCE_TO_SCORE_REPLAY_SUBMISSION_HOLD",
+  "date": "2026-12-10",
+  "workflow_run": 48526292051,
+  "workflow_commit": "e36aaa3eea0caaa66b8e7990d3caf120f75f274d",
+  "absolute_tolerance": 1e-8,
+  "original_refs": {
+    "forest": "a03ca50e37dd8656e221a4bca3626a303586e774",
+    "radar": "7faaf06f7bd973b5f7449e296feeea0644beb315",
+    "deer": "e5cd3b5f556c07d40fd94aaab18feb5303a54b71",
+    "deer_calendar": "b194309c62fff241e2e3d0e6fbe3fd525d0f02dc",
+    "tit": "495af79135fb360216801d98b99028d3a76a5078"
+  },
+  "source_sha256": {
+    "forest": "8989bf98752cf23a6be237332e35c44abff5a39d2a00d5bd1f65cce732cf6199",
+    "radar": "1751ca4cd523d632368ba7fbb27987c2d6c1cc4c1a9c75b8c67255476d799900",
+    "deer": "2645420b74c8e2228eb555d14c755bba207c49ea72ecb2eff4c950892f743364",
+    "tit_workbooks": [
+      "53c5c4e0861759c2b33e5a95e1b734f83368875a67cff481353e22072fafb977",
+      "f6562a60c91b98b2c295afb1f07b1f9f8af5760a6e72c1375369a0daaedd0b28"
+    ]
+  },
+  "archive_checks": [
+    {
+      "name": "november-original-forest.zip",
+      "artifact_id": 15314140841,
+      "sha256": "87e194f53033283b0051225dceec023e5359130f311af6eb03260c86e4579686",
+      "crc_pass": true
+    },
+    {
+      "name": "november-original-radar.zip",
+      "artifact_id": 15314412342,
+      "sha256": "e2b329d890fa25c9b88a54504886de10ae3dcc55a09958d9c1a6e23a1902cc50",
+      "crc_pass": true
+    },
+    {
+      "name": "november-original-tit.zip",
+      "artifact_id": 15317289970,
+      "sha256": "468beea62dd7c916c147f1c06f88448ec47533e90b64fd56fff69a4f79df1760",
+      "crc_pass": true
+    },
+    {
+      "name": "november-original-deer-calendar.zip",
+      "artifact_id": 14749436161,
+      "sha256": "d2494232293db34f45df1bf980267f6c951c67ca4d833f3912ab3bbbd35a380a",
+      "crc_pass": true
+    },
+    {
+      "name": "november-replay-forest.zip",
+      "artifact_id": 16395675115,
+      "sha256": "3446cfc044d2fa659a1bfdd08fc0f5e6873720236bbb42292633dd819e83da86",
+      "crc_pass": true
+    },
+    {
+      "name": "november-replay-radar.zip",
+      "artifact_id": 16394029741,
+      "sha256": "865d2eeabe54fb5be994251e74aef0d9d0592c6d726bb63be9a025e06e3f371a",
+      "crc_pass": true
+    },
+    {
+      "name": "november-replay-tit.zip",
+      "artifact_id": 16394229159,
+      "sha256": "f994f791f32639103194c4864b217915d051be1cb42230d54066809f9c0d74a3",
+      "crc_pass": true
+    },
+    {
+      "name": "november-replay-deer.zip",
+      "artifact_id": 16393644595,
+      "sha256": "d44f855babdd3d5813732a15ba2fa0f93cd3a4bc3d2a8b68341bf9950a64a551",
+      "crc_pass": true
+    }
+  ],
+  "outputs": [
+    {
+      "lane": "forest",
+      "member": "payoff_b_modis_deadline_delay_grid_period.csv",
+      "rows": 98,
+      "columns": 22,
+      "cells": 2156,
+      "numeric_differences": 713,
+      "max_abs_difference": 2.000888343900442e-10,
+      "original_sha256": "057aa094c83a74ee3c07e92b9f813d6fde301b2ed428e7d4fc3486ade47b657d",
+      "replay_sha256": "48d6edb7c33f3fb268a023eee3526bb2b9a5665d4f513c190da8c048bb39cf02",
+      "byte_identical": false,
+      "passed": true
+    },
+    {
+      "lane": "forest",
+      "member": "payoff_b_modis_deadline_delay_grid_change.csv",
+      "rows": 49,
+      "columns": 11,
+      "cells": 539,
+      "numeric_differences": 202,
+      "max_abs_difference": 1.099120794378905e-14,
+      "original_sha256": "9e77c6f523f6b71a979309584ccaca9e9a66926e8296de8bf0a412ea2dc3b923",
+      "replay_sha256": "951705eab8b5baadbb2af2c85758a860e5050129a51b26bd6449e91775395517",
+      "byte_identical": false,
+      "passed": true
+    },
+    {
+      "lane": "radar",
+      "member": "radar_decision_gate_annual.csv",
+      "rows": 44,
+      "columns": 13,
+      "cells": 572,
+      "numeric_differences": 0,
+      "max_abs_difference": 0,
+      "sha256": "38a376316060d8c1b7fa5d3b81ed8aad6b2a42267f1e62395d5fcc387eacf041",
+      "byte_identical": true,
+      "passed": true
+    },
+    {
+      "lane": "radar",
+      "member": "radar_decision_gate_summary.csv",
+      "rows": 4,
+      "columns": 19,
+      "cells": 76,
+      "numeric_differences": 0,
+      "max_abs_difference": 0,
+      "sha256": "60ff685587dedf546c6c78d5cd362c908a774835c55efba94155b979525d8beb",
+      "byte_identical": true,
+      "passed": true
+    },
+    {
+      "lane": "tit",
+      "member": "tit_pair_tracking_20261130.json",
+      "cells": 212,
+      "numeric_differences": 0,
+      "max_abs_difference": 0,
+      "sha256": "d1d798302a27e85043207a5a51bcb4c434651518c1dcfe76e8c4327df4a0a88d",
+      "byte_identical": true,
+      "passed": true
+    },
+    {
+      "lane": "deer-calendar",
+      "original_member": "payoff_b_deer_calendar_support_20261122.json",
+      "replay_member": "deer_calendar_support.json",
+      "cells": 38,
+      "numeric_differences": 2,
+      "max_abs_difference": 3.552713678800501e-15,
+      "original_sha256": "6444cb4f59a49a9b3910509e894cbb4d040081e6bf3908446d4361e458b1ceba",
+      "replay_sha256": "c6a1e948feca127fd6e006b68459826bd3b49884b797cc707c3bf8390d10ad7f",
+      "byte_identical": false,
+      "passed": true
+    },
+    {
+      "lane": "deer",
+      "original_repo_path": "data/payoff_b_ortega_within_animal_result_20261122.json",
+      "replay_member": "deer_replay.json",
+      "original_and_replay_git_blob": "8934f5fbada2e909864bbd390a7f37da51b7d086",
+      "sha256": "6eb1c84bfe2a4f46df6d638e37705014c52059ebaedc44f232994a67710b97e4",
+      "byte_identical": true,
+      "passed": true
+    }
+  ],
+  "summary": {
+    "lanes": 4,
+    "jobs_passed": 4,
+    "outputs": 7,
+    "passed": 7,
+    "byte_identical": 4,
+    "numerically_matching": 3,
+    "max_abs_difference": 2.000888343900442e-10,
+    "sign_or_categorical_mismatches": 0
+  },
+  "internal_aggregate_audit_kit": {
+    "filename": "payoff_b_november_replay_audit_20261210.zip",
+    "sha256": "e55d78c8e8c2574d9ebe1434f2a57306cdd1b19e36290ac85b5c3e3df137f438",
+    "bytes": 34700,
+    "contains_raw_source_data": false
+  },
+  "limitations": [
+    "Re-execution of frozen analyses, not independent ecological replication.",
+    "Earlier radar leave-entire-year-out model not rerun here.",
+    "December raw satellite/weather preprocessing not fully reconstructed.",
+    "No new joint natural causal test; tit co-existence criterion remains unsupported, deer calendar-conditioned coefficient remains HOLD because VIF exceeds threshold.",
+    "Rights, durable review access, author review and submission files pending."
+  ],
+  "main_changed": false
+}

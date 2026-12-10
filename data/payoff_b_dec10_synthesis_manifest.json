@@ -427,7 +427,7 @@
     "joint natural causal test absent; decide theory-led submission scope",
     "full author review of proofs, citations, code and AI-assisted content",
     "full bibliography and priority review; source-policy and license checks",
-    "durable review-accessible source and full reproduction archive; 17 December score programs recovered and replayed, earlier November and original raw input normalization not replayed",
+    "durable review-accessible source and full reproduction archive; 17 December scoring programs and four November source-to-score lanes replayed; earlier radar leave-entire-year-out fit and December raw input normalization not rerun",
     "AI graphics/editor permission or compliant author-prepared figures",
     "anonymous double-spaced line-numbered review files"
   ],
@@ -473,5 +473,23 @@
     "status": "PASS_DECEMBER_LOCAL_SCORE_REPLAY_SUBMISSION_HOLD",
     "passed": 17,
     "byte_identical_outputs": 86
+  },
+  "november_source_replay": {
+    "receipt": "data/payoff_b_november_replay_receipt_20261210.json",
+    "report": "docs/PAYOFF_B_NOVEMBER_SOURCE_REPLAY_RESULTS_20261210.md",
+    "protocol": "docs/PAYOFF_B_NOVEMBER_SOURCE_REPLAY_PROTOCOL_20261210.md",
+    "workflow": ".github/workflows/payoff_november_source_replay.yml",
+    "run": 48526292051,
+    "status": "PASS_NOVEMBER_SOURCE_TO_SCORE_REPLAY_SUBMISSION_HOLD",
+    "summary": {
+      "lanes": 4,
+      "jobs_passed": 4,
+      "outputs": 7,
+      "passed": 7,
+      "byte_identical": 4,
+      "numerically_matching": 3,
+      "max_abs_difference": 2.000888343900442e-10,
+      "sign_or_categorical_mismatches": 0
+    }
   }
 }
