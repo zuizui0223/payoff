@@ -8,6 +8,20 @@ For binary early/late states, set S=(1−π)C_F+π C_M and B=max((1−π)C_F,π 
 
 Macro39 uses common differentiable convex posterior loss and deterministic lower bound; see theory/RESOURCE_INFORMATION_COMPLEMENTARITY.md for full proof, uptake thresholds, arbitrary-menu counterexample, and readiness plateau. The fixed-policy Wave31 sign identity does not follow from that constrained optimizer unless further assumptions about retained error are established. Arithmetic audits are not observations.
 
+### S1.1 Restricted common-bound bridge: proof and unequal-bound counterexample
+
+Use nested information I⊆J, m=E[H|I], n=E[H|J], E[n|I]=m and deterministic lower bound b. Set u_b=max(b,m), v_b=max(b,n), d_b=v_b−u_b. Since both u_b and v_b are J-measurable, the cross term E[(H−n)(v_b−u_b)] is zero. Hence individual risk gain
+
+\[
+G_b=E[(u_b-n)^2-(v_b-n)^2]=E[d_b^2+2d_b(n-v_b)].
+\]
+
+When n≥b the second term is zero. When n<b it is nonnegative because n−v_b≤0 and d_b≤0. With the old-informed partner initially choosing u_b, the baseline gap is zero and the new gap is E[d_b²], so 0≤ΔM_b≤G_b. For any two real numbers x≤y, max(b,y)−max(b,x) equals y−x for b≤x, y−b for x≤b≤y, and zero for b≥y. Applying this pointwise to m,n proves gap monotonicity under a common relaxation. Equality between gain and gap holds precisely when d_b(n−v_b)=0 almost surely. If both partners choose v_b after a shared refinement their gap is zero; if B already chose v_b before A's refinement, A's update changes the gap by −E[d_b²]. These claims use a shared realization of the initial (or refined) information, not merely equally accurate but independent signals.
+
+For offset-adjusted Gaussian activity densities with common center-specific shifts and fixed variances w_A²,w_B², the product integral divided by its value at identical centers is exp(−d_b²/[2(w_A²+w_B²)]). Under unilateral refinement from a common schedule, the expected normalized integral is weakly smaller at a relaxed bound because |d_b| weakly increases pointwise. This result does not follow for arbitrary distributions from a change in mean squared gap alone. Nor does it establish a fitness effect. The fixed-profile illustration is not an empirical estimate.
+
+When B instead has fixed bound c and shares only the original information, write w_c=max(c,m). The exact gap change is E[d_b²]+2E[(u_b−w_c)d_b]. By convexity of max and conditional expectation, k_b=E[d_b|I]≥0. Thus, for c≤b the cross term is nonnegative (w_c≤u_b), not necessarily zero. For c>b the cross term is nonpositive; the total can reverse. For fixed b, ΔM_b(c) is nonincreasing as c increases because w_c increases pointwise and k_b≥0. Example: H=110/130 equiprobable, m=120, n=112/128 equiprobable (q=.9), b=125, d_b=0/3, c=130. Old gap=25, new gap=(25+4)/2=14.5, change=−10.5; individual risk improves by 4.5. At shared b=125 the unilateral gap=4.5; at shared b=110 gap=64. This restricted analytical bridge does not subsume the post-target fixed-residual model or a game with endogenous actions. Arithmetic checks accompany this revision; no new biological data or fitted coefficients.
+
 ## S2. Environmental panel and forecast estimands
 
 The full historical November forest and radar analyses, 49 lead-delay cells and 582 forward-year radar predictions, remain available in the November draft. For the December panel use the Macro24 primary, not the more favorable maximum site or six-site speed sensitivity. Macro25 (same 6 sites,30 target-years) shows origin-only MSE 39.091 vs 38.425 trend and 26.750 historical median; projected origin 31.625 vs 26.750 median. Macro26 fixed 14-day wait yields +13.682 realized gain, +13.245 oracle cost, +26.927 excess-loss reduction. Macro27 linear wait gain 1.34734−.53257r, crossing 2.5299; quadratic +11.83327+1.84917r, no positive pooled crossing but four site crossings. These contrast fixed policy rankings, not adapted fitness.
@@ -39,3 +53,24 @@ Macro42 four-arm coefficient vector (−1,+1,+1,−1) for tight poor/tight rich/
 ## S5. Evidence and archive integrity
 
 Source reports, support and exact hashes in the ledger and manifest. Synthesis rechecked existing archive CRC and SHA256, not all original model execution or permission. Raw source redistribution depends on rights. Prior manuscript, all frozen results and main retained; new version not a submission.
+
+## S6. Numeric tables moved from the main article
+
+**Table S1.** Eighteen-destination environmental policy loss at assumed late/early ratio 4 and offset 14; equal-destination squared-day loss, not field fitness.
+
+| Policy | Loss |
+|---|---:|
+| Historical cost-aware climatology | 88.2462 |
+| Cost-aware trend | 123.0873 |
+| Fixed historical median | 129.6656 |
+| Cost-aware origin temperature | 135.2722 |
+| Symmetric origin temperature | 207.9824 |
+
+**Table S2.** Paired calendar-stage moments, within population-year, full valid annual-cycle archive. Different moment components, not fitted controller gains.
+
+| Stage | Retention | Output/input variance | Inherited ratio | Residual ratio |
+|---|---:|---:|---:|---:|
+| Fall | .401490 | 1.715347 | .161194 | 1.554153 |
+| Nonbreeding | −.012998 | .713616 | .000169 | .713447 |
+| Spring | .330454 | .500694 | .109200 | .391494 |
+

@@ -1,5 +1,5 @@
 {
-  "status": "INTEGRATED_DRAFT_NO_NEW_FITS_SUBMISSION_HOLD",
+  "status": "REVIEW_REVISED_THEORY_BRIDGE_NO_NEW_EMPIRICAL_FITS_SUBMISSION_HOLD",
   "date": "2026-12-10",
   "parent": "79267f56884c4118e95c0e63160d7a2ec3ad73c5",
   "scope": "All Macro24–42; earlier manuscript retained",
@@ -424,12 +424,12 @@
     ]
   },
   "blockers": [
-    "no joint natural causal test",
-    "unresolved Arctic source and earlier HOLDs",
-    "durable executable and source-permission archive",
-    "full bibliography and novelty review",
-    "final visual inspection and journal figure formatting",
-    "author review"
+    "joint natural causal test absent; decide theory-led submission scope",
+    "full author review of proofs, citations, code and AI-assisted content",
+    "full bibliography and priority review; source-policy and license checks",
+    "review-accessible durable executable archive including local scorers and expiring artifacts",
+    "AI graphics/editor permission or compliant author-prepared figures",
+    "anonymous double-spaced line-numbered review files"
   ],
   "main_changed": false,
   "figure_inputs": {
@@ -445,5 +445,26 @@
     "figures/payoff_b_dec10/figure3_policy_comparators.svg",
     "figures/payoff_b_dec10/figure4_retention_alignment.svg",
     "figures/payoff_b_dec10/figure5_resource_test.svg"
-  ]
+  ],
+  "review": {
+    "date": "2026-12-10",
+    "parent": "63ab8d23697bd9a3f036d74db48b05e9eb906e54",
+    "review_type": "internal reviewer-style critique, not external peer review",
+    "bridge": "common deterministic bound, shared initial forecast, squared loss, unilateral nested refinement; fixed Gaussian overlap illustration; unequal-bound counterexample",
+    "empirical_effects_refitted": 0,
+    "main_figures": 5,
+    "main_tables": 0,
+    "prior_art": [
+      "10.1038/s41559-019-0880-8",
+      "10.1093/icb/icaf034",
+      "10.1086/681988",
+      "10.1257/000282802762024610",
+      "10.1098/rspb.2020.0622",
+      "10.1093/beheco/arn023"
+    ],
+    "journal_guidelines": "https://www.journals.uchicago.edu/journals/an/instruct",
+    "brlik_concept_doi": "10.5281/zenodo.18175801",
+    "brlik_used_version_doi": "10.5281/zenodo.19821864",
+    "wigeon_paper_doi": "10.1186/s40462-021-00296-0"
+  }
 }

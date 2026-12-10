@@ -9,6 +9,8 @@ on:
       - 'figures/payoff_b_dec10/**'
       - 'scripts/render_payoff_dec10_figures.mjs'
       - 'scripts/audit_payoff_dec10_synthesis.py'
+      - 'scripts/audit_payoff_common_bound_bridge.py'
+      - 'docs/PAYOFF_B_DEC10_INTERNAL_REVIEW_20261210.md'
       - '.github/workflows/payoff_dec10_synthesis.yml'
 permissions:
   contents: read
@@ -25,12 +27,13 @@ jobs:
       - run: |
           mkdir -p "${{ runner.temp }}/payoff_dec10/manuscript" "${{ runner.temp }}/payoff_dec10/figures" "${{ runner.temp }}/payoff_dec10/docs" "${{ runner.temp }}/payoff_dec10/data" "${{ runner.temp }}/payoff_dec10/scripts"
           python scripts/audit_payoff_dec10_synthesis.py > "${{ runner.temp }}/payoff_dec10/audit.json"
+          python scripts/audit_payoff_common_bound_bridge.py > "${{ runner.temp }}/payoff_dec10/common_bound_audit.json"
           cp manuscript/PAYOFF_B_INFORMATION_ACTIONABILITY_DEC10_*.md "${{ runner.temp }}/payoff_dec10/manuscript/"
           cp manuscript/PAYOFF_B_INFORMATION_ACTIONABILITY_NOV29_*.md "${{ runner.temp }}/payoff_dec10/manuscript/"
           cp -r figures/payoff_b_dec10 figures/payoff_b_nov29 "${{ runner.temp }}/payoff_dec10/figures/"
-          cp docs/PAYOFF_B_DEC10_INTEGRATED_EVIDENCE_LEDGER_20261210.md "${{ runner.temp }}/payoff_dec10/docs/"
+          cp docs/PAYOFF_B_DEC10_INTEGRATED_EVIDENCE_LEDGER_20261210.md docs/PAYOFF_B_DEC10_INTERNAL_REVIEW_20261210.md "${{ runner.temp }}/payoff_dec10/docs/"
           cp data/payoff_b_dec10_synthesis_manifest.json "${{ runner.temp }}/payoff_dec10/data/"
-          cp scripts/render_payoff_dec10_figures.mjs scripts/audit_payoff_dec10_synthesis.py "${{ runner.temp }}/payoff_dec10/scripts/"
+          cp scripts/render_payoff_dec10_figures.mjs scripts/audit_payoff_dec10_synthesis.py scripts/audit_payoff_common_bound_bridge.py "${{ runner.temp }}/payoff_dec10/scripts/"
           python - "${{ runner.temp }}/payoff_dec10" <<'PY'
           import json, pathlib, shutil, sys
           out=pathlib.Path(sys.argv[1])
@@ -40,7 +43,7 @@ jobs:
           for p in m["figure_inputs"].values():
               p=pathlib.Path(p); q=out/p; q.parent.mkdir(parents=True,exist_ok=True); shutil.copyfile(p,q)
           PY
-          (cd "${{ runner.temp }}/payoff_dec10" && node scripts/render_payoff_dec10_figures.mjs && python scripts/audit_payoff_dec10_synthesis.py > package_audit.json)
+          (cd "${{ runner.temp }}/payoff_dec10" && node scripts/render_payoff_dec10_figures.mjs && python scripts/audit_payoff_dec10_synthesis.py > package_audit.json && python scripts/audit_payoff_common_bound_bridge.py > package_common_bound_audit.json && cmp common_bound_audit.json package_common_bound_audit.json)
       - uses: actions/upload-artifact@v4
         with:
           name: payoff-dec10-synthesis
