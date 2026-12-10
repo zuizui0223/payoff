@@ -143,7 +143,7 @@ Limitations are consequential. No dataset jointly measures the decision-time inf
 
 More accurate individual tracking is not equivalent to improved ecological synchrony. Under an ideal fixed-correction model, forecast overlap and retained error determine whether a one-partner information gain increases the timing gap. Under a separate one-sided convex timing model, the value of richer information increases weakly when earlier actions become feasible. The data distinguish prediction, timing retention, dispersion and alignment, and locate the missing joint causal tests. These are conditional predictions for seasonal ecology rather than a universal confirmed adaptive mechanism.
 
-## Tables and figure plan
+## Tables and figures (development previews)
 
 **Table 1.** Eighteen-destination environmental policy loss at assumed late/early ratio 4 and offset 14; equal-destination squared-day loss, not field fitness.
 
@@ -166,13 +166,17 @@ More accurate individual tracking is not equivalent to improved ecological synch
 **Figure 1.** Existing Wave31 conditional mismatch sign surface (development SVG retained): two nested-information cases, α_A and α_B. No biological prevalence estimate.
 ![Conditional sign boundary](../figures/payoff_b_nov29/figure1_wave31_sign.svg)
 
-**Figure 2 (planned, not yet rendered).** Resource feasibility and cue precision: timing projection, binary risk surface and 2×2 interaction. Synthetic inputs labeled.
+**Figure 2.** Resource feasibility and cue precision: free cue-value curves and fixed binary risk witness. Synthetic inputs labeled.
+![Resource feasibility and information](../figures/payoff_b_dec10/figure2_resource_cue.svg)
 
-**Figure 3 (planned).** Matched environmental policies (Table 1 and full twelve-cell comparator); no mixing of source-local forecasts with observable origin-only policies.
+**Figure 3.** Matched environmental policies (Table 1 and full twelve-cell comparator); no mixing of source-local forecasts with observable origin-only policies.
+![Environmental policy comparators](../figures/payoff_b_dec10/figure3_policy_comparators.svg)
 
-**Figure 4 (planned).** Calendar retention/dispersion and separate wigeon phase results with sample units and the peer-adjusted sensitivity. Separate panels, not combined effect sizes.
+**Figure 4.** Calendar retention/dispersion and separate wigeon phase results with sample units and the peer-adjusted sensitivity. Separate panels, not combined effect sizes.
+![Timing retention and dispersion](../figures/payoff_b_dec10/figure4_retention_alignment.svg)
 
-**Figure 5 (planned).** Evidence and direct test: separate food-access early-departure bounds, proxy moderator failures and independent factorial design. No implied causal arrows from unrelated datasets.
+**Figure 5.** Food-access early-departure bounds and proposed independent factorial design. Proxy moderator failures reported in text; no implied causal arrows from unrelated datasets.
+![Resource access and joint test](../figures/payoff_b_dec10/figure5_resource_test.svg)
 
 ## Selected source identities and literature (development bibliography)
 
@@ -195,4 +199,4 @@ More accurate individual tracking is not equivalent to improved ecological synch
 
 See November 29 manuscript and supplement for full earlier source links, and companion evidence ledger for each added result, non-admitted result and source. No new source identity or journal priority claim inferred from publication titles.
 
-**Submission HOLD.** This is a complete alternative narrative draft, not submission-ready typesetting. Remaining: source/permission and full bibliography review, durable executable archive including uncommitted scorers, figure rendering/inspection, author review, and decision on whether the theory-led scope is sufficient without direct empirical tests. Prior manuscripts, source data and main unchanged.
+**Submission HOLD.** This is a complete alternative narrative draft, not submission-ready typesetting. Remaining: source/permission and full bibliography review, durable executable archive including uncommitted scorers, final figure inspection and journal formatting, author review, and decision on whether the theory-led scope is sufficient without direct empirical tests. Prior manuscripts, source data and main unchanged.

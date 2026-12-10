@@ -428,8 +428,22 @@
     "unresolved Arctic source and earlier HOLDs",
     "durable executable and source-permission archive",
     "full bibliography and novelty review",
-    "four planned figures not rendered",
+    "final visual inspection and journal figure formatting",
     "author review"
   ],
-  "main_changed": false
+  "main_changed": false,
+  "figure_inputs": {
+    "m30": "data/payoff_macro30_eighteen_site_cost_aware_results_20261208.json",
+    "m35": "data/payoff_macro35_retention_decomposition_results_20261209.json",
+    "m36": "data/payoff_macro36_environment_alignment_results_20261209.json",
+    "m38": "data/payoff_macro38_resource_deadline_results_20261209.json",
+    "m39": "data/payoff_macro39_resource_information_results_20261210.json",
+    "m42": "data/payoff_macro42_factorial_identification_results_20261210.json"
+  },
+  "figure_files": [
+    "figures/payoff_b_dec10/figure2_resource_cue.svg",
+    "figures/payoff_b_dec10/figure3_policy_comparators.svg",
+    "figures/payoff_b_dec10/figure4_retention_alignment.svg",
+    "figures/payoff_b_dec10/figure5_resource_test.svg"
+  ]
 }
