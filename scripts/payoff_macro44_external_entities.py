@@ -8,6 +8,7 @@ PINS={
 'taxonomicData.csv':'urn:uuid:6e32c5b6-94d4-480c-824c-0515d5771e2f',
 'simulationKnownVsRandom.R':'urn:uuid:c996129d-d1ab-4c30-8b5a-2968fbe7ea96'}
 DOI='doi:10.5063/F12J69B2'
+PIN_MD5={'phenologyData.csv':'5dc81a0fa263d5dd601ec27a109383ed','lifeHistoryData.csv':'b72c042fd027751551e5c668527457bb','taxonomicData.csv':'d88a80df3ffbe600e5fc3db6101f76db','simulationKnownVsRandom.R':'3e9b8abe23f885847a977297d68a7f49'}
 out=Path(sys.argv[1]);out.mkdir(parents=True,exist_ok=False)
 rec={'status':'HOLD','effects_fitted':0,'files':[],'requests':[]}
 def get(url,cap=16000000):
@@ -35,7 +36,9 @@ try:
         def vals(k):return [x.text for x in t.iter() if x.tag.split('}')[-1]==k]
         assert vals('identifier')==[pid],vals('identifier')
         assert 'public' in vals('subject') and 'read' in vals('permission'),'not public'
-        assert vals('archived') in (['false'],[]),'archived'
+        assert vals('archived')==['false'],'archived'
+        assert vals('fileName')==[name] and vals('formatId')==['text/csv']
+        assert vals('authoritativeMemberNode')==['urn:node:KNB']
         chk=next(x for x in t.iter() if x.tag.split('}')[-1]=='checksum')
         # Membership and filename were established by the exact checksum-verified EML.
         by[pid]={'id':pid,'fileName':name,'isPublic':True,'archived':False,'isDocumentedBy':[DOI],
@@ -47,11 +50,11 @@ try:
         assert d['isPublic'] is True and not d.get('archived',False)
         assert d['fileName']==name,(name,d['fileName'])
         assert DOI in d.get('isDocumentedBy',[]),(pid,'not linked to pinned DOI')
-        assert d['checksumAlgorithm'] in ('MD5','SHA-1','SHA-256'),d['checksumAlgorithm']
+        assert d['checksumAlgorithm']=='MD5' and d['checksum']==PIN_MD5[name],(name,'source checksum drift')
     src=out/'source';src.mkdir()
     for name,pid in PINS.items():
         d=by[pid]
-        raw=get('https://cn.dataone.org/cn/v2/resolve/'+urllib.parse.quote(pid,safe=''))
+        raw=get(('https://knb.ecoinformatics.org/knb/d1/mn/v2/object/' if name=='phenologyData.csv' else 'https://cn.dataone.org/cn/v2/resolve/')+urllib.parse.quote(pid,safe=''))
         digest=hashlib.new(d['checksumAlgorithm'].lower().replace('-',''),raw).hexdigest()
         assert digest.lower()==d['checksum'].lower(),(name,'checksum mismatch')
         (src/name).write_bytes(raw)
