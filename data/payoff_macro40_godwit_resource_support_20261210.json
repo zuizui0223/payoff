@@ -1,0 +1,99 @@
+{
+  "status": "PASS_SUPPORT_NO_NEW_SCORES",
+  "date": "2026-12-10",
+  "design_commit": "b97c2bde5d50ff63b922763c20095646c2398dc9",
+  "source": {
+    "paper_doi": "10.1038/s41467-018-06673-5",
+    "archive_doi": "10.5281/zenodo.1051134",
+    "repository": "eldarrak/Godwits_worms_and_climate_change",
+    "ref": "4320ecc9c9debafa175d298f8c0c629efcc14de3",
+    "members": [
+      [
+        "data/Lugworms.csv",
+        "be9f325d6bc03bbf95616cd5bde7d771d53580c9",
+        "925fdad4faa8a7a173cf201200395a7a782e74a04df284681752595686d5f010",
+        21
+      ],
+      [
+        "data/Arrivals_Khat.csv",
+        "343bd49d7af65e474143bc0e135b57ac8698d585",
+        "f14bec123032e5c2accea0d0d2b07ad2d2e8cc9ae7d186dc56ecf95a2bb4d088",
+        22
+      ],
+      [
+        "results/Snow_remote.csv",
+        "ddd8c0f8369419265f17ff95ce045d2fc50a00da",
+        "fd7e5a153dfb9be72293c32e7effe6778c8d41afa4ea325f1ecd954cfce303ba",
+        36
+      ],
+      [
+        "results/Arrivals_migration_model.csv",
+        "b03620ea7854e393d977d613b989fa3312da3db0",
+        "e04060b138908d73a261c67b7a16facac7e4d1f3459d740952ffb3c480d8ed12",
+        24
+      ],
+      [
+        "data/Snow_ground.csv",
+        "5a414c4e48420bf9dd323a14b434bbd8cc73da55",
+        "558a88f7961ac578aee57ce6c285c5b8968738369695e94bd445084069010f83",
+        17
+      ],
+      [
+        "data/lugworm_densities_two_sites.csv",
+        "6fa2fb00bafe5874f837ccdc8e59e4613db29a38",
+        "94810ea4b61efd23c15ca683a152bb061b546eb206d927f35274a69b0cc65633",
+        7
+      ]
+    ]
+  },
+  "scope": {
+    "year_range": [
+      1996,
+      2016
+    ],
+    "matched_years": 20,
+    "missing_years": [
+      1999
+    ],
+    "date_discrepancies": 0,
+    "primary": {
+      "rank": 8,
+      "residual_df": 12,
+      "early_years": 10,
+      "late_years": 10,
+      "early_high_low_resource": [
+        5,
+        5
+      ],
+      "late_high_low_resource": [
+        6,
+        4
+      ]
+    },
+    "south": {
+      "rank": 8,
+      "residual_df": 12,
+      "early_years": 11,
+      "late_years": 9,
+      "early_high_low_resource": [
+        4,
+        7
+      ],
+      "late_high_low_resource": [
+        7,
+        2
+      ]
+    },
+    "no_wadden": {
+      "rank": 7,
+      "residual_df": 13
+    },
+    "linear": {
+      "rank": 6,
+      "residual_df": 14
+    }
+  },
+  "script_sha256": "f00896d35ec30e1fdd9e2b3d70e7cb9c89184baa9836492d046fbd980390f4f0",
+  "support_sha256": "7a943e9271a8801b6c0500979151ec0bd246440ec7be2fef4fa7adaa797920d0",
+  "notes": "All six local tables match pinned Git blob byte identities. Source code inspected before design. Four declared model support gates pass. No outcome coefficients scored before this receipt. Annual observational panel, not individual trajectories or causal information test."
+}
