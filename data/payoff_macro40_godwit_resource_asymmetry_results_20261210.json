@@ -1,0 +1,144 @@
+{
+  "status": "COMPLETE_DESCRIPTIVE_ANNUAL_ASYMMETRY_TEST",
+  "date": "2026-12-10",
+  "design_commit": "b97c2bde5d50ff63b922763c20095646c2398dc9",
+  "support_commit": "3746640ef8b09d5b5d0967a9530e726e1a115aec",
+  "source": {
+    "paper_doi": "10.1038/s41467-018-06673-5",
+    "archive_doi": "10.5281/zenodo.1051134",
+    "repository": "eldarrak/Godwits_worms_and_climate_change",
+    "ref": "4320ecc9c9debafa175d298f8c0c629efcc14de3",
+    "verified_git_blobs": 6
+  },
+  "scope": {
+    "years": 20,
+    "range": [
+      1996,
+      2016
+    ],
+    "missing": [
+      1999
+    ],
+    "early": 10,
+    "late": 10
+  },
+  "definition": "Signed snowmelt anomaly residual from matched-sample linear year trend; standardized log prey density; arrival first recorded date at Khatanga. Contrast = early_resource - late_resource. Positive predicted under the directional-resource working hypothesis, not logically entailed for this observational proxy by Macro39.",
+  "fields": [
+    "model",
+    "early_resource",
+    "late_resource",
+    "contrast",
+    "partial_r2",
+    "loo_min",
+    "loo_max",
+    "loo_positive",
+    "loo_n"
+  ],
+  "rows": [
+    [
+      "primary_range_wide",
+      -0.18349055349916332,
+      0.6625942109329903,
+      -0.8460847644321536,
+      0.07174816307976806,
+      -1.2821869160213508,
+      0.25636502596006633,
+      1,
+      20
+    ],
+    [
+      "south_proxy",
+      0.10620032721767972,
+      -0.49318026950413124,
+      0.599380596721811,
+      0.11504772740968253,
+      -0.17185969235806048,
+      1.0173971440348866,
+      19,
+      20
+    ],
+    [
+      "no_wadden",
+      -0.16017177822008066,
+      0.6919904575567666,
+      -0.8521622357768472,
+      0.06961217048186599,
+      -1.0846817700421436,
+      0.3044530443678843,
+      1,
+      20
+    ]
+  ],
+  "linear": {
+    "interaction": 0.04111575234398538,
+    "partial_r2": 0.0026209074433144472,
+    "loo_min": -0.014270980470563804,
+    "loo_max": 0.11242807809670997,
+    "loo_positive": 16,
+    "loo_n": 20
+  },
+  "primary_slopes": [
+    [
+      -1,
+      0.13465450287658465,
+      -0.4038397384800559
+    ],
+    [
+      0,
+      -0.04883605062257868,
+      0.2587544724529344
+    ],
+    [
+      1,
+      -0.232326604121742,
+      0.9213486833859248
+    ]
+  ],
+  "south_slopes": [
+    [
+      -1,
+      -0.1040286446872932,
+      0.9557243641989905
+    ],
+    [
+      0,
+      0.0021716825303865176,
+      0.46254409469485935
+    ],
+    [
+      1,
+      0.10837200974806624,
+      -0.030636174809271888
+    ]
+  ],
+  "posthoc_proxy_diagnostic": {
+    "raw_correlation": 0.8937483500213209,
+    "detrended_correlation": 0.833569093710733,
+    "sign_disagreement_years": [
+      2002,
+      2003,
+      2014
+    ],
+    "note": "Descriptive, not evidence that spatial scale itself causally changes response."
+  },
+  "audit": {
+    "models": 4,
+    "loo_fits": 80,
+    "loo_hold": 0,
+    "primary_rank": 8,
+    "primary_df": 12,
+    "primary_scaled_condition_number": 3.5249569848433744,
+    "source_date_mismatches": 0,
+    "script_git_blob": "29e7ebfb289a56e00c45a08cd8b91dceb17e35df",
+    "two_json_outputs_and_stdout_byte_identical": true,
+    "zip_crc": true
+  },
+  "hashes": {
+    "script": "f00896d35ec30e1fdd9e2b3d70e7cb9c89184baa9836492d046fbd980390f4f0",
+    "support": "7a943e9271a8801b6c0500979151ec0bd246440ec7be2fef4fa7adaa797920d0",
+    "results": "3185ffc5384911744abf36cf371f85e26111fe9e1b305f294d0e824315e4c68b",
+    "stdout": "4562b8becc08f871f90d4a428a3b1f6cbf323c63ad4bcefb7effeb4415853e68",
+    "zip": "e785a80708b3d2363698ec5526ad99a5953283e43facf3dd6fc552d7c9b5cc6d"
+  },
+  "limitations": "Small single-flyway annual panel, first observed arrival not individual tracking, prey-density proxy not individual readiness, no cue quality, no optimality or fitness. Prey sampling availability at departure not established. Full-sample detrending is retrospective, Wadden arrival and snow series are source estimates. Primary prediction not supported; proxy sign reversal, neither LOO range excludes zero. No independent causal or direct theoretical test; no main merge, no raw source redistribution."
+}
