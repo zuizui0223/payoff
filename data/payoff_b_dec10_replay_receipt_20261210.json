@@ -1,0 +1,162 @@
+{
+  "status": "PASS_DECEMBER_LOCAL_SCORE_REPLAY_SUBMISSION_HOLD",
+  "date": "2026-12-10",
+  "review_parent": "830bf30abeae1aa9f6c7d6191b1b324981afa3dc",
+  "review_zip_sha256": "857cab4e79f99fb8a008b9556f7f12538d9c4525060c4b1de69bb055932e7b75",
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "pyproj": "3.7.2",
+    "blas_threads": 1
+  },
+  "archive_integrity": {
+    "verified_dependency_zips": 25,
+    "verified_review_zip": 1,
+    "CRC": true,
+    "sha256": true
+  },
+  "scores": {
+    "attempted": 17,
+    "passed": 17,
+    "byte_identical_outputs": 86,
+    "files_by_macro": [
+      [
+        24,
+        4
+      ],
+      [
+        25,
+        3
+      ],
+      [
+        26,
+        7
+      ],
+      [
+        27,
+        8
+      ],
+      [
+        28,
+        8
+      ],
+      [
+        29,
+        11
+      ],
+      [
+        30,
+        11
+      ],
+      [
+        33,
+        4
+      ],
+      [
+        34,
+        4
+      ],
+      [
+        35,
+        2
+      ],
+      [
+        36,
+        3
+      ],
+      [
+        37,
+        3
+      ],
+      [
+        38,
+        9
+      ],
+      [
+        39,
+        2
+      ],
+      [
+        40,
+        2
+      ],
+      [
+        41,
+        2
+      ],
+      [
+        42,
+        3
+      ]
+    ],
+    "aggregate_replays": [
+      29,
+      30
+    ],
+    "excluded": [
+      {
+        "macro": 31,
+        "status": "HOLD_SOURCE",
+        "reason": "HTTP401; no scored data"
+      },
+      {
+        "macro": 32,
+        "status": "SOURCE_ONLY",
+        "reason": "source acquisition not analysis"
+      }
+    ]
+  },
+  "scratch_path_adapters": [
+    24,
+    29
+  ],
+  "theory_review": {
+    "exact_common_bound": [
+      682,
+      660,
+      21142
+    ],
+    "receipt_match": true,
+    "figure_renderer_executed": true,
+    "source_pins_checked": 51
+  },
+  "hashes": {
+    "driver": "587e57d66c7479a0d6ab72d8afc58166d089a13da6274db351d1383d7e96e236",
+    "driver_git_blob": "c6869866159d833724484b257c87e76712f3827c",
+    "detailed_receipt": "e6a3ed232e87c4eeb36b29490219a86cfcd1f2101c17a4518afe99d8bd8826bb",
+    "inventory": "f1e47fc622ec8c97ba6bce208a4cd43a73b407075c5ccfdd21385297cb42b3ec",
+    "internal_kit": "3215188fd8b07f1f9d4339bd5e60e91ec7c78157c7026f52a250495c273362b5"
+  },
+  "kit": {
+    "name": "payoff_b_dec10_internal_replay_kit.zip",
+    "bytes": 7646886,
+    "included_archives": 21,
+    "separate_source_archives": [
+      [
+        "macro32-global-tracking-complete.zip",
+        16272346844
+      ],
+      [
+        "macro36-wigeon-two-surface.zip",
+        10785655358
+      ],
+      [
+        "macro36-wigeon-predictive-connectivity.zip",
+        10902930534
+      ],
+      [
+        "macro38-resource-source-v2.zip",
+        16290072655
+      ],
+      [
+        "macro41-individual-fuel-source.zip",
+        16376432623
+      ]
+    ],
+    "separate_godwit_csvs": 6,
+    "public_release": false
+  },
+  "limitations": "Score replay from archived inputs and fixed support, not a fresh provider-to-input reconstruction, not independent biological replication. Macro24 only final site score and later full cost-aware panel verified; earlier 18-site OLS aggregation and November forest/radar/deer/tit raw-to-score not rerun. Wigeon uses calibrated phase artifacts; v3 Brlik version retained. Missing source rights, durable review access, author/AI figure clearance and direct joint causal test remain. No model changes or main merge."
+}

@@ -1,0 +1,495 @@
+{
+  "status": "REVIEW_REVISED_THEORY_BRIDGE_NO_NEW_EMPIRICAL_FITS_SUBMISSION_HOLD",
+  "date": "2026-12-10",
+  "parent": "79267f56884c4118e95c0e63160d7a2ec3ad73c5",
+  "scope": "All Macro24–42; earlier manuscript retained",
+  "source_report_and_data_pins": [
+    {
+      "path": "data/payoff_macro24_eighteen_holdout_scores_20261206.json",
+      "git_blob": "d8783452a70893be65f9ee85cda05033fbb7bbac",
+      "bytes": 20067
+    },
+    {
+      "path": "data/payoff_macro24_final_holdout_support_20261206.json",
+      "git_blob": "1dc7d9179b5e41e899b3a165622e7ccc6f08e5c8",
+      "bytes": 1584
+    },
+    {
+      "path": "data/payoff_macro25_origin_only_results_20261206.json",
+      "git_blob": "4f94416a64ea9c781beda063d76eb3e7813eee31",
+      "bytes": 5363
+    },
+    {
+      "path": "data/payoff_macro26_deadline_support_20261206.json",
+      "git_blob": "18bf67490b6a5b4d44978fba453cbd1a971af864",
+      "bytes": 663
+    },
+    {
+      "path": "data/payoff_macro26_decision_deadline_results_20261206.json",
+      "git_blob": "9596b95773f16c706ba6d7f64878ef4f0e54b182",
+      "bytes": 4291
+    },
+    {
+      "path": "data/payoff_macro27_asymmetric_cost_results_20261207.json",
+      "git_blob": "de279d6fac5fdc02c9975a6d53a205fdb62d1164",
+      "bytes": 5123
+    },
+    {
+      "path": "data/payoff_macro28_cost_aware_policy_results_20261207.json",
+      "git_blob": "ec242fa023fbd3d5f51910d255339509b1a21585",
+      "bytes": 7707
+    },
+    {
+      "path": "data/payoff_macro28_cost_aware_support_20261207.json",
+      "git_blob": "c7c6b098732bf1beed64c764451dd21f7fa239fb",
+      "bytes": 1035
+    },
+    {
+      "path": "data/payoff_macro29_cost_aware_support_20261207.json",
+      "git_blob": "6927e4424040c01670e52774f6655dbec219d467",
+      "bytes": 1093
+    },
+    {
+      "path": "data/payoff_macro29_ten_site_cost_aware_results_20261207.json",
+      "git_blob": "1e1066845864be498af57964d6f84bf0f10b1356",
+      "bytes": 3652
+    },
+    {
+      "path": "data/payoff_macro30_cost_aware_support_20261208.json",
+      "git_blob": "f415d4a5f9213a4f882389aea10a3b9c591a0412",
+      "bytes": 1037
+    },
+    {
+      "path": "data/payoff_macro30_eighteen_site_cost_aware_results_20261208.json",
+      "git_blob": "76d269176874b9abf7011f9bdafc8bad71681aeb",
+      "bytes": 7573
+    },
+    {
+      "path": "data/payoff_macro31_public_manifest_20261209.json",
+      "git_blob": "11ade1a6b073cc367a8b99ce17def72d9304d987",
+      "bytes": 2586
+    },
+    {
+      "path": "data/payoff_macro33_stage_predictability_results_20261209.json",
+      "git_blob": "eccfc945b748fa76996f56afb342fa992a580a96",
+      "bytes": 6343
+    },
+    {
+      "path": "data/payoff_macro33_stage_support_20261209.json",
+      "git_blob": "b689bf6aa6832f734b3f94cd469ab3c9d550a3b3",
+      "bytes": 2359
+    },
+    {
+      "path": "data/payoff_macro34_partial_pooling_results_20261209.json",
+      "git_blob": "205041b37bd644e5d3bf2ffb1b95ac71dc776123",
+      "bytes": 8573
+    },
+    {
+      "path": "data/payoff_macro34_partial_pooling_support_20261209.json",
+      "git_blob": "3057d39751383d9f440b2badd886e2c8b01cf75b",
+      "bytes": 1692
+    },
+    {
+      "path": "data/payoff_macro35_retention_decomposition_results_20261209.json",
+      "git_blob": "9551ada1078e7389ba9d82002c2a29e8b8838f2c",
+      "bytes": 5506
+    },
+    {
+      "path": "data/payoff_macro35_retention_support_20261209.json",
+      "git_blob": "f1b6648e07e78a1a829ba829f2a96aae56c8f33c",
+      "bytes": 1650
+    },
+    {
+      "path": "data/payoff_macro36_environment_alignment_results_20261209.json",
+      "git_blob": "c225bfd432e628963ed35e7f95b5c79e9939804c",
+      "bytes": 7404
+    },
+    {
+      "path": "data/payoff_macro36_environment_alignment_support_20261209.json",
+      "git_blob": "e94ad205119a743f279a99f1682eec92f6077f07",
+      "bytes": 1358
+    },
+    {
+      "path": "data/payoff_macro37_songbird_anomaly_results_20261209.json",
+      "git_blob": "6533a7aadc5cbc7269d3f3e4e394835cb03bf02d",
+      "bytes": 5694
+    },
+    {
+      "path": "data/payoff_macro37_songbird_anomaly_support_20261209.json",
+      "git_blob": "092e0bbf96b4e3929460bca486d74661cfbaebe2",
+      "bytes": 1933
+    },
+    {
+      "path": "data/payoff_macro38_resource_deadline_results_20261209.json",
+      "git_blob": "062f06bdbb6ce5ee5f625684ceb35351f9c63d67",
+      "bytes": 6119
+    },
+    {
+      "path": "data/payoff_macro39_resource_information_results_20261210.json",
+      "git_blob": "02dfe909c945728b52f61cb5e6cf3821c7653d2a",
+      "bytes": 2154
+    },
+    {
+      "path": "data/payoff_macro40_godwit_resource_asymmetry_results_20261210.json",
+      "git_blob": "2bb8bf7cd76f087cd2dadc785197f5c9beae2862",
+      "bytes": 4106
+    },
+    {
+      "path": "data/payoff_macro40_godwit_resource_support_20261210.json",
+      "git_blob": "0fa5b626612ac99183e321717d75c41355566dbf",
+      "bytes": 2782
+    },
+    {
+      "path": "data/payoff_macro41_individual_fuel_results_20261210.json",
+      "git_blob": "16010c893a32b43f8c9eab848afd3d980cc026ed",
+      "bytes": 3808
+    },
+    {
+      "path": "data/payoff_macro41_individual_fuel_support_20261210.json",
+      "git_blob": "ca572a5562fe261fdb1939c0545107e142e4f37c",
+      "bytes": 1939
+    },
+    {
+      "path": "data/payoff_macro42_factorial_identification_results_20261210.json",
+      "git_blob": "a4482305f3f1e2388b36b8aabdf729e786a71e10",
+      "bytes": 4890
+    },
+    {
+      "path": "docs/PAYOFF_B_MACRO24_COMPLETE_HOLDOUT_RESULTS_20261206.md",
+      "git_blob": "794e0fcebe6a0ab3947add046646365935545722",
+      "bytes": 4557
+    },
+    {
+      "path": "docs/PAYOFF_B_MACRO25_ORIGIN_ONLY_RESULTS_20261206.md",
+      "git_blob": "f5770567b744294b2da9de454bc1b32546e10a94",
+      "bytes": 4174
+    },
+    {
+      "path": "docs/PAYOFF_B_MACRO26_DECISION_DEADLINE_RESULTS_20261206.md",
+      "git_blob": "5fc348f949f0ab3ab377a7ae96297180cc1ca979",
+      "bytes": 3469
+    },
+    {
+      "path": "docs/PAYOFF_B_MACRO27_ASYMMETRIC_COST_RESULTS_20261207.md",
+      "git_blob": "235419feca5a598f27f5ce2e9a534e963a219ddb",
+      "bytes": 3302
+    },
+    {
+      "path": "docs/PAYOFF_B_MACRO28_COST_AWARE_POLICY_RESULTS_20261207.md",
+      "git_blob": "7ecb76720cce9be0645caf99eac6e7a0fb273990",
+      "bytes": 4052
+    },
+    {
+      "path": "docs/PAYOFF_B_MACRO29_TEN_SITE_RESULTS_20261207.md",
+      "git_blob": "845749591ac8afd99f3a7c47749c6bfa3de35dca",
+      "bytes": 2517
+    },
+    {
+      "path": "docs/PAYOFF_B_MACRO30_COMPLETE_COST_AWARE_RESULTS_20261208.md",
+      "git_blob": "d935d2cd1fd4999d96de23ef1751df88d117fdf8",
+      "bytes": 4901
+    },
+    {
+      "path": "docs/PAYOFF_B_MACRO31_SOURCE_HOLD_20261209.md",
+      "git_blob": "30c5498baca2f42f6d255488737dc38f13caa711",
+      "bytes": 1767
+    },
+    {
+      "path": "docs/PAYOFF_B_MACRO32_SOURCE_RESUME_20261209.md",
+      "git_blob": "ca9ad3952b55e72f863c2e062d383bd70fe866b0",
+      "bytes": 1424
+    },
+    {
+      "path": "docs/PAYOFF_B_MACRO33_STAGE_PREDICTABILITY_RESULTS_20261209.md",
+      "git_blob": "f772a4d832676b62c593f75e3a6e859c17003c40",
+      "bytes": 4114
+    },
+    {
+      "path": "docs/PAYOFF_B_MACRO34_PARTIAL_POOLING_RESULTS_20261209.md",
+      "git_blob": "412b1af3d70083a9e57c1bdbb582cd44fa7a937e",
+      "bytes": 4688
+    },
+    {
+      "path": "docs/PAYOFF_B_MACRO35_RETENTION_DECOMPOSITION_RESULTS_20261209.md",
+      "git_blob": "95675f9c2c27cc78da3095d44b1aa4dfa25f3fb4",
+      "bytes": 4243
+    },
+    {
+      "path": "docs/PAYOFF_B_MACRO36_ENVIRONMENT_ALIGNMENT_RESULTS_20261209.md",
+      "git_blob": "ca76ca46f935b9228c15981a8cc67ee9d8eea5b7",
+      "bytes": 4965
+    },
+    {
+      "path": "docs/PAYOFF_B_MACRO37_SONGBIRD_ANOMALY_RESULTS_20261209.md",
+      "git_blob": "33f84ee7e5445c7a3e15c3ecefa19cf2ab72200b",
+      "bytes": 5086
+    },
+    {
+      "path": "docs/PAYOFF_B_MACRO38_RESOURCE_DEADLINE_RESULTS_20261209.md",
+      "git_blob": "41d76d8b6990b74bd79e4a85718aa1de15cec335",
+      "bytes": 4910
+    },
+    {
+      "path": "docs/PAYOFF_B_MACRO40_GODWIT_RESOURCE_ASYMMETRY_RESULTS_20261210.md",
+      "git_blob": "cae9a8d75f35dbec7261e5a86fbb8485ba9c7a79",
+      "bytes": 3819
+    },
+    {
+      "path": "docs/PAYOFF_B_MACRO41_INDIVIDUAL_FUEL_RESULTS_20261210.md",
+      "git_blob": "22a144d32ad832116c4298a6352b2f69267b84d7",
+      "bytes": 3908
+    },
+    {
+      "path": "docs/PAYOFF_B_MACRO42_FACTORIAL_IDENTIFICATION_RESULTS_20261210.md",
+      "git_blob": "b083ef7957cdf32f98fb27fcecc3fecc8b1c307c",
+      "bytes": 4300
+    },
+    {
+      "path": "manuscript/PAYOFF_B_INFORMATION_ACTIONABILITY_NOV29_INTEGRATED.md",
+      "git_blob": "2890c1c2a0198fb877556574ac550f67d95adfe2",
+      "bytes": 35121
+    },
+    {
+      "path": "manuscript/PAYOFF_B_INFORMATION_ACTIONABILITY_NOV29_SUPPLEMENT.md",
+      "git_blob": "194dba0fcd1e9f00d40150b6d9f5820f5c90cc3b",
+      "bytes": 4992
+    },
+    {
+      "path": "theory/RESOURCE_INFORMATION_COMPLEMENTARITY.md",
+      "git_blob": "3b781cdcbe57487362120836b635357f0e05a82e",
+      "bytes": 9319
+    }
+  ],
+  "verified_local_archives": [
+    {
+      "macro": 24,
+      "name": "payoff_macro24_results_20261206.zip",
+      "sha256": "780b36e4395a023523c9717b4c7287fe9ee53587785cdff0e3dd43a60bcd9e40",
+      "local_crc_pass": true,
+      "kind": "analysis_delivery"
+    },
+    {
+      "macro": 25,
+      "name": "payoff_macro25_origin_only_20261206.zip",
+      "sha256": "b5f36a59e2df467395a5c72efe4078f81e13ef040132259e70d46ef00876b015",
+      "local_crc_pass": true,
+      "kind": "analysis_delivery"
+    },
+    {
+      "macro": 26,
+      "name": "payoff_macro26_decision_deadlines_20261206.zip",
+      "sha256": "11d184515d83f445ae231ef2b9b1ebe0600899528ed57324f09a4bc0ed909131",
+      "local_crc_pass": true,
+      "kind": "analysis_delivery"
+    },
+    {
+      "macro": 27,
+      "name": "payoff_macro27_asymmetric_cost_20261207.zip",
+      "sha256": "f137f68bb55f409734d4ae4854ecb82e344c079663e8ff61c02f8e1f31e81375",
+      "local_crc_pass": true,
+      "kind": "analysis_delivery"
+    },
+    {
+      "macro": 28,
+      "name": "payoff_macro28_cost_aware_policy_20261207.zip",
+      "sha256": "9947d810008346d22d85e81b1eb1e6ce29adb063b1f3267da1a4ba64fe608828",
+      "local_crc_pass": true,
+      "kind": "analysis_delivery"
+    },
+    {
+      "macro": 29,
+      "name": "payoff_macro29_ten_site_results_20261207.zip",
+      "sha256": "8609f4f1f86c8f85c09f0b19b9635416c1ea8f1aae154f286277fdbceec96178",
+      "local_crc_pass": true,
+      "kind": "analysis_delivery"
+    },
+    {
+      "macro": 30,
+      "name": "payoff_macro30_eighteen_site_results_20261208.zip",
+      "sha256": "6059f5b7479ac6516a2087fa3f3938ed7fbd1202fb1d9d4381784996da6caaf4",
+      "local_crc_pass": true,
+      "kind": "analysis_delivery"
+    },
+    {
+      "macro": 31,
+      "name": "macro31-arctic-source-gate-corrected.zip",
+      "sha256": "532f7b120c71b4d4dcb3125962af050d5c6354e2bc7973534bef7ef06df02e13",
+      "local_crc_pass": true,
+      "kind": "blocked_source_diagnostic"
+    },
+    {
+      "macro": 32,
+      "name": "macro32-global-tracking-complete.zip",
+      "sha256": "c57880f02fc5cb50bc63f515157cdf29c13a4ca77b87e686451761e577439ae2",
+      "local_crc_pass": true,
+      "kind": "source_archive"
+    },
+    {
+      "macro": 33,
+      "name": "payoff_macro33_stage_predictability_20261209.zip",
+      "sha256": "8cdfa1dc83d2a5880c4321693673486c11f31b83b29d496bd8161eea7165ba65",
+      "local_crc_pass": true,
+      "kind": "analysis_delivery"
+    },
+    {
+      "macro": 34,
+      "name": "payoff_macro34_partial_pooling_20261209.zip",
+      "sha256": "f7aa2b68ce397d4846c9e4633f975cb3d3ac4df84ca92a547032b5f5121d15f7",
+      "local_crc_pass": true,
+      "kind": "analysis_delivery"
+    },
+    {
+      "macro": 35,
+      "name": "payoff_macro35_retention_decomposition_20261209.zip",
+      "sha256": "31cf3d036dbe8846b6510c80d94bde612179e2ed0b28447ad2e8278e7a7247d0",
+      "local_crc_pass": true,
+      "kind": "analysis_delivery"
+    },
+    {
+      "macro": 36,
+      "name": "payoff_macro36_environment_alignment_20261209.zip",
+      "sha256": "018d8928ad19b138e60e979ce7da5615fd53fb530391c501335ad80626f0ec78",
+      "local_crc_pass": true,
+      "kind": "analysis_delivery"
+    },
+    {
+      "macro": 37,
+      "name": "payoff_macro37_songbird_anomalies_20261209.zip",
+      "sha256": "f42f201cd02afe591ebdf134b3c9a6735c8f2a80d869e69567387a710b8d703d",
+      "local_crc_pass": true,
+      "kind": "analysis_delivery"
+    },
+    {
+      "macro": 38,
+      "name": "payoff_macro38_resource_deadline_20261209.zip",
+      "sha256": "601e97e7978964b10901588fef7ebfc0fd0650ee701b373d6e46970f9b2c8e4e",
+      "local_crc_pass": true,
+      "kind": "analysis_delivery"
+    },
+    {
+      "macro": 39,
+      "name": "payoff_macro39_resource_information_20261210.zip",
+      "sha256": "13b36bbbd83844705c41eac70c7c4c2719473aa9ec6aaecc0795d1db9a30c48c",
+      "local_crc_pass": true,
+      "kind": "analysis_delivery"
+    },
+    {
+      "macro": 40,
+      "name": "payoff_macro40_godwit_resource_asymmetry_20261210.zip",
+      "sha256": "e785a80708b3d2363698ec5526ad99a5953283e43facf3dd6fc552d7c9b5cc6d",
+      "local_crc_pass": true,
+      "kind": "analysis_delivery"
+    },
+    {
+      "macro": 41,
+      "name": "payoff_macro41_individual_fuel_20261210.zip",
+      "sha256": "9f7bb8004177cc2879ab53718270c3980f7835d2b8f9a5437862680640d9a572",
+      "local_crc_pass": true,
+      "kind": "analysis_delivery"
+    },
+    {
+      "macro": 42,
+      "name": "payoff_macro42_factorial_design_20261210.zip",
+      "sha256": "b648ff01b8ea29f70e4ed41843fb1883d8d6d3033e410706776a3ddc281ff6b7",
+      "local_crc_pass": true,
+      "kind": "analysis_delivery"
+    }
+  ],
+  "dependencies": {
+    "environment": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "calendar": [
+      32,
+      33,
+      34,
+      35,
+      36
+    ],
+    "environmental_phase": "Macro36 wigeon separate from calendar moments; shared birds across two surfaces",
+    "resource": [
+      38,
+      40,
+      41
+    ],
+    "theory_planning": [
+      39,
+      42
+    ]
+  },
+  "blockers": [
+    "joint natural causal test absent; decide theory-led submission scope",
+    "full author review of proofs, citations, code and AI-assisted content",
+    "full bibliography and priority review; source-policy and license checks",
+    "durable review-accessible source and full reproduction archive; 17 December scoring programs and four November source-to-score lanes replayed; earlier radar leave-entire-year-out fit and December raw input normalization not rerun",
+    "AI graphics/editor permission or compliant author-prepared figures",
+    "anonymous double-spaced line-numbered review files"
+  ],
+  "main_changed": false,
+  "figure_inputs": {
+    "m30": "data/payoff_macro30_eighteen_site_cost_aware_results_20261208.json",
+    "m35": "data/payoff_macro35_retention_decomposition_results_20261209.json",
+    "m36": "data/payoff_macro36_environment_alignment_results_20261209.json",
+    "m38": "data/payoff_macro38_resource_deadline_results_20261209.json",
+    "m39": "data/payoff_macro39_resource_information_results_20261210.json",
+    "m42": "data/payoff_macro42_factorial_identification_results_20261210.json"
+  },
+  "figure_files": [
+    "figures/payoff_b_dec10/figure2_resource_cue.svg",
+    "figures/payoff_b_dec10/figure3_policy_comparators.svg",
+    "figures/payoff_b_dec10/figure4_retention_alignment.svg",
+    "figures/payoff_b_dec10/figure5_resource_test.svg"
+  ],
+  "review": {
+    "date": "2026-12-10",
+    "parent": "63ab8d23697bd9a3f036d74db48b05e9eb906e54",
+    "review_type": "internal reviewer-style critique, not external peer review",
+    "bridge": "common deterministic bound, shared initial forecast, squared loss, unilateral nested refinement; fixed Gaussian overlap illustration; unequal-bound counterexample",
+    "empirical_effects_refitted": 0,
+    "main_figures": 5,
+    "main_tables": 0,
+    "prior_art": [
+      "10.1038/s41559-019-0880-8",
+      "10.1093/icb/icaf034",
+      "10.1086/681988",
+      "10.1257/000282802762024610",
+      "10.1098/rspb.2020.0622",
+      "10.1093/beheco/arn023"
+    ],
+    "journal_guidelines": "https://www.journals.uchicago.edu/journals/an/instruct",
+    "brlik_concept_doi": "10.5281/zenodo.18175801",
+    "brlik_used_version_doi": "10.5281/zenodo.19821864",
+    "wigeon_paper_doi": "10.1186/s40462-021-00296-0"
+  },
+  "offline_replay": {
+    "receipt": "data/payoff_b_dec10_replay_receipt_20261210.json",
+    "driver": "scripts/replay_payoff_dec10_archives.py",
+    "status": "PASS_DECEMBER_LOCAL_SCORE_REPLAY_SUBMISSION_HOLD",
+    "passed": 17,
+    "byte_identical_outputs": 86
+  },
+  "november_source_replay": {
+    "receipt": "data/payoff_b_november_replay_receipt_20261210.json",
+    "report": "docs/PAYOFF_B_NOVEMBER_SOURCE_REPLAY_RESULTS_20261210.md",
+    "protocol": "docs/PAYOFF_B_NOVEMBER_SOURCE_REPLAY_PROTOCOL_20261210.md",
+    "workflow": ".github/workflows/payoff_november_source_replay.yml",
+    "run": 48526292051,
+    "status": "PASS_NOVEMBER_SOURCE_TO_SCORE_REPLAY_SUBMISSION_HOLD",
+    "summary": {
+      "lanes": 4,
+      "jobs_passed": 4,
+      "outputs": 7,
+      "passed": 7,
+      "byte_identical": 4,
+      "numerically_matching": 3,
+      "max_abs_difference": 2.000888343900442e-10,
+      "sign_or_categorical_mismatches": 0
+    }
+  }
+}
