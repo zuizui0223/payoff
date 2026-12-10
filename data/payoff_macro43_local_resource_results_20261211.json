@@ -1,0 +1,192 @@
+{
+  "status": "COMPLETE_DESCRIPTIVE_SPATIAL_ALIGNMENT",
+  "date": "2026-12-11",
+  "design_commit": "6fdba2bb72f6d90974294a78b063de6eb66d267c",
+  "source_ref": "495af79135fb360216801d98b99028d3a76a5078",
+  "source": {
+    "paper_doi": "10.1098/rspb.2023.1474",
+    "data_doi": "10.5061/dryad.1zcrjdfz0",
+    "zenodo_record": 8377972,
+    "original_workbook_sha256": [
+      "53c5c4e0861759c2b33e5a95e1b734f83368875a67cff481353e22072fafb977",
+      "f6562a60c91b98b2c295afb1f07b1f9f8af5760a6e72c1375369a0daaedd0b28"
+    ],
+    "prior_filters_unchanged": true
+  },
+  "scope": {
+    "original_paired_site_years": 80,
+    "original_included_brood_records": 10346,
+    "evaluation_years": 19,
+    "evaluation_site_years": 40,
+    "evaluation_sites": 3,
+    "first_year": 1996,
+    "last_year": 2021,
+    "all_three_sites_years": 2,
+    "minimum_prior_site_years": 8
+  },
+  "estimand": "Observed local spatial differentiation versus shared annual shift. Historical local A and H references learned from earlier years, common same-year actual A shift fixed in both alternatives; spatial net gain = 2Cov(x_c,h_c)-Var(x_c). Retrospective, not prospective forecast, causal sensing or biological optimum.",
+  "columns": [
+    "reference",
+    "species",
+    "local_baseline_MSE",
+    "observed_local_MSE",
+    "local_net_gain",
+    "relative_local_gain",
+    "covariance",
+    "timing_variance",
+    "local_slope",
+    "positive_years",
+    "loo_gain_min",
+    "loo_gain_max",
+    "full_phase_reference_loss",
+    "full_phase_actual_loss",
+    "full_relative_gain"
+  ],
+  "rows": [
+    [
+      "mean",
+      "Great Tit",
+      17.200079245744796,
+      15.007141833296037,
+      2.1929374124487637,
+      0.12749577377623328,
+      2.9375408551877498,
+      3.682144297926736,
+      0.1707864721561955,
+      9,
+      -0.2065783759381178,
+      3.9119576157205262,
+      76.67628572856596,
+      74.48334831611722,
+      0.02859994314554779
+    ],
+    [
+      "mean",
+      "Blue Tit",
+      17.200079245744796,
+      18.47283999905754,
+      -1.2727607533127416,
+      -0.07399737728694568,
+      1.1252865715370728,
+      3.523333896386886,
+      0.06542333645442142,
+      8,
+      -3.934578689185807,
+      0.45144130575907304,
+      72.80602807973814,
+      74.07878883305088,
+      -0.01748152985242921
+    ],
+    [
+      "trend",
+      "Great Tit",
+      25.97614381468779,
+      23.621719959521794,
+      2.354423855165996,
+      0.09063792809134068,
+      3.0094287274967932,
+      3.664433599827588,
+      0.11585355967251615,
+      10,
+      0.3118733881160575,
+      3.9713047537804957,
+      104.87332557507304,
+      102.51890171990705,
+      0.022450168736954886
+    ],
+    [
+      "trend",
+      "Blue Tit",
+      25.97614381468779,
+      28.602138294374424,
+      -2.625994479686631,
+      -0.10109254469871716,
+      0.4288263781369475,
+      3.4836472359605266,
+      0.01650846950941481,
+      9,
+      -4.246831927132788,
+      -0.43598896350287575,
+      95.23112126905892,
+      97.85711574874556,
+      -0.027574961259432634
+    ]
+  ],
+  "paired_species_difference": {
+    "mean_reference": {
+      "mean": 3.4656981657615056,
+      "positive_years": 11,
+      "median": 0.8355551577392992,
+      "loo": [
+        1.5742346305911112,
+        4.22723005692253
+      ],
+      "site_year_equal": 3.3818313990312263
+    },
+    "trend_reference": {
+      "mean": 4.9804183348526285,
+      "positive_years": 12,
+      "median": 5.358302852660682,
+      "loo": [
+        3.6881133064304557,
+        6.006373589883884
+      ],
+      "site_year_equal": 4.722198441937222
+    },
+    "interpretation": "LOO paired diagnostic computed from frozen annual score rows after scoring; not a sampling confidence interval."
+  },
+  "posthoc_site_composition": {
+    "columns": [
+      "composition",
+      "years",
+      "mean_GT",
+      "mean_BT",
+      "trend_GT",
+      "trend_BT"
+    ],
+    "rows": [
+      [
+        "Hoge Veluwe + Vlieland",
+        7,
+        10.206884167595108,
+        3.571735574269661,
+        4.506808306675816,
+        -2.3169377690792907
+      ],
+      [
+        "Hoge Veluwe + Oosterhout",
+        10,
+        -1.513200194028792,
+        -3.0957501274166552,
+        0.8937675138736808,
+        -3.829200974008837
+      ],
+      [
+        "all three",
+        2,
+        -7.32518819817566,
+        -9.113551029331582,
+        2.1243599813432112,
+        2.3083395047987043
+      ]
+    ],
+    "note": "Post-score description only. Composition changes with period, not replicated spatial effect. Do not treat two-site comparison as independent of shared site."
+  },
+  "verification": {
+    "workflow_run": 48577216267,
+    "artifact": 16420616050,
+    "artifact_sha256": "1d0983d441c1eac8f1c621539ef71ac7cf091f6c6bf3a072c7f2aa89c1714630",
+    "crc": true,
+    "two_runs_output_diff_pass": true,
+    "output_members_sha256": {
+      "support.json": "5349146919835044684f42558e849afee92393906b61ee1362d45fb6d9d17cb9",
+      "results.json": "fd9c2f18d7b7adb4b52d6267b72cc44d319aefb47569ba75b83cffc9d1aaaec1",
+      "mean_annual_scores.json": "f5a83e013414d85173e9fb12263bae7f5dadd70c677393c83f05611057c28a80",
+      "trend_annual_scores.json": "e815ae8e7a30a8d8f2acb874f0f2dc397a5d6e9b0bd9ae2aafda1313070cccab"
+    },
+    "historical_reference_perturbations": 80,
+    "year_species_identity_checks": 76,
+    "notes": "Only Macro43 CI job claimed successful; unrelated repository checks not audited. Original source loader verified hashes before runner-private JSON conversion; optional offline source-json argument itself does not authenticate external files."
+  },
+  "limitations": "Same known Dutch dataset as #430, not independent replication. Original brood count is input panel, not evaluated independent records. Only 19 years and three sites, composition mostly two sites and changes with time. Equal-year mean-reference single-species gains individually cross zero on omission; species-paired contrast stays positive in omission checks and both references. Historical offsets are not biological optima, actual same-year mean is retrospective, no measured cues or local climate control, no individual behavioral or fitness causal inference. Existing #430 negative interaction-level result unchanged. No main merge."
+}
