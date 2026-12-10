@@ -31,6 +31,16 @@ jobs:
           cp docs/PAYOFF_B_DEC10_INTEGRATED_EVIDENCE_LEDGER_20261210.md "${{ runner.temp }}/payoff_dec10/docs/"
           cp data/payoff_b_dec10_synthesis_manifest.json "${{ runner.temp }}/payoff_dec10/data/"
           cp scripts/render_payoff_dec10_figures.mjs scripts/audit_payoff_dec10_synthesis.py "${{ runner.temp }}/payoff_dec10/scripts/"
+          python - "${{ runner.temp }}/payoff_dec10" <<'PY'
+          import json, pathlib, shutil, sys
+          out=pathlib.Path(sys.argv[1])
+          m=json.loads(pathlib.Path("data/payoff_b_dec10_synthesis_manifest.json").read_text())
+          for row in m["source_report_and_data_pins"]:
+              p=pathlib.Path(row["path"]); q=out/p; q.parent.mkdir(parents=True,exist_ok=True); shutil.copyfile(p,q)
+          for p in m["figure_inputs"].values():
+              p=pathlib.Path(p); q=out/p; q.parent.mkdir(parents=True,exist_ok=True); shutil.copyfile(p,q)
+          PY
+          (cd "${{ runner.temp }}/payoff_dec10" && node scripts/render_payoff_dec10_figures.mjs && python scripts/audit_payoff_dec10_synthesis.py > package_audit.json)
       - uses: actions/upload-artifact@v4
         with:
           name: payoff-dec10-synthesis
