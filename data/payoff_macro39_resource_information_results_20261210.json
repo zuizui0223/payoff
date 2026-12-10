@@ -1,0 +1,63 @@
+{
+  "status": "COMPLETE_EXACT_REDUCED_MODEL_AND_SYNTHETIC_AUDIT",
+  "date": "2026-12-10",
+  "design_commit": "53edf9e33677f3d912882b68915b3dd7450d1aa8",
+  "theory_commit": "9d1162177ab70086081238b1df0174d5e47d2170",
+  "scope": "No empirical parameters fitted. Continuous lower-bound action set; fixed loss, prior and information experiment; richer cue in Blackwell order.",
+  "audit": {
+    "grid_rows": 1323,
+    "symmetric_closed_form_cells": 441,
+    "random_experiments": 256,
+    "random_derivative_checks": 1792,
+    "strict_interactions": 142,
+    "zero_interactions": 114,
+    "min_interaction": -7.275957614183426e-12,
+    "min_derivative_gap": -2.2737367544323206e-13,
+    "max_closed_form_error": 2.842170943040401e-14,
+    "max_finite_difference_error": 0.00012500009916038834,
+    "threshold_checks": 25,
+    "readiness_checks": 24,
+    "two_outputs_and_stdout_byte_identical": true,
+    "nonconvex_menu_counterexample": [
+      2,
+      0.5
+    ]
+  },
+  "witness": {
+    "targets": [
+      110,
+      130
+    ],
+    "probabilities": [
+      0.5,
+      0.5
+    ],
+    "cue_accuracies": [
+      0.6,
+      0.9
+    ],
+    "tight_bound": 125,
+    "relaxed_bound": 110,
+    "tight_risks": [
+      125,
+      120.5
+    ],
+    "relaxed_risks": [
+      96,
+      36
+    ],
+    "interaction": 55.5,
+    "strict_cue_uptake_threshold_cost9": {
+      "tight": 0.9621320343559643,
+      "relaxed": 0.65
+    }
+  },
+  "hashes": {
+    "script_git_blob": "bf6225db4a54d76cb69744efb0ac2e23a93621ec",
+    "script_sha256": "19db5ea15fd123fa185c408312c10ae418b8d5dbe07cf77f54339a541f2e26c0",
+    "grid": "12e303400b14b82e2d8468eafc4d3d5758c9e11df8446628df2c677676eacf1f",
+    "results": "16e31f86f4863ae2dad11d2226740ba70c661f1b1b629e49ca6e474cc2f8129f",
+    "delivery_zip": "13b36bbbd83844705c41eac70c7c4c2719473aa9ec6aaecc0795d1db9a30c48c"
+  },
+  "limitations": "Theory and synthetic checks only, no fitted q/b/cost from red knots; numerical cases not independent field data; lower bound is not general action menu; food may alter costs, cues or target in reality. Macro38 and earlier negative empirical findings retained. No priority claim or main merge."
+}
