@@ -427,7 +427,7 @@
     "joint natural causal test absent; decide theory-led submission scope",
     "full author review of proofs, citations, code and AI-assisted content",
     "full bibliography and priority review; source-policy and license checks",
-    "review-accessible durable executable archive including local scorers and expiring artifacts",
+    "durable review-accessible source and full reproduction archive; 17 December score programs recovered and replayed, earlier November and original raw input normalization not replayed",
     "AI graphics/editor permission or compliant author-prepared figures",
     "anonymous double-spaced line-numbered review files"
   ],
@@ -466,5 +466,12 @@
     "brlik_concept_doi": "10.5281/zenodo.18175801",
     "brlik_used_version_doi": "10.5281/zenodo.19821864",
     "wigeon_paper_doi": "10.1186/s40462-021-00296-0"
+  },
+  "offline_replay": {
+    "receipt": "data/payoff_b_dec10_replay_receipt_20261210.json",
+    "driver": "scripts/replay_payoff_dec10_archives.py",
+    "status": "PASS_DECEMBER_LOCAL_SCORE_REPLAY_SUBMISSION_HOLD",
+    "passed": 17,
+    "byte_identical_outputs": 86
   }
 }
