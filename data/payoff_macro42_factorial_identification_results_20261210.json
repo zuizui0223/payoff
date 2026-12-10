@@ -1,0 +1,253 @@
+{
+  "status": "COMPLETE_SYNTHETIC_DIRECT_TEST_PLANNING",
+  "date": "2026-12-10",
+  "design_commit": "c21217a0089080d7f3d564f9b76cd9c25d0638e8",
+  "scope": {
+    "empirical_parameters_fitted": 0,
+    "reps_per_cell": 4000,
+    "full_cells": 45,
+    "missingness_cells": 90,
+    "simulated_bird_outcomes": 142848000,
+    "block_bound_checks": 17856000,
+    "independent_block_sizes": [
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "birds_per_unit": 4,
+    "units_per_block": 4,
+    "shared_target_per_block": true,
+    "shared_signal_per_unit": true
+  },
+  "scenarios": {
+    "strong": {
+      "q": [
+        0.6,
+        0.9
+      ],
+      "bounds": [
+        125,
+        110
+      ],
+      "exact_I": 55.5,
+      "risks": [
+        125,
+        120.5,
+        96,
+        36
+      ]
+    },
+    "modest": {
+      "q": [
+        0.7,
+        0.8
+      ],
+      "bounds": [
+        123,
+        115
+      ],
+      "exact_I": 15.5,
+      "risks": [
+        108.5,
+        104.5,
+        84,
+        64.5
+      ]
+    },
+    "null": {
+      "q": [
+        0.6,
+        0.9
+      ],
+      "bounds": [
+        110,
+        110
+      ],
+      "exact_I": 0
+    }
+  },
+  "noise2_fields": [
+    "scenario",
+    "blocks",
+    "mean_I",
+    "rejection_rate"
+  ],
+  "noise2_rows": [
+    [
+      "strong",
+      8,
+      59.441447,
+      0.47375
+    ],
+    [
+      "strong",
+      16,
+      58.847495,
+      0.64475
+    ],
+    [
+      "strong",
+      32,
+      59.381868,
+      0.8715
+    ],
+    [
+      "strong",
+      64,
+      59.408219,
+      0.98575
+    ],
+    [
+      "strong",
+      128,
+      59.015113,
+      1
+    ],
+    [
+      "modest",
+      8,
+      16.950725,
+      0.1345
+    ],
+    [
+      "modest",
+      16,
+      16.715623,
+      0.15525
+    ],
+    [
+      "modest",
+      32,
+      17.091027,
+      0.21925
+    ],
+    [
+      "modest",
+      64,
+      17.174207,
+      0.3365
+    ],
+    [
+      "modest",
+      128,
+      17.104349,
+      0.51625
+    ]
+  ],
+  "null_rejection_range": [
+    0.038,
+    0.057
+  ],
+  "missingness_noise2_fields": [
+    "scenario",
+    "blocks",
+    "missing_fraction",
+    "mean_lower",
+    "mean_upper",
+    "lower_test_reject"
+  ],
+  "missingness_noise2_rows": [
+    [
+      "strong",
+      32,
+      0.05,
+      16.218069,
+      96.489944,
+      0.23275
+    ],
+    [
+      "strong",
+      64,
+      0.05,
+      16.523257,
+      96.499819,
+      0.334
+    ],
+    [
+      "strong",
+      128,
+      0.05,
+      15.914086,
+      96.180493,
+      0.46425
+    ],
+    [
+      "strong",
+      32,
+      0.1,
+      -26.684244,
+      133.895444,
+      0.00375
+    ],
+    [
+      "strong",
+      64,
+      0.1,
+      -26.370734,
+      133.315203,
+      0
+    ],
+    [
+      "strong",
+      128,
+      0.1,
+      -27.036023,
+      133.06925,
+      0
+    ],
+    [
+      "modest",
+      32,
+      0.05,
+      -23.701136,
+      56.106677,
+      0.004
+    ],
+    [
+      "modest",
+      64,
+      0.05,
+      -23.687953,
+      56.20111,
+      0.0005
+    ],
+    [
+      "modest",
+      128,
+      0.05,
+      -23.717863,
+      56.389559,
+      0
+    ]
+  ],
+  "analytic": {
+    "assumption": "equal independent deletion probability p, noiseless theoretical I, known bounded losses [0,400]; E lower=(1-p)I-800p",
+    "strong_p_threshold": 0.06487434248977207,
+    "modest_p_threshold": 0.019006744328632776,
+    "posthoc_boundary_specific": {
+      "strong_width": 500,
+      "strong_p_threshold": 0.09990999099909992,
+      "modest_width": 440,
+      "modest_p_threshold": 0.03402854006586175,
+      "notes": "Only when physical limits and true target independently verified; not primary simulation."
+    }
+  },
+  "verification": {
+    "script_git_blob": "842f3076fcd5009b0e21cb78bff031c6031d8d09",
+    "script_exact_match": true,
+    "three_output_files_and_stdout_byte_identical": true,
+    "all_missing_bound_checks_pass": true,
+    "zip_crc_pass": true
+  },
+  "hashes": {
+    "script": "fc7260b56cf896ebf38e99050de71249df7b31be59b14568dd773a966f99199a",
+    "power": "54e397164da37e53636922f3433da1be756c9993bf916b5d760d0dcf6dce77e4",
+    "missingness": "19f849d05cfc3daf916cc9e681182754ca142560298002e08df487cb9f08e711",
+    "results": "91c2d656847847f3eb198ad85379ef64dfc74a7f5fe0510dd60b8053249afcdf",
+    "analytic": "28f183f42266c0219d225755c950abec5f18fbe557e3e4a26bed29a26b1c09d5",
+    "bundle": "b648ff01b8ea29f70e4ed41843fb1883d8d6d3033e410706776a3ddc281ff6b7"
+  },
+  "limitations": "Hypothetical optimum and Gaussian implementation deviation, symmetric binary target, independently randomized units and cue draws. Not field power or demonstrated animal perception, physiological readiness, fitness or empirical effect. Generic missingness bound conditional on finite physical outcome cap, not universal dropout rule. Null calibration is simulated, not proof of exact test validity. Existing empirical evidence unchanged; no main merge."
+}
