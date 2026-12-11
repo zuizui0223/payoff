@@ -1,0 +1,37 @@
+# Macro48 — the timing of information matters even under incomplete late observation
+
+2026-12-11. Design ee40ca3fa25b1e477ca228042c787d9922154a45; parent Macro47 #484. Exact synthetic extension only. Keep asymmetric quadratic loss, unrestricted initial and final timing, simultaneous actions at each stage, and public late observation of plans. H=±1 equiprobable. S (accuracy q) and Z (accuracy ell) conditionally independent given H. N: no S, Z public at stage 2. D: S and Z both disclosed to both at stage 2, neither knows S at stage 1. E: A sees S at stage 1; the same S,Z are disclosed to both at stage 2. Disclosure exogenous, not inferred from plan choice, so off-path posterior invariant to deviation. D and E have identical terminal information sets in every state. Waiting means delaying cue access while plans still committed at the same first stage, not a later departure time or a change in travel feasibility.
+
+## Exact extension and decomposition
+
+Use Macro47 late-response coefficients a,b,d,e and reduced conditional loss coefficients A,B,C,U,V,W. Let m=E[H|terminal public information], v=E[m²]. Conditional target variance contributes additively to each loss. Conditional final timing is y_A=m+a(p_A-m)+b(p_B-m), y_B=m+d(p_A-m)+e(p_B-m). The reduced expected loss conditional on public information is Var(H|information)+A(p_A-m)²+2B(p_A-m)(p_B-m)+C(p_B-m)², and the B counterpart. Since early information sets are nested in terminal information, E[m|I_i]=E[H|I_i]. The early gradient equations and unique contraction from Macro47 are unchanged. N,D choose p_A=p_B=0; E chooses p_A=t E[H|S], p_B=0, t=1+B/A. This uses the fact that the terminal posterior and its residual variance do not depend on plan deviations.
+
+For any of these plans E[p_i m]=E[p_i H]. Thus each metric equals its perfect-late-observation counterpart plus (1-v) times the corresponding factor f:
+MSE_A: 1-(a+b)²; MSE_B: 1-(d+e)²; pair gap: -[(a+b)-(d+e)]²; loss_A: 1-(A+2B+C); loss_B: 1-(W+2V+U); total: 2-(A+2B+C+W+2V+U).
+The moment correction applies in N, D, E separately. Let v0=E[E(H|Z)²] and v1=E[E(H|S,Z)²]>=v0. E-D equals the Macro47 unilateral-minus-none contrast exactly, independent of late accuracy, because the matched final information term cancels. D-N=-(v1-v0)f. E-N is their sum; it is not a pure timing intervention. The cancellation is algebraic for the restricted linear-quadratic game and nested public revelation, not a general information-game theorem. Private residual information, endogenous signaling, observation costs, resource constraints, and continuous movement/waiting remain unmodeled.
+
+## Full grid
+
+5 q × 5 ell × 7^4 cost tuples = 60,025 scenarios and 180,075 regime scores (not independent data). At each ell, denominator 12,005. Counts of strict combined-loss increase with BOTH realized MSEs decreasing:
+
+| ell | E-D | E-N | D-N |
+|---:|---:|---:|---:|
+| .50 |1540|795|670|
+| .65 |1540|805|670|
+| .80 |1540|955|670|
+| .95 |1540|1320|670|
+|1|1540|1540|0|
+
+All total-loss increases in these three contrasts coincide with both MSEs decreasing on this grid. E-D sign counts (negative/zero/positive) for MSE_A 12005/0/0, MSE_B 10290/1715/0, gap 3700/70/8235, loss_A 12005/0/0, loss_B 3150/1775/7080, sum 10455/10/1540 at every ell. Equal-k E-D 35/1715 positive sum; equal-c 180/1715; symmetric 0/245. E-N at ell<1 improves both MSEs in all 12,005 cells; its sum sign can differ from E-D. D-N at ell<1 improves both MSEs in all cells, and increases gap in 10290, ties 1715. Both MSE factors strictly positive in all 2401 cost tuples. Not population frequencies; q repeats sign for E-D; ell repeats E-D by construction. Report all signed counts in generated JSON and all scores in compressed CSV, not selective positive evidence.
+
+## Secondary result: even additional shared late information may raise combined equilibrium loss
+
+With both initial plans zero, D-N sum = (v1-v0)[A+2B+C+W+2V+U-2]. Therefore even shared information can worsen the specified summed equilibrium loss when this bracket is positive. This does not contradict individual decision-theoretic gross value of information at fixed opponent policies: both players' best responses change. 134/2401 cost tuples have positive bracket (102 have both k positive); none among matched equal-c or equal-k subsets of this grid. No general necessity claim for both asymmetries outside grid. 670/12005 cells per ell<1 (5 q per cost tuple) show this result. Post-score illustrative witness c_A=.05,c_B=5,k_A=.1,k_B=5, q=.85,ell=.8: v1-v0=12544/51475, bracket=9199/21870, sum change exact 57696128/562879125=+.102502. MSE_A .642689→.400817, MSE_B .727791→.543528, loss_A .663687→.436030, loss_B 1.487737→1.817895, sum 2.151424→2.253926. Both players' initial plans remain zero. This witness was selected after scoring and is not a biological estimate.
+
+## Private incentive to acquire early information
+
+If A can pay an ex ante nonnegative direct loss fee f_e to move its access to S from stage 2 to stage 1, keeping terminal disclosure fixed and costs/actions otherwise unchanged, A prefers E when f_e < -Delta loss_A(E-D). Summed-loss criterion prefers E when f_e < -Delta sum(E-D). In 1540 E-D cells per ell there is a positive private willingness to pay but no nonnegative fee making the early treatment strictly improve summed loss. This is a one-agent acquisition choice under specified disclosure, not an equilibrium of costly information acquisition by both players. Previous witness, now fixed before Macro48 scoring, q=.85,c=(2,5),k=(.1,5),ell=.8: N/D/E sums 1.846604/1.742767/2.250594; D→E MSE_A .667017→.447754, MSE_B .744018→.569353, gap .004813→.094813; L_A .799267→.482092; L_B .943500→1.768502. Private fee threshold .317175, combined-loss threshold -.507827. Magnitudes are normalized model loss, not empirical costs. Same threshold across ell by matched information theorem.
+
+## Replay and admission
+
+Committed scorer blob 03b6b247a78a9b44eb2a49fe00e367611b482ebe matches executed file SHA256 d0da6534331fefbdf2bbcc08657beb78b91a474581f6905d2468069ebb89128a. 12,005 perfect-late cells match Macro47's six metric scores exactly in N and E. 360 independent finite-type gradient solves (8 cost cases × 3 q × 5 ell × 3 regimes), direct state enumeration and late FOCs passed. All grid moment/decomposition and nonnegative metric identities passed. Repeated full local run byte-identical JSON SHA256 f408550d23c9507e0f24f69b9f48d1608d2eecae240d1756fd1d2f68532fdcdd, gzip CSV SHA256 138771d35490b2807c6face09999a709d992c0e5f7e6192c04376c86d4536492. Reproduce using committed parent scorer: python scripts/payoff_macro47_asymmetric_recourse.py macro47.json; python scripts/payoff_macro48_delayed_disclosure.py macro48 macro47.json. No raw inputs, no CI claim. Previous Macro45 empirical negative/heterogeneous result, Macro44 source holds, submission HOLD and main unchanged. Do not present summed specified losses as measured ecosystem fitness, or assert literature priority. Next target: private late signals with explicitly specified observation of plans; only then extend travel/readiness-dependent feasible dates and endogenous timing of commitment, rather than conflating delayed cue disclosure with migration waiting.
