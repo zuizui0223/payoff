@@ -79,7 +79,7 @@ def main(path):
         tag=f'{d}-{w}';ss={};retained=[];new=[]
         for c in costs:
             a,b=[outcome(mm[d,w,t],c,audit=(d,w,t) if c in AUDIT else None) for t in (False,True)];audits+=2*(c in AUDIT);count+=2;z=compare(a,b)
-            groups=['all','equal_k' if c[4]==c[5] else 'unequal_k'];
+            groups=['all','equal_k' if c[4]==c[5] else 'unequal_k']
             if c[4] and c[5]:groups.append('both_positive')
             if c[4]==c[5]==0:groups.append('both_zero')
             for g in groups:
