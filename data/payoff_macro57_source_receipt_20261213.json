@@ -1,0 +1,56 @@
+{
+  "status": "COMPLETE_AGGREGATE_HOLD_INDIVIDUAL_SOURCE",
+  "published_counts_source": "10.1098/rspb.2023.1268",
+  "aggregate_script_blob": "78bdc25eba2800f92807c7ec72ad4be4d55a07f7",
+  "aggregate_output_sha256": "a22d2d3eb693aca39ad9b817af979451c7df290e9229289638561537c2293ef5",
+  "metadata_artifact": {
+    "run": 49014924762,
+    "id": 16634391191,
+    "sha256": "558d5a02a4d2c0a7c43d7ec6cec3b4921a45d593ba3309af088d0c28b8689cd4",
+    "http": 200,
+    "crc_pass": true
+  },
+  "manifest_artifact": {
+    "run": 49015077577,
+    "id": 16634255938,
+    "sha256": "bbf63a2f29ba079ed87830c4ca4f33be557653aec32831e86f21140dce460406",
+    "crc_pass": true
+  },
+  "groups": [
+    {
+      "group": "control",
+      "doi": "10.5441/001/1.271",
+      "handle": "10255/move.1627",
+      "license": "CC0-1.0"
+    },
+    {
+      "group": "delayed",
+      "doi": "10.5441/001/1.276",
+      "handle": "10255/move.1632",
+      "license": "CC0-1.0"
+    },
+    {
+      "group": "natural",
+      "doi": "10.5441/001/1.277",
+      "handle": "10255/move.1633",
+      "license": "CC0-1.0"
+    }
+  ],
+  "author_code": {
+    "doi": "10.5281/zenodo.8108611",
+    "identity_note": "Exact paper-linked DOI and title; creator metadata abbreviated to Iris",
+    "advertised_md5": "0eb11ef4af224c38f33c65cfcd4d7e5e",
+    "bytes": 62455,
+    "download_http": 406
+  },
+  "movebank_handle_responses": {
+    "http": 200,
+    "bytes_each": 753,
+    "sha256_each": "a5914083f55a908fa13ea628cee44fd6cb4de4ba0bc9cf1a07d8b17b62d832f4",
+    "candidate_file_links": 0,
+    "reason": "same generic HTML shell, not verified per-dataset manifests"
+  },
+  "source_rows_read": 0,
+  "individual_fits": 0,
+  "interpretation": "Metadata identities and license confirmed, individual file access/support not verified. No data refusal bypass or code execution."
+}
