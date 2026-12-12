@@ -35,9 +35,19 @@ try:
             e.update(bytes=len(b),sha256=hashlib.sha256(b).hexdigest(),md5_verified=True)
             p=out/(group+'_'+name);p.write_bytes(b)
             if name.endswith('.csv'):
-                text=b.decode('utf-8-sig');reader=csv.reader(io.StringIO(text,newline=''),strict=True);header=next(reader);rows=list(reader)
-                e.update(header=header,n_rows=len(rows),ragged=sum(len(x)!=len(header) for x in rows))
-                need(e['ragged']==0,'ragged reference table')
+                text=b.decode('utf-8-sig');reader=csv.reader(io.StringIO(text,newline=''),strict=True);header=next(reader);raw=list(reader)
+                rows=[x for x in raw if x and any(v.strip() for v in x)]
+                e.update(header=header,n_rows=len(rows),blank_records=len(raw)-len(rows),ragged=sum(len(x)!=len(header) for x in rows))
+                need(e['ragged']==0 and len(set(header))==len(header),'nonblank ragged or duplicate column')
+                for k in ('animal-id','tag-id','deployment-id','animal-taxon','animal-life-stage','deploy-on-date'):
+                    need(k in header,'missing column: '+k)
+                if group in ('control','delayed'):
+                    expected={'control':19,'delayed':40}[group]
+                    need(len(rows)==expected,'reference roster count mismatch')
+                    for k in ('animal-id','tag-id','deployment-id'):
+                        vals=[x[header.index(k)] for x in rows]
+                        need(all(v.strip() for v in vals) and len(set(vals))==expected,'roster identity mismatch: '+k)
+                    need(all(x[header.index('animal-taxon')]=='Ciconia ciconia' and x[header.index('animal-life-stage')]=='Juvenile' for x in rows),'roster species/stage mismatch')
     rec['status']='REFERENCE_AND_README_READY_NO_GPS'
 except Exception as e:rec['reason']=type(e).__name__+': '+str(e)[:400]
 (out/'receipt.json').write_text(json.dumps(rec,indent=2,sort_keys=True,allow_nan=False)+'\n');print(json.dumps(rec,indent=2))
