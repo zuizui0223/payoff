@@ -1,0 +1,3 @@
+# Macro56 reference correction
+
+Initial implementation used row-equal past reference (as explicitly stated in Macro56 draft) but failed the frozen Macro36 replay gate. Reopened exact Macro36 design docs/PAYOFF_B_MACRO36_ENVIRONMENT_ALIGNMENT_DESIGN_20261209.md: B2 specifies training-year-equal means. Correct primary to equal year then equal row within training year for all A,D,S,G and H. This correction is made to match the prior estimand, not to favor an effect. Initial failed row-equal diagnostics were opened; neither run is a blinded replication. Preserve original design and report initial mismatch. No support or outcome filtering change. Keep replay tolerance and all primary/sensitivity contrasts unchanged.
