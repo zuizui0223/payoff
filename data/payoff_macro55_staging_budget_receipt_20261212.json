@@ -1,0 +1,122 @@
+{
+  "status": "COMPLETE_DESCRIPTIVE_STAGING_BUDGET",
+  "design_commit": "92a90ffcd527f9b92daaee30254a14d135b7dd02",
+  "source_artifacts": [
+    {
+      "id": 10678143392,
+      "sha256": "d61afae4a4dcf62f0947c5ec49684aeb4cebad18fabde9b8eb74035fe4326388"
+    },
+    {
+      "id": 10785655358,
+      "sha256": "f65dac21dd23cdc38c84b2165daec06c5290688e90992eb824496cca82cf409f"
+    }
+  ],
+  "code_blob": "ace288d44f2ebd681286b11752d3383e39fd0afb",
+  "code_sha256": "e76960897ad0944630639e2df5731769556ba70bda2ad7b44aeb7f95c8da764a",
+  "full_result_sha256": "4818c8bf1090ac8c4034da1d696713b2d7f8724085371c76fce0d52a4c39b790",
+  "support": {
+    "events": 256,
+    "transitions": 224,
+    "chains": 32,
+    "birds": 28,
+    "years": {
+      "2018": 19,
+      "2019": 11,
+      "2020": 2
+    },
+    "held": 0,
+    "outside_staging_chain": 1
+  },
+  "overlap_checks": 160,
+  "replay": "byte-identical",
+  "chain_median_days": {
+    "span": 36.31993055555556,
+    "dwell": 34.78079282407408,
+    "gap": 2.023576388888889
+  },
+  "bird_equal_mean_dwell_fraction": 0.9024899812256248,
+  "checkpoints": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "median_remaining_days": {
+    "all": [
+      34.78079282407408,
+      26.123,
+      16.303,
+      7.891,
+      0
+    ],
+    "reserve_24h": [
+      30.128,
+      22.06,
+      13.506,
+      6.637,
+      0
+    ],
+    "half": [
+      17.39,
+      13.061,
+      8.152,
+      3.945,
+      0
+    ]
+  },
+  "chain_counts_budget_7d": {
+    "all": [
+      28,
+      27,
+      23,
+      19,
+      0
+    ],
+    "reserve_24h": [
+      27,
+      23,
+      22,
+      15,
+      0
+    ],
+    "half": [
+      23,
+      23,
+      20,
+      4,
+      0
+    ]
+  },
+  "chain_counts_budget_14d": {
+    "all": [
+      23,
+      23,
+      20,
+      4,
+      0
+    ],
+    "reserve_24h": [
+      23,
+      22,
+      15,
+      1,
+      0
+    ],
+    "half": [
+      20,
+      14,
+      4,
+      0,
+      0
+    ]
+  },
+  "bird_equal_mean_remaining_ratio": [
+    1,
+    0.736823662907726,
+    0.4743882903539839,
+    0.20927552673274596,
+    0
+  ],
+  "note": "Some displayed medians rounded to 0.001 day; full exact-input numerical results reproducible with scorer. HMM staging envelope and scenario sensitivities, not actual biological compensation. Same previously used sample; plover HOLD unchanged."
+}
