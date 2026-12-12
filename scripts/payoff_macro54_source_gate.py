@@ -34,17 +34,15 @@ try:
     require("hedenstr" in author and "hedh" in author,"author mismatch")
     ver=meta(link(ds,"stash:version"));save("version.json",ver)
     receipt["version"]={k:ver.get(k) for k in ("id","versionNumber","versionStatus","publicationDate")}
-    if str(ver.get("versionStatus","")).lower()!="published":
-        # Public versions listing is an identity correction, not retrying denied bytes.
-        # Do not obtain any file from the submitted version.
-        vv=meta(link(ds,"stash:versions"));save("versions.json",vv)
-        candidates=[v for v in vv.get("_embedded",{}).get("stash:versions",[]) if str(v.get("versionStatus","")).lower()=="published" and str(v.get("publicationDate",""))=="2024-04-24"]
-        require(candidates,"no publicly listed published version matching date")
-        pick=max(candidates,key=lambda v:int(v["versionNumber"]))
-        ver=meta(link(pick,"self"));save("published_version.json",ver)
-        require(ver.get("title")==ds.get("title") and ver.get("publicationDate")=="2024-04-24","published identity mismatch")
-        receipt["version"]={**{k:ver.get(k) for k in ("id","versionNumber","versionStatus","publicationDate")},"url":link(ver,"self")}
-    require(str(ver.get("versionStatus","")).lower()=="published","version not published")
+    # Official Dryad documentation: versionStatus describes ingestion,
+    # curationStatus describes publication; visibility must be public.
+    # https://github.com/datadryad/dryad-app/blob/main/documentation/submission_flow.md
+    require(str(ver.get("versionStatus","")).lower()=="submitted","ingestion incomplete")
+    require(str(ver.get("curationStatus","")).lower()=="published" and str(ver.get("visibility","")).lower()=="public","not publicly published")
+    require(str(ver.get("publicationDate"))=="2024-04-24","publication date mismatch")
+    require(ver.get("title")==ds.get("title"),"title mismatch in version")
+    require(str(ver.get("versionNumber"))=="7" and link(ver,"self")==BASE+"/api/v2/versions/324365","version not pinned")
+    receipt["version"]={**{k:ver.get(k) for k in ("id","versionNumber","versionStatus","curationStatus","visibility","publicationDate")},"url":link(ver,"self")}
     page=link(ver,"stash:files");files=[]
     for _ in range(20):
         j=meta(page);files+=j.get("_embedded",{}).get("stash:files",[])
