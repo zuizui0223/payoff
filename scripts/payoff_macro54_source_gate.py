@@ -34,6 +34,16 @@ try:
     require("hedenstr" in author and "hedh" in author,"author mismatch")
     ver=meta(link(ds,"stash:version"));save("version.json",ver)
     receipt["version"]={k:ver.get(k) for k in ("id","versionNumber","versionStatus","publicationDate")}
+    if str(ver.get("versionStatus","")).lower()!="published":
+        # Public versions listing is an identity correction, not retrying denied bytes.
+        # Do not obtain any file from the submitted version.
+        vv=meta(link(ds,"stash:versions"));save("versions.json",vv)
+        candidates=[v for v in vv.get("_embedded",{}).get("stash:versions",[]) if str(v.get("versionStatus","")).lower()=="published" and str(v.get("publicationDate",""))=="2024-04-24"]
+        require(candidates,"no publicly listed published version matching date")
+        pick=max(candidates,key=lambda v:int(v["versionNumber"]))
+        ver=meta(link(pick,"self"));save("published_version.json",ver)
+        require(ver.get("title")==ds.get("title") and ver.get("publicationDate")=="2024-04-24","published identity mismatch")
+        receipt["version"]={**{k:ver.get(k) for k in ("id","versionNumber","versionStatus","publicationDate")},"url":link(ver,"self")}
     require(str(ver.get("versionStatus","")).lower()=="published","version not published")
     page=link(ver,"stash:files");files=[]
     for _ in range(20):
