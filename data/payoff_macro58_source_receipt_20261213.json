@@ -1,0 +1,112 @@
+{
+  "status": "COMPLETE_AGGREGATE_JOINT_BOUNDS_REFERENCE_READY_GPS_NOT_ACQUIRED",
+  "date": "2026-12-13",
+  "aggregate": {
+    "script_blob": "8b240aadddc5476ceaf67d49d45faaa7960323c9",
+    "script_sha256": "822f39cd6ad95791a46f1e2adb115711ec419b49f6468a7885d8067791671ca8",
+    "output_sha256": "1ce874c87970c1eeb80e6b0e82537e80785cd025f9eed9dacda93897bf38abd8",
+    "table_instances": 148809,
+    "explicit_duration_witnesses": 99,
+    "thresholds_days": [
+      1.5,
+      2,
+      2.5
+    ],
+    "delayed_fast_classified_nonfar_unrestricted": [
+      0,
+      14
+    ],
+    "delayed_fast_classified_nonfar_common_exclusions": [
+      7,
+      14
+    ],
+    "year_2019_minus_2020": [
+      0.4,
+      0.8
+    ]
+  },
+  "manifest": {
+    "run": 49017587558,
+    "artifact": 16635260998,
+    "sha256": "97ca340cd09b74826d3ecd8c53323fe7ac8fb6eef6c6d1846b851920ffaf5d31",
+    "crc": true,
+    "status": "PUBLIC_MANIFEST_READY_NO_ROWS",
+    "original_bitstreams": 18
+  },
+  "initial_reference": {
+    "run": 49017777835,
+    "artifact": 16635671066,
+    "sha256": "27463ad34dc112245b92d409cf568c682ab71387e886e47fea6898ade4970d7d",
+    "status": "HOLD_REFERENCE",
+    "reason": "one empty trailing CSV record, no nonblank ragged row; first three files verified"
+  },
+  "corrected_reference": {
+    "run": 49017904087,
+    "artifact": 16635766189,
+    "sha256": "0a1ea0caaa008c535bd9b4e782144d0bad3e0a9beb6e415a3f061e9e02514f14",
+    "crc": true,
+    "all_six_advertised_md5_size_verified": true,
+    "status": "REFERENCE_AND_README_READY_NO_GPS",
+    "reference_sha256": {
+      "control": "3511591f8bcb58bb9e587603b867a64fb25a0f5ceb82ed8e778699dd5c745f68",
+      "delayed": "811da2fb5a2cc1d3b5067304ee041bfb83ace9a0f5735b649dd758c544adbc7e",
+      "natural": "c02ea4d2eae1663a8c066ebfbde847b8a0eebc009292b0363540b61036be4996"
+    },
+    "readme_sha256": {
+      "control": "9eff7d00068ae34f82634010bc92df4ea67c47a2e7824e86203859937c77d3e2",
+      "delayed": "4bc3e3434a372113cf6c09e669491a36caea9bd569b9bbdb44e5aa6aec75964c",
+      "natural": "2fd6fe6e12c90687c53c3bd439904ef17286cfda78ec9605851515f7c82a62b3"
+    }
+  },
+  "roster": {
+    "control": {
+      "n": 19,
+      "years": {
+        "2019": 9,
+        "2020": 10
+      },
+      "juvenile": 19
+    },
+    "delayed": {
+      "n": 40,
+      "years": {
+        "2019": 20,
+        "2020": 20
+      },
+      "juvenile": 40
+    },
+    "natural": {
+      "archive_n": 153,
+      "years": {
+        "2020": 40,
+        "2021": 37,
+        "2022": 36,
+        "2023": 40
+      },
+      "paper_year_candidate_n": 40,
+      "paper_year_stage": {
+        "juvenile": 21,
+        "nestling": 19
+      }
+    }
+  },
+  "identity": {
+    "within_selected_group_unique_animal_tag_deployment": true,
+    "between_groups_animal_ring_deployment_overlap": 0,
+    "between_groups_tag_overlap": {
+      "control_delayed": 1,
+      "control_natural": 2,
+      "delayed_natural": 1
+    },
+    "required_key": "group + animal/deployment identity, never tag alone",
+    "deploy_on_date_is_not_release_date": true
+  },
+  "gps_compressed_bytes": {
+    "control": 289189615,
+    "delayed": 998013888,
+    "natural": 1413338929
+  },
+  "gps_rows": 0,
+  "individual_outcome_fits": 0,
+  "limits": "Reference roster counts match paper, natural 2020 subset only a candidate until exact paper inclusion verified. Full GPS content/checksums, actual release time/place, and individual linkage not yet verified. No change to main or previous source HOLDs."
+}
