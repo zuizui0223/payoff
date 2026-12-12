@@ -8,7 +8,7 @@ from urllib.error import HTTPError
 
 DOI="10.5061/dryad.44j0zpck5"
 BASE="https://datadryad.org"
-NAME="Little ringed plover reduced data.csv"
+NAME="Little_ringed_plover_reduced_data.csv"
 out=Path(sys.argv[1]);out.mkdir(parents=True,exist_ok=False)
 receipt={"doi":DOI,"status":"HOLD_SOURCE","requests":[],"effect_fits":0}
 def save(n,x): (out/n).write_text(json.dumps(x,sort_keys=True,indent=2,allow_nan=False)+"\n")
@@ -30,6 +30,7 @@ try:
     ds=meta(BASE+"/api/v2/datasets/"+quote("doi:"+DOI,safe=""));save("dataset.json",ds)
     require("seasonal patterns and processes of migration" in ds["title"].lower(),"title mismatch")
     require(DOI in str(ds.get("identifier","")).lower(),"DOI mismatch")
+    require(ds.get("license")=="https://spdx.org/licenses/CC0-1.0.html","license mismatch")
     author=json.dumps(ds.get("authors",[]),ensure_ascii=False).lower()
     require("hedenstr" in author and "hedh" in author,"author mismatch")
     ver=meta(link(ds,"stash:version"));save("version.json",ver)
@@ -56,7 +57,8 @@ try:
     f=found[0];receipt["file_metadata"]=f
     dig=str(f.get("digest",""));typ=str(f.get("digestType","")).lower().replace("-","")
     require(typ in ("md5","sha1","sha256","sha512") and len(dig)==hashlib.new(typ).digest_size*2,"unsupported advertised digest")
-    require(0<int(f["size"])<=2*1024*1024,"file size gate")
+    require(int(f["size"])==47464 and typ=="sha256" and dig=="cb31b8e5f220d65d73624321c18418b30ba4d7f360e81f1cf10e7a4790e763dc","pinned manifest mismatch")
+    require(link(f,"stash:download")==BASE+"/api/v2/files/3084061/download","file route mismatch")
     b=get(link(f,"stash:download"),"*/*")
     require(len(b)==int(f["size"]) and hashlib.new(typ,b).hexdigest().lower()==dig.lower(),"advertised digest/size mismatch")
     # Byte-preserving parsing for schema only; no row-level score or guessed dates.
