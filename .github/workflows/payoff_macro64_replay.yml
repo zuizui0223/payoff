@@ -1,0 +1,74 @@
+name: PAYOFF Macro64 clean frozen replay
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    branches: [analysis/payoff-b-macro63-internal-review-20261213]
+    paths:
+      - 'scripts/payoff_macro64_*'
+      - 'data/payoff_macro64_replay_manifest.json'
+      - '.github/workflows/payoff_macro64_replay.yml'
+      - 'reproduction/payoff_b_dec13/**'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        lane: [recourse, movement, published, empirical, figures]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - run: python -m pip install -r reproduction/payoff_b_dec13/requirements.txt
+      - name: Retrieve authorized pinned archives
+        if: matrix.lane == 'empirical'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/payoff_macro64_fetch_artifacts.py "${{ runner.temp }}/inputs"
+      - run: python scripts/payoff_macro64_replay.py --lane "${{ matrix.lane }}" --inputs "${{ runner.temp }}/inputs" --out "${{ runner.temp }}/replay"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: macro64-${{ matrix.lane }}
+          path: ${{ runner.temp }}/replay/
+          retention-days: 30
+          if-no-files-found: warn
+  prepare:
+    needs: replay
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - uses: actions/download-artifact@v4
+        with:
+          name: macro64-movement
+          path: ${{ runner.temp }}/results
+      - uses: actions/download-artifact@v4
+        with:
+          name: macro64-empirical
+          path: ${{ runner.temp }}/results-empirical
+      - run: cp "${{ runner.temp }}/results-empirical/"*.json "${{ runner.temp }}/results/"
+      - name: Retrieve authorized pinned archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/payoff_macro64_fetch_artifacts.py "${{ runner.temp }}/inputs"
+      - run: python scripts/payoff_macro64_replay.py --lane prepare --inputs "${{ runner.temp }}/inputs" --results "${{ runner.temp }}/results" --out "${{ runner.temp }}/prepare"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: macro64-prepare
+          path: ${{ runner.temp }}/prepare/
+          retention-days: 30
+          if-no-files-found: warn
