@@ -10,3 +10,7 @@
 | Other prior empirical results | Dec10/Nov29 ledger and M43/M44 reports | Earlier archived replay and locally delivered scripts not all included as executable inputs; M44 external pair and complete snow gates remain HOLD. |
 
 Every exact replay input and output hash is in the manifest. Source access is distinct from a licence to redistribute. Prior verified CC0 metadata is not a blanket clearance for derived archive contents or third-party climate inputs. A durable, rights-reviewed repository/DOI with independent access for anonymous reviewers remains to be arranged. The workflow archives are temporary and private to authorized repository users.
+
+## Macro65–66 addendum
+
+Stork original-source replay PASS (four original checksums, identical daily tables and downstream scores). Wigeon original Movebank bitstream 454316036 bytes, newly measured SHA256 78db1d8a689e94e36679d3d98220704100ebeac47ccd601bddb43441d8465851; original normalization and HMM outputs match historical archived hashes. The original raw download hash was unavailable. Weather source boundary: the two audited pinned wigeon archives contain POWER cell-year TGS, POWER/ERA5 event TGS and request provenance, but no original temperature series; 2,880 linkage identities pass. Raw provider series reconstruction is still HOLD, not a failure of the biological model. Neither new replay grants rights to redistribute raw files or a durable anonymous-review location.
