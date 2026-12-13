@@ -1,0 +1,54 @@
+{
+  "status": "FROZEN_BEFORE_REPLAY",
+  "base": "f6a4c201788899718d47ab2b3db4ffdc2bb2b7ee",
+  "reducer_blob": "6dc213b7b254203d2815a7b874a7ab5605ee3c00",
+  "scorer59_blob": "33dad93d5fe5d8c1e9f8210fa87a1c9ca3cb1a69",
+  "scorer60_blob": "dab66990dabe8ce6d632255064bcf18fdb5fed79",
+  "shards": [
+    {
+      "shard": "control",
+      "gps_sha256": "55c6bbd61738bce531f4ba8a036c5412517377421c4f70a84ed7f23d50ce27e3",
+      "daily_sha256": "5ceda3c5490b615ac69a7f2a3b05aaace6ab91bb5b8a05c130f3eb135aad53d2",
+      "rows": 8621096,
+      "accepted": 7790335,
+      "daily_rows": 2664,
+      "birds": 19,
+      "crc32": "3c8a47a3"
+    },
+    {
+      "shard": "delayed1",
+      "gps_sha256": "a3a3e153e0910dee9725c31f9f386e47aae47af91a9d8c29e75892c9aae0ace5",
+      "daily_sha256": "33ecc30efaf4f5e41b1c4b0b96d580802f2a983dc0e67082500935dffabb68b2",
+      "rows": 9136163,
+      "accepted": 7146009,
+      "daily_rows": 3287,
+      "birds": 11,
+      "crc32": "1c516639"
+    },
+    {
+      "shard": "delayed2",
+      "gps_sha256": "fb1fc3fc47dd18f131839f32305a4c21b7a3726bddbc3b8f1d43a3b1447e1f92",
+      "daily_sha256": "14150fab8e03a652cfe4ff412ab60a222d8591e95e7ac63f511cf9eaa319eba9",
+      "rows": 10377147,
+      "accepted": 7794338,
+      "daily_rows": 3599,
+      "birds": 16,
+      "crc32": "8fc26dd8"
+    },
+    {
+      "shard": "delayed3",
+      "gps_sha256": "1002a73a09615881b005d43c7ed1d9c5596d949a33ab3e003072a99d25fcd197",
+      "daily_sha256": "fd6965c7d56e5ec94ad0421e7b3877e6d74e6ba19b1d32adda69329a016f5925",
+      "rows": 10961211,
+      "accepted": 8087184,
+      "daily_rows": 3730,
+      "birds": 13,
+      "crc32": "05098420"
+    }
+  ],
+  "final_hashes": {
+    "payoff_macro59_first_fix_results.json": "954950169350322b42859937da1707c50a933c0737c4e1da37501b7d72058663",
+    "payoff_macro60_results.json": "305f1e5bd89b248774d4a990d9f372533f813324cdde88bbdee82431ee1b2e0d"
+  },
+  "limits": "Same reducer/estimand, new raw replay, not independent algorithmic or biological replication. Original scoring requires artifact ZIP identity, so verify regenerated daily.csv byte equality before using original pinned scoring ZIPs. No new fit/threshold, no public locations or raw data redistributed."
+}
