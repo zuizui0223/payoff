@@ -16,7 +16,10 @@ def main():
         if not f.exists():
             tmp=f.with_suffix('.part')
             # Do not use --location-trusted. Do not log request headers or signed URLs.
-            subprocess.run(['curl','--silent','--show-error','--fail','--location','--max-time','180','--proto','=https','--proto-redir','=https','-H','Authorization: Bearer '+token,'-H','Accept: application/vnd.github+json','-o',str(tmp),'https://api.github.com/repos/'+repo+'/actions/artifacts/'+str(x['id'])+'/zip'],check=True)
+            if not token or any(ch in token for ch in '\r\n"\\'):raise ValueError('unexpected token format')
+            config='header = "Authorization: Bearer '+token+'"\n'
+            cp=subprocess.run(['curl','--config','-','--silent','--show-error','--fail','--location','--max-time','180','--proto','=https','--proto-redir','=https','-H','Accept: application/vnd.github+json','-o',str(tmp),'https://api.github.com/repos/'+repo+'/actions/artifacts/'+str(x['id'])+'/zip'],input=config,text=True)
+            if cp.returncode:raise RuntimeError('artifact request failed: '+x['name'])
             if hashlib.sha256(tmp.read_bytes()).hexdigest()!=x['sha256']:raise ValueError('archive hash mismatch: '+x['name'])
             tmp.rename(f)
         if hashlib.sha256(f.read_bytes()).hexdigest()!=x['sha256']:raise ValueError('archive hash mismatch: '+x['name'])

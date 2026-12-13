@@ -72,3 +72,20 @@ jobs:
           path: ${{ runner.temp }}/prepare/
           retention-days: 30
           if-no-files-found: warn
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - run: mkdir -p "${{ runner.temp }}/handoff" && python scripts/payoff_macro64_pack.py "${{ runner.temp }}/handoff/payoff_b_dec13_source_kit.zip"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: macro64-source-kit
+          path: ${{ runner.temp }}/handoff/
+          retention-days: 30
+          if-no-files-found: error
