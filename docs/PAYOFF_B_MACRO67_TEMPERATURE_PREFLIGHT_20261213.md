@@ -1,0 +1,11 @@
+# Macro67 preflight receipt — retrieval in progress, not a completed replay
+2026-12-13. Design 353dc08a113542e0688c170a4f1a4ea7e557cb0e; executed head 08e5cd9d25b198c5aa6b6b2f861520a8d0ef9698. Draft PR #505. Run 49072987714 launched; both jobs observed at the temperature-retrieval step. No new onset scores admitted at this checkpoint.
+
+Offline preflight against the exact original movement/calibration ZIP members:
+- Source tables: 232 POWER query coordinates, 696 unique cell-year onsets, all 2018–2020; 256 unique ERA5 event keys, ordered by 147/100/9 events in 2018/2019/2020.
+- Reconstructed the original ERA5 year-by-20-location batching, compared every query parameter (including all ordered 8-decimal coordinates, model, temperature unit, GMT, nearest-cell selection, elevation nan and start/end dates) against the 14 archived HTTP200 request URLs. All 14 exact matches. No new coordinate or request set selected.
+- Current NASA POWER API tutorial https://power.larc.nasa.gov/docs/tutorials/service-data-request/api/ recommends no more than five concurrent requests. Replay caps at three, stops on errors. Original 0.5-degree queried coordinates preserved, not represented as independent native POWER cells.
+- Open-Meteo free non-commercial API terms https://open-meteo.com/en/terms and call-accounting guidance https://open-meteo.com/en/pricing checked. Estimated weighted cost of exact 14 original requests: 3877.2143 (location-days divided by 14; one variable and model); one worker, at least 65 seconds between starts, no retry after an error. This is an estimate, not a guarantee of the provider's current accounting or remaining shared quota. No source bypass.
+- Both jobs verify archived source hashes and historical TGS functions. Temperature-only cache uses request ordinals rather than animal identifiers or positions. Receipt status remains pending until all required support and output comparisons have been checked. A historical temperature series checksum is not available, so exact onset agreement would not certify original-series identity.
+
+No new biological inference, no weather-source equivalence claim, no replacement of frozen results. Source rights, independent author review and submission HOLD remain unchanged.

@@ -1,0 +1,44 @@
+name: PAYOFF Macro67 temperature source replay
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    branches: [analysis/payoff-b-macro66-wigeon-source-replay-20261213]
+    paths:
+      - 'scripts/payoff_macro67_temperature_replay.py'
+      - '.github/workflows/payoff_macro67_temperature_replay.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  temperature:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        lane: [power, era5]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 906aa634ff260ee2f8dfe8a42bcdd60cc7f0f907
+          path: historical
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.14'
+      - name: Retrieve exact archived inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/payoff_macro64_fetch_artifacts.py "${{ runner.temp }}/inputs"
+      - name: Replay temperature retrieval and fixed onset transform
+        run: python scripts/payoff_macro67_temperature_replay.py --lane "${{ matrix.lane }}" --historical historical --inputs "${{ runner.temp }}/inputs" --out "${{ runner.temp }}/temperature"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: macro67-${{ matrix.lane }}-private-cache-and-receipt
+          path: ${{ runner.temp }}/temperature/
+          retention-days: 30
+          if-no-files-found: warn

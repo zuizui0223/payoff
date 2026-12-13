@@ -1,0 +1,27 @@
+{
+  "admitted_daily_values": 54281,
+  "cache_artifact_sha256": "0a256165a19c862a99921fbda1a61710eb164078947ff54e498d8bcaaaf5ca32",
+  "coverage_days_per_event": {
+    "212": 247,
+    "213": 9
+  },
+  "event_count": 256,
+  "event_onset_difference_counts": {
+    "0": 256
+  },
+  "exact_decimal_minus_historical_float_onset_counts": {
+    "0": 256
+  },
+  "exact_decimal_tied_minimum_events": 0,
+  "grid_and_coverage_equal_retrieval_receipt_events": 256,
+  "hourly_values": 1302744,
+  "limits": "Fresh cached ERA5 hourly values; GMT daily aggregation. Grid identity checked at retrieval and linked receipt, not independently reconstructed from temperature-only cache. Original September raw series and HTTP payloads absent. No new retrieval, source-equivalence or biological inference.",
+  "max_event_phase_arithmetic_error_days": 0.0,
+  "null_hourly_values": 0,
+  "source_archive_sha256": [
+    "d61afae4a4dcf62f0947c5ec49684aeb4cebad18fabde9b8eb74035fe4326388",
+    "f65dac21dd23cdc38c84b2165daec06c5290688e90992eb824496cca82cf409f"
+  ],
+  "status": "PASS_OFFLINE_ERA5_CACHE_REPLAY",
+  "verified_batches": 14
+}
