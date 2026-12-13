@@ -1,6 +1,6 @@
 # When better seasonal information increases timing separation
 
-**Theory-led Major Article — internal candidate, 13 December 2026 (Macro63 internal-review revision).** Supersedes neither the archived 10 December candidate nor the separate theorem paper. Four rendered development figures; supporting tables and derivations in the companion supplement. Figures are pending author and editor review. Author approval and submission remain on HOLD.
+**Theory-led Major Article — internal candidate, 13 December 2026 (Macro63 internal-review revision).** Supersedes neither the archived 10 December candidate nor the separate theorem paper. Four rendered development figures; supporting tables and derivations in the reviewed companion supplement (PAYOFF_B_INFORMATION_ACTIONABILITY_DEC13_REVIEWED_SUPPLEMENT.md). Figures are pending author and editor review. Author approval and submission remain on HOLD.
 
 ## Abstract
 
@@ -44,7 +44,7 @@ A restricted bridge makes this statement relevant to a pair. Suppose both partne
 G_b=E[d_b^2+2d_b(n-v)]\geq \Delta M_b .
 \]
 
-Here G_b is A's constrained risk reduction. The risk gain G_b weakly increases as b is relaxed by the preceding convex-risk theorem; the gap weakly increases separately because clipping differences pointwise diminishes as the lower bound decreases. With identical shared refinement, both choose v and the gap remains zero. Unequal bounds can reverse the separation result. For example, target dates 110/130, prior mean 120 and q=.9 give a unilateral gap of 4.5 squared days under shared b=125 and 64 under shared b=110; fixing A's bound at 125 but B's at 130 instead reduces the pre-existing gap by 10.5 while improving A's loss by 4.5. This bridge concerns one-stage independently chosen constrained dates; it is not a claim that all later options amplify separation or that interacting players optimize independently in nature.
+Here G_b is A's constrained risk reduction. The risk gain G_b weakly increases as b is relaxed by the preceding convex-risk theorem; the gap weakly increases separately because the absolute difference between the two clipped forecasts is pointwise nondecreasing as the lower bound decreases. With identical shared refinement, both choose v and the gap remains zero. Unequal bounds can reverse the separation result. For example, target dates 110/130, prior mean 120 and q=.9 give a unilateral gap of 4.5 squared days under shared b=125 and 64 under shared b=110; fixing A's bound at 125 but B's at 130 instead reduces the pre-existing gap by 10.5 while improving A's loss by 4.5. This bridge concerns one-stage independently chosen constrained dates; it is not a claim that all later options amplify separation or that interacting players optimize independently in nature.
 
 The primary factorial prediction is explicit. Let M(b,U) and M(b,S) be expected squared pair gaps under unilateral and identical shared refinement, and let b_r≤b_t denote relaxed and tight common bounds. Then
 
