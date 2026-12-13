@@ -1,0 +1,20 @@
+{
+  "archives": [
+    "d61afae4a4dcf62f0947c5ec49684aeb4cebad18fabde9b8eb74035fe4326388",
+    "f65dac21dd23cdc38c84b2165daec06c5290688e90992eb824496cca82cf409f"
+  ],
+  "era5_request_receipts": 14,
+  "era5_valid_daily_value_counts": {
+    "212": 247,
+    "213": 9
+  },
+  "event_keys": 256,
+  "identity_checks": 2880,
+  "limits": "Only the two exact archived bundles audited. Retained derived onset tables and request logs, not the daily/hourly temperature series. Cannot establish original provider byte equality, reproduce onset derivation, or infer environmental cue use. No new weather requests or effects.",
+  "max_absolute_difference_days": 2.842170943040401e-14,
+  "power_cell_years": 696,
+  "power_cells": 232,
+  "raw_temperature_series_in_audited_archives": false,
+  "status": "PASS_RETAINED_ONSET_AND_PHASE_LINKAGE_ONLY",
+  "transition_keys": 224
+}

@@ -1,0 +1,44 @@
+name: PAYOFF Macro66 historical wigeon replay
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    branches: [analysis/payoff-b-macro65-gps-raw-replay-20261213]
+    paths:
+      - 'scripts/payoff_macro66_wigeon_replay.py'
+      - '.github/workflows/payoff_macro66_wigeon_replay.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        lane: [normalize, hmm]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 906aa634ff260ee2f8dfe8a42bcdd60cc7f0f907
+          path: historical
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.14'
+      - run: python -m pip install pandas==3.0.6 numpy==2.5.3 scipy==1.18.1 pyproj==3.8.0
+      - name: Retrieve original authorized archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/payoff_macro64_fetch_artifacts.py "${{ runner.temp }}/inputs"
+      - run: python scripts/payoff_macro66_wigeon_replay.py --lane "${{ matrix.lane }}" --historical historical --archive "${{ runner.temp }}/inputs/payoff_wigeon_original_reconstruction.zip" --out "${{ runner.temp }}/replay"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: macro66-${{ matrix.lane }}
+          path: ${{ runner.temp }}/replay/
+          retention-days: 30
+          if-no-files-found: warn
