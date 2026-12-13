@@ -1,0 +1,103 @@
+{
+  "schema": "macro64-replay-v1",
+  "base": "276cd4a4b4c27742fd19fef0c1bf7c424ee89d20",
+  "source_blobs": {
+    "scripts/payoff_macro45_pair_gap.py": "2ca80de864b084d0e159271ba75e03c4dfb0b9d3",
+    "scripts/payoff_macro46_recourse_game.py": "0b7090ff17ecd65685d4b318d029e17b1c27e1c0",
+    "scripts/payoff_macro47_asymmetric_recourse.py": "cdf016bc4a029aac4d35b7cf4b88f2a45c3d0348",
+    "scripts/payoff_macro47_audit.py": "33505569d7c3ae806aa7e1f858b4606fe3293b8f",
+    "scripts/payoff_macro48_delayed_disclosure.py": "03b6b247a78a9b44eb2a49fe00e367611b482ebe",
+    "scripts/payoff_macro49_private_recourse.py": "ff8f06bb67500b92a61d14320c8cf4469361330f",
+    "scripts/payoff_macro50_move_wait.py": "2ea80767100f700155e4f896d5ef912707677d2b",
+    "scripts/payoff_macro51_region.py": "98e3bd199fa042f20bde233da9ae956e2fe92f4d",
+    "scripts/payoff_macro52_observation_time.py": "c858df86747ecd0d7601e569c4ee95b365a48275",
+    "scripts/payoff_macro53_affordability.py": "56ed6adf7f3bb71447bb047b465aac3118638a45",
+    "scripts/payoff_macro55_staging_budget.py": "ace288d44f2ebd681286b11752d3383e39fd0afb",
+    "scripts/payoff_macro56_recourse_components.py": "1fd2d8dc04991f37765a7524e04b298bfd863313",
+    "scripts/payoff_macro57_aggregate_bounds.py": "78bdc25eba2800f92807c7ec72ad4be4d55a07f7",
+    "scripts/payoff_macro58_joint_bounds.py": "8b240aadddc5476ceaf67d49d45faaa7960323c9",
+    "scripts/payoff_macro59_first_fix_score.py": "33dad93d5fe5d8c1e9f8210fa87a1c9ca3cb1a69",
+    "scripts/payoff_macro59_gps_shard.py": "6dc213b7b254203d2815a7b874a7ab5605ee3c00",
+    "scripts/payoff_macro60_deadline_reach.py": "dab66990dabe8ce6d632255064bcf18fdb5fed79",
+    "scripts/payoff_macro62_audit_theory.py": "8948849706b64ddc408ecf280d8540ffea47d6b2",
+    "scripts/payoff_macro62_prepare_figures.py": "f56899fdcf49fb042057cfc405be3bbc652ef87d",
+    "scripts/payoff_macro62_render_figures.py": "835c4b2a3f0294d5832f1635bf868e825ac710b5",
+    "data/payoff_macro62_figure_data.json": "56db9797a5116173ee94bcc2945eec04c5df9eb5",
+    "scripts/payoff_macro58_reference_gate.py": "3043ceb60c88ba1204806ecab7a893d2cdf47c7f",
+    "scripts/payoff_macro58_dspace_manifest.py": "f983ac71d33bec358de6b7940130eda45a5b127a",
+    "scripts/replay_payoff_dec10_archives.py": "c6869866159d833724484b257c87e76712f3827c",
+    "scripts/payoff_dec10_replay_requirements.txt": "4476943684f2039fe9b4f7bea15b5e4016d1b5bb",
+    "manuscript/PAYOFF_B_INFORMATION_ACTIONABILITY_DEC13_REVIEWED.md": "d39c1265d9488f96f0aaab117f1d8fbc3c6d8ce3",
+    "manuscript/PAYOFF_B_INFORMATION_ACTIONABILITY_DEC13_REVIEWED_SUPPLEMENT.md": "ff980c8cbe6695955cae73bea948a18b9b73f9b9"
+  },
+  "artifacts": [
+    {
+      "name": "payoff_macro43_aggregate.zip",
+      "id": 16420616050,
+      "sha256": "1d0983d441c1eac8f1c621539ef71ac7cf091f6c6bf3a072c7f2aa89c1714630"
+    },
+    {
+      "name": "payoff_wigeon_original_reconstruction.zip",
+      "id": 10678143392,
+      "sha256": "d61afae4a4dcf62f0947c5ec49684aeb4cebad18fabde9b8eb74035fe4326388"
+    },
+    {
+      "name": "payoff_wigeon_calibration_archive.zip",
+      "id": 10785655358,
+      "sha256": "f65dac21dd23cdc38c84b2165daec06c5290688e90992eb824496cca82cf409f"
+    },
+    {
+      "name": "payoff_wigeon_connectivity_archive.zip",
+      "id": 10902930534,
+      "sha256": "323efb5a34b96d5f779340a5ce777a272dd2300ba078eec6fd079b4d3bbec262"
+    },
+    {
+      "name": "macro58_reference.zip",
+      "id": 16635766189,
+      "sha256": "0a1ea0caaa008c535bd9b4e782144d0bad3e0a9beb6e415a3f061e9e02514f14"
+    },
+    {
+      "name": "macro59-control-reduced.zip",
+      "id": 16646830186,
+      "sha256": "c6a1c08430da2fb42d9af5be2c7394b85016bc66a5598f1b74cf62f7b0823fa1"
+    },
+    {
+      "name": "macro59-delayed1-reduced.zip",
+      "id": 16646447639,
+      "sha256": "26c0ff6471b9f1f62d48f0ccbc22a5c8eaaff0793218dfd21e1aa9c2818f79c9"
+    },
+    {
+      "name": "macro59-delayed2.zip",
+      "id": 16645074992,
+      "sha256": "6f4a2575eaece8d87da3f81b823eb0eeb28748603cda6a6feec5070a3de2ec08"
+    },
+    {
+      "name": "macro59-delayed3-reduced.zip",
+      "id": 16646367655,
+      "sha256": "f4e73c44972215ee30b386b15503a5ee73aa88bfe41d396a039f1469ded875e1"
+    }
+  ],
+  "expected_json_sha256": {
+    "payoff_macro45_pair_gap_results.json": "dbab001561faaab433141abd90c1e852fd10aa5bfb96c2f463d8da62b8b3721c",
+    "payoff_macro46_recourse_game_results.json": "7fec8b6eae98b932bb2c01c3eb90f55075958d8c131b9a8d04ee145a310611d7",
+    "payoff_macro47_results.json": "af0142ea1dd4209c53f5ad29f2880ca455f47cd0188009363f361215526e9aaf",
+    "payoff_macro48_results.json": "f408550d23c9507e0f24f69b9f48d1608d2eecae240d1756fd1d2f68532fdcdd",
+    "payoff_macro49_results.json": "52ae93d5ce0a6f733293fa1611fc012a70d43ef1b64723d084aaae7f5847352c",
+    "payoff_macro50_results.json": "4de44e422bc48ece80b6a40b35833551a372d63a5ec46bb6be1fcc865c003e69",
+    "payoff_macro51_region_results.json": "3451babf6146efd9eb5a44af1dcb9dff5ac9b85868766ae867e57edc04c1b1e5",
+    "payoff_macro52_results.json": "4d8cbd52ebb91a25cc5baa29976e4aef953b52da93f9cef0dff61568ad23200e",
+    "payoff_macro53_results.json": "73f6daf3e7c36095a05c0b302787490f9332ded0ed9682f08034af5f28ddaf47",
+    "payoff_macro55_results.json": "4818c8bf1090ac8c4034da1d696713b2d7f8724085371c76fce0d52a4c39b790",
+    "payoff_macro56_results.json": "4a3771fd424cc5c893c9f1852a70e9380f3b22b0fa402cee238e4aecb851411d",
+    "payoff_macro57_aggregate_results.json": "a22d2d3eb693aca39ad9b817af979451c7df290e9229289638561537c2293ef5",
+    "payoff_macro58_results.json": "1ce874c87970c1eeb80e6b0e82537e80785cd025f9eed9dacda93897bf38abd8",
+    "payoff_macro59_first_fix_results.json": "954950169350322b42859937da1707c50a933c0737c4e1da37501b7d72058663",
+    "payoff_macro60_results.json": "305f1e5bd89b248774d4a990d9f372533f813324cdde88bbdee82431ee1b2e0d",
+    "figure_data.json": "c0655036d5cf002e09aa92419b22e2444ea26cbfd0e8298efdb59454d1f4fd29"
+  },
+  "compressed_csv_sha256": {
+    "payoff_macro48_results.csv.gz": "138771d35490b2807c6face09999a709d992c0e5f7e6192c04376c86d4536492",
+    "payoff_macro49_results.csv.gz": "46ba8dfa78706e760bbd586dd722c7f10d2c950963287c4ff2a9b127ef74c1a6"
+  },
+  "limits": "Byte equality on listed JSON outputs; no new raw GPS replay, HMM reconstruction, provider normalization or new biological validation. Older Macro24-42 package separate; M44 local score not included, M54 raw HOLD. No source rights clearance."
+}
