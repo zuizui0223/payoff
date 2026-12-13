@@ -1,0 +1,33 @@
+name: PAYOFF Macro62 theory audit and development figures
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    branches:
+      - analysis/payoff-b-macro61-integrated-20261213
+    paths:
+      - 'scripts/payoff_macro62_*'
+      - 'data/payoff_macro62_figure_data.json'
+      - '.github/workflows/payoff_macro62_figures.yml'
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install matplotlib==3.10.8 numpy==2.3.5 sympy==1.14.0
+      - run: python scripts/payoff_macro62_audit_theory.py
+      - run: python scripts/payoff_macro62_render_figures.py data/payoff_macro62_figure_data.json "${{ runner.temp }}/dec13_figures"
+      - run: cd "${{ runner.temp }}/dec13_figures" && sha256sum figure* > SHA256SUMS.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: payoff-b-dec13-development-figures
+          path: ${{ runner.temp }}/dec13_figures/
+          retention-days: 30
+          if-no-files-found: error
