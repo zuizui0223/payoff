@@ -1,0 +1,35 @@
+name: PAYOFF Macro59 original GPS acquisition
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    branches:
+      - analysis/payoff-b-macro58-joint-task-identification-20261213
+    paths:
+      - 'scripts/payoff_macro59_gps_shard.py'
+      - '.github/workflows/payoff_macro59_gps.yml'
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [control, delayed1, delayed3]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 numpy==2.1.3
+      - run: python scripts/payoff_macro59_gps_shard.py "${{ matrix.shard }}" "${{ runner.temp }}/macro59_${{ matrix.shard }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: macro59-${{ matrix.shard }}
+          path: ${{ runner.temp }}/macro59_${{ matrix.shard }}/
+          retention-days: 30
+          if-no-files-found: error
