@@ -1,0 +1,121 @@
+{
+  "status": "COMPLETE_DESCRIPTIVE_FIRST_FIX_PASSAGE",
+  "date": "2026-12-13",
+  "score_commit": "9241f47e7edd5d769cccd399b35cde3416966e09",
+  "score_blob": "33dad93d5fe5d8c1e9f8210fa87a1c9ca3cb1a69",
+  "score_sha256": "e3765bd0528d62ab23a1723e8c17ff98181c570f583738654db063e029ca38ff",
+  "result_sha256": "954950169350322b42859937da1707c50a933c0737c4e1da37501b7d72058663",
+  "reference_artifact": 16635766189,
+  "reference_sha256": "0a1ea0caaa008c535bd9b4e782144d0bad3e0a9beb6e415a3f061e9e02514f14",
+  "inputs": [
+    {
+      "shard": "control",
+      "run": 49044147153,
+      "artifact": 16646830186,
+      "sha256": "c6a1c08430da2fb42d9af5be2c7394b85016bc66a5598f1b74cf62f7b0823fa1",
+      "raw_rows": 8621096,
+      "accepted_rows": 7790335,
+      "daily_rows": 2664,
+      "birds": 19
+    },
+    {
+      "shard": "delayed1",
+      "run": 49044147153,
+      "artifact": 16646447639,
+      "sha256": "26c0ff6471b9f1f62d48f0ccbc22a5c8eaaff0793218dfd21e1aa9c2818f79c9",
+      "raw_rows": 9136163,
+      "accepted_rows": 7146009,
+      "daily_rows": 3287,
+      "birds": 11
+    },
+    {
+      "shard": "delayed2",
+      "run": 49043767832,
+      "artifact": 16645074992,
+      "sha256": "6f4a2575eaece8d87da3f81b823eb0eeb28748603cda6a6feec5070a3de2ec08",
+      "raw_rows": 10377147,
+      "accepted_rows": 7794338,
+      "daily_rows": 3599,
+      "birds": 16
+    },
+    {
+      "shard": "delayed3",
+      "run": 49044147153,
+      "artifact": 16646367655,
+      "sha256": "f4e73c44972215ee30b386b15503a5ee73aa88bfe41d396a039f1469ded875e1",
+      "raw_rows": 10961211,
+      "accepted_rows": 8087184,
+      "daily_rows": 3730,
+      "birds": 13
+    }
+  ],
+  "counts": {
+    "raw_rows": 39095617,
+    "accepted_rows": 30817866,
+    "daily_rows": 13280,
+    "roster": 59,
+    "documented_complete": 32
+  },
+  "contrasts_days": {
+    "2019": {
+      "entry": 25.2965508341,
+      "duration": -2.49893160273,
+      "exit": 22.7976192313
+    },
+    "2020": {
+      "entry": 27.2548249421,
+      "duration": 1.95235532407,
+      "exit": 29.2071802662
+    },
+    "pooled": {
+      "entry": 25.0008207153,
+      "duration": -1.53335779775,
+      "exit": 23.4674629176
+    },
+    "equal_year": {
+      "entry": 26.2756878881,
+      "duration": -0.27328813933,
+      "exit": 26.0023997488
+    }
+  },
+  "complete": {
+    "control": [
+      17,
+      19
+    ],
+    "delayed": [
+      15,
+      40
+    ],
+    "control_2019": [
+      9,
+      9
+    ],
+    "delayed_2019": [
+      14,
+      20
+    ],
+    "control_2020": [
+      8,
+      10
+    ],
+    "delayed_2020": [
+      1,
+      20
+    ]
+  },
+  "geography": {
+    "fast_delayed": 10,
+    "fast_delayed_documented_below30": 0,
+    "fast_delayed_monitored_to_jan31": 9,
+    "control_documented_below30": 2,
+    "delayed_documented_below30": 0
+  },
+  "verification": {
+    "two_runs_byte_identical": true,
+    "synthetic_checks": 7,
+    "shard_merge_permutations": 6,
+    "oct_dec_windows_identical": true
+  },
+  "limits": "Observed passage conditional on documented completers, not causal delay recovery. No release-time imputation, actual winter destination, fitness or cue inference. No raw individual records or coordinates committed."
+}
