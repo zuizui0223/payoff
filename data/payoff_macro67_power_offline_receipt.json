@@ -1,0 +1,36 @@
+{
+  "admitted_jan_jul_daily_values": 147784,
+  "cache_artifact_sha256": "15a23bd5e12959724702dda727844a1a2e10c776d2b3861af567e589d2c1d2c7",
+  "cached_series_verified": 232,
+  "calendar_daily_values": 254272,
+  "coverage_days_per_cell_year": {
+    "212": 464,
+    "213": 232
+  },
+  "event_onset_difference_counts": {
+    "0": 256
+  },
+  "exact_decimal_minus_historical_float_onset_counts": {
+    "0": 696
+  },
+  "exact_decimal_tied_minimum_cell_years": 1,
+  "fill_values_entire_window": 0,
+  "limits": "Freshly retrieved temperature-only values, not original September series or raw provider response bytes. Cached response digests link to retrieval receipts, not recoverable original HTTP bytes. Decimal is a diagnostic, not a replacement for the historical estimator. POWER and ERA5 use different source/time standards; no independence or biological validation claim. No new requests.",
+  "max_event_phase_arithmetic_error_days": 0.0,
+  "onset_checks": 696,
+  "onset_difference_counts": {
+    "0": 696
+  },
+  "provider_headers": [
+    {
+      "api_version": "v2.10.5",
+      "count": 232,
+      "sources": [
+        "MERRA2"
+      ],
+      "time_standard": "LST"
+    }
+  ],
+  "source_sha256": "d61afae4a4dcf62f0947c5ec49684aeb4cebad18fabde9b8eb74035fe4326388",
+  "status": "PASS_OFFLINE_POWER_CACHE_REPLAY"
+}
