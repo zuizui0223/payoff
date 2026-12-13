@@ -1,0 +1,167 @@
+{
+  "status": "COMPLETE_DOCUMENTED_REACH_AND_CONDITIONAL_BOUNDS",
+  "date": "2026-12-13",
+  "design_commit": "b1d0cef73f9750f96c185be3a315d01705ce811e",
+  "scorer_blob": "dab66990dabe8ce6d632255064bcf18fdb5fed79",
+  "scorer_sha256": "04f2a3d3284551a0ebd67dce51793ec18e5890827b624a55c6309c47c62a045a",
+  "result_sha256": "305f1e5bd89b248774d4a990d9f372533f813324cdde88bbdee82431ee1b2e0d",
+  "artifacts": [
+    16635766189,
+    16646830186,
+    16646447639,
+    16645074992,
+    16646367655
+  ],
+  "roster": 59,
+  "daily_rows": 13280,
+  "accepted_fixes": 30817866,
+  "primary": {
+    "deadline": "10-31",
+    "threshold_latitude_strictly_below": 44,
+    "control": [
+      17,
+      19
+    ],
+    "delayed": [
+      15,
+      40
+    ],
+    "observed_difference": -0.5197368421052632,
+    "unrestricted_bounds": [
+      -0.625,
+      0.10526315789473684
+    ],
+    "conditional_bounds": [
+      -0.625,
+      -0.26973684210526316
+    ],
+    "additional_delayed_hits_to_erase": 21,
+    "conditional_negative_delayed": 15,
+    "conditional_negative_control": 0,
+    "year_equal_difference": -0.525
+  },
+  "grid_columns": [
+    47.5,
+    44,
+    40,
+    35,
+    30
+  ],
+  "grid_observed_counts": [
+    [
+      "08-31",
+      [
+        19,
+        15,
+        4,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      "09-30",
+      [
+        19,
+        17,
+        9,
+        6,
+        2
+      ],
+      [
+        27,
+        15,
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      "10-31",
+      [
+        19,
+        17,
+        10,
+        7,
+        2
+      ],
+      [
+        27,
+        15,
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      "11-30",
+      [
+        19,
+        17,
+        10,
+        7,
+        2
+      ],
+      [
+        28,
+        15,
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      "12-31",
+      [
+        19,
+        17,
+        10,
+        7,
+        2
+      ],
+      [
+        29,
+        15,
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      "01-31",
+      [
+        19,
+        17,
+        10,
+        7,
+        2
+      ],
+      [
+        29,
+        15,
+        0,
+        0,
+        0
+      ]
+    ]
+  ],
+  "strict_negative_upper_grid_cells": {
+    "unrestricted": 0,
+    "g1": 23,
+    "g7": 23,
+    "g14": 23
+  },
+  "verification": {
+    "synthetic_checks": 7,
+    "direct_group_counts": 180,
+    "shard_permutations": 6,
+    "identical_json_stdout": true
+  },
+  "limits": "Observed documented reach; conditional bounds require no missed visit for dense-coverage nonhits. No causal inference, true destination, fitness or cue-use claim."
+}
