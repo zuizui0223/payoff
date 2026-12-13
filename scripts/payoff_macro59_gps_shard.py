@@ -48,9 +48,19 @@ def reduce(key,out):
             totals={};cover=set();bad={}
             def count(k,n):bad[k]=bad.get(k,0)+int(n)
             with zipfile.ZipFile(tmp/'gps.zip') as z:
+                # Diagnose the prior structural gate. Only the advertised CSV basename is admissible.
                 members=[x for x in z.infolist() if not x.is_dir()]
-                need(len(members)==1 and members[0].filename.lower().endswith('.csv') and members[0].file_size<=20_000_000_000,'unexpected ZIP members/size')
-                member=members[0];rec['member']={'name':member.filename,'uncompressed_bytes':member.file_size,'crc32':format(member.CRC,'08x')}
+                rec['zip_inventory']=[{'name':x.filename,'bytes':x.file_size,'crc32':format(x.CRC,'08x')} for x in members]
+                names={'control':'LifeTrack White Stork SW Germany Care Centre Releases_part-gps.csv','delayed1':'White Stork Affenberg releases MPIAB_part-gps1of3.csv','delayed2':'White Stork Affenberg releases MPIAB_part-gps2of3.csv','delayed3':'White Stork Affenberg releases MPIAB_part-gps3of3.csv'}
+                candidates=[x for x in members if x.filename.split('/')[-1]==names[key] and '__MACOSX' not in x.filename.split('/')]
+                need(len(candidates)==1,'expected exact CSV not uniquely present')
+                member=candidates[0];need(member.file_size<=20_000_000_000,'CSV size cap')
+                for sidecar in members:
+                    if sidecar is member:continue
+                    # Recognize AppleDouble metadata only by both name and magic bytes.
+                    need(sidecar.filename.split('/')[-1]=='._'+names[key] and sidecar.file_size<=1_000_000,'unrecognized ZIP sidecar')
+                    data=z.read(sidecar);need(data[:4]==bytes.fromhex('00051607'),'not an AppleDouble sidecar')
+                rec['member']={'name':member.filename,'uncompressed_bytes':member.file_size,'crc32':format(member.CRC,'08x')}
                 with z.open(member) as f:
                     head=next(csv.reader(io.TextIOWrapper(f,encoding='utf-8-sig',newline='')))
                 rec['header']=head

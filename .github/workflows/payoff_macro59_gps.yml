@@ -16,7 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        shard: [control, delayed1, delayed2, delayed3]
+        shard: [control, delayed1, delayed3]
     steps:
       - uses: actions/checkout@v4
         with:
