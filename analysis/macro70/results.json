@@ -1,0 +1,64 @@
+{
+  "figure_pairs_ABCDE": 335,
+  "first_bin": {
+    "means_pct": [
+      50.37627418348242,
+      0.5405405405405406,
+      32.85889834802878
+    ],
+    "wire_minus_separate_pp": {
+      "A.lata": 21.73913043478261,
+      "A.cinerea": 31.818181818181817,
+      "O.infernalis": 53.70755370755371,
+      "O.yezoensis": 31.25,
+      "G.marmoratus": 23.076923076923077
+    },
+    "average_pp": 32.31835780748824,
+    "drop_one_range": [
+      26.971058832471876,
+      34.96316465066465
+    ],
+    "adverse_one_pair_per_bar_pp": 21.87212151342586,
+    "adverse_positive": 5,
+    "six_species_with_F_text_pp": null
+  },
+  "first_two_bins": {
+    "means_pct": [
+      75.56480133139172,
+      7.142506142506143,
+      55.18457991284079
+    ],
+    "wire_minus_separate_pp": {
+      "A.lata": 38.47826086956522,
+      "A.cinerea": 59.09090909090909,
+      "O.infernalis": 60.42966042966044,
+      "O.yezoensis": 43.75,
+      "G.marmoratus": 38.46153846153846
+    },
+    "average_pp": 48.04207377033464,
+    "drop_one_range": [
+      44.94517710550319,
+      50.437207597533686
+    ],
+    "adverse_one_pair_per_bar_pp": 27.14960118220988,
+    "adverse_positive": 5,
+    "six_species_with_F_text_pp": 44.48506147527886
+  },
+  "emergence_gap_days_early_minus_late": {
+    "bicornis_G": 4.890000000000001,
+    "bicornis_F": -2.969999999999999,
+    "cornuta_G": -0.20000000000000018,
+    "cornuta_F": 1.2000000000000002
+  },
+  "pooled_overlap_change_pp": -2.0600000000000023,
+  "coral_days_after_block_start": [
+    4,
+    4,
+    4
+  ],
+  "coral_advance_from_uncovered_days": [
+    5,
+    3,
+    1
+  ]
+}
