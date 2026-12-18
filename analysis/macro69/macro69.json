@@ -1,0 +1,62 @@
+{
+  "synthetic_only": true,
+  "moment_checks": 25,
+  "invalid_inputs_rejected": 6,
+  "cases": [
+    {
+      "q": 0.9,
+      "amplitude": 0,
+      "mode": "independent",
+      "reps": 2,
+      "J_pred": 59.5,
+      "J_raw": 59.5,
+      "J_cross": 59.5,
+      "rU_residual": 0.0,
+      "rS_residual": 0.0
+    },
+    {
+      "q": 0.9,
+      "amplitude": 8,
+      "mode": "independent",
+      "reps": 2,
+      "J_pred": 59.5,
+      "J_raw": -4.5,
+      "J_cross": 59.5,
+      "rU_residual": 0.0,
+      "rS_residual": 0.0
+    },
+    {
+      "q": 0.6,
+      "amplitude": 3,
+      "mode": "independent",
+      "reps": 3,
+      "J_pred": 4.0,
+      "J_raw": -5.0,
+      "J_cross": 4.0,
+      "rU_residual": 0.0,
+      "rS_residual": 0.0
+    },
+    {
+      "q": 0.6,
+      "amplitude": 3,
+      "mode": "common",
+      "reps": 3,
+      "J_pred": 4.0,
+      "J_raw": -5.0,
+      "J_cross": -5.0,
+      "rU_residual": 0.0,
+      "rS_residual": 9.0
+    },
+    {
+      "q": 0.9,
+      "amplitude": 0,
+      "mode": "swap",
+      "reps": 2,
+      "J_pred": 59.5,
+      "J_raw": 59.5,
+      "J_cross": 59.5,
+      "rU_residual": 256.0,
+      "rS_residual": 0.0
+    }
+  ]
+}
