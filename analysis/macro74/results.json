@@ -1,0 +1,92 @@
+{
+  "mite_counts": {
+    "absent": [
+      [
+        21,
+        4
+      ],
+      [
+        13,
+        12
+      ]
+    ],
+    "present": [
+      [
+        24,
+        4
+      ],
+      [
+        22,
+        3
+      ]
+    ]
+  },
+  "mite": {
+    "absent": {
+      "survival48": 0.84,
+      "survival24": 0.52,
+      "difference_pp": 31.999999999999996,
+      "raw_OR": 4.846153846153846,
+      "z_with_half": 2.286881406521965,
+      "p_with_half": 0.022202746177939946,
+      "fisher_two_sided": 0.03215696839959159,
+      "conditional_CI95_OR": [
+        1.1152161728961536,
+        24.35993280596604
+      ]
+    },
+    "present": {
+      "survival48": 0.8571428571428571,
+      "survival24": 0.88,
+      "difference_pp": -2.285714285714291,
+      "raw_OR": 0.8181818181818182,
+      "z_with_half": -0.21573374064256526,
+      "p_with_half": 0.8291952992209133,
+      "fisher_two_sided": 1.0,
+      "conditional_CI95_OR": [
+        0.10799720406028351,
+        5.460441582472251
+      ]
+    }
+  },
+  "interaction": {
+    "fisher_style_two_sided": 0.13270128825717262,
+    "exact_CI95_OR_ratio": [
+      0.47686495742157403,
+      71.8468660970961
+    ],
+    "raw_OR_ratio": 5.9230769230769225,
+    "difference_in_differences_pp": 34.285714285714285
+  },
+  "frog": {
+    "early_mm": 9.84,
+    "late_mm": 12,
+    "relative_length_change_pct": -18.000000000000004,
+    "early_minus_late_mortality_reported_pct": {
+      "belostomatids": 7.1,
+      "aeshnids": -16.3
+    },
+    "day7_late_minus_early_pp": {
+      "belostomatids": 53.5,
+      "aeshnids": 23.5,
+      "libellulids": 9.0
+    },
+    "hypothetical_egg_mortality_needed_pct": {
+      "belostomatids": {
+        "1": 53.5,
+        "0.9": 59.44444444444444,
+        "0.8": 66.875
+      },
+      "aeshnids": {
+        "1": 23.5,
+        "0.9": 26.11111111111111,
+        "0.8": 29.375
+      },
+      "libellulids": {
+        "1": 9.0,
+        "0.9": 10.0,
+        "0.8": 11.25
+      }
+    }
+  }
+}
