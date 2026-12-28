@@ -1,0 +1,95 @@
+{
+  "Libellulidae": {
+    "E": 0.835,
+    "L": 0.925,
+    "se_early": 0.025838123196092296,
+    "se_late": 0.01859042356365776,
+    "preemptive_break_even_egg_death": 0.09729729729729739,
+    "conditional_attack_early": 0.7367647058823529,
+    "conditional_attack_wait": 0.07115384615384616,
+    "attack_advantage": 0.6656108597285068,
+    "attack_escape_break_even": 0.08521418701059422,
+    "immediate_vs_wait_attack_probability": 0.11910892867836408,
+    "cue_beats_both_fixed_actions_probability_range": {
+      "t=1, f=0": [
+        0.0,
+        1.0
+      ],
+      "t=0.8, f=0.1": [
+        0.01662084583308962,
+        0.37828870902981787
+      ],
+      "t=0.6, f=0.2": [
+        0.04312756130878818,
+        0.21286386986301384
+      ]
+    },
+    "one_se_box_preemptive": [
+      0.0502768885335696,
+      0.14246493330448806
+    ],
+    "adverse_one_se_attack_advantage": 0.6413824831501349
+  },
+  "Belostomatidae": {
+    "E": 0.395,
+    "L": 0.93,
+    "se_early": 0.05938771986086775,
+    "se_late": 0.01538841058785815,
+    "preemptive_break_even_egg_death": 0.5752688172043011,
+    "conditional_attack_early": 0.34852941176470587,
+    "conditional_attack_wait": 0.07153846153846155,
+    "attack_advantage": 0.2769909502262443,
+    "attack_escape_break_even": 0.18111002921129507,
+    "immediate_vs_wait_attack_probability": 0.6588743382557816,
+    "cue_beats_both_fixed_actions_probability_range": {
+      "t=1, f=0": [
+        0.0,
+        1.0
+      ],
+      "t=0.8, f=0.1": [
+        0.19447985459450126,
+        0.8968180726394701
+      ],
+      "t=0.6, f=0.2": [
+        0.3916622499006228,
+        0.7943631691217227
+      ]
+    },
+    "one_se_box_preemptive": [
+      0.5031905071824847,
+      0.6450006406039577
+    ],
+    "adverse_one_se_attack_advantage": 0.22340629704586965
+  },
+  "Aeshnidae": {
+    "E": 0.3,
+    "L": 0.535,
+    "se_early": 0.04588400720329582,
+    "se_late": 0.06925031452746876,
+    "preemptive_break_even_egg_death": 0.4392523364485982,
+    "conditional_attack_early": 0.2647058823529412,
+    "conditional_attack_wait": 0.04115384615384616,
+    "attack_advantage": 0.22355203619909503,
+    "attack_escape_break_even": 0.1371794871794872,
+    "immediate_vs_wait_attack_probability": 0.51248273139925,
+    "cue_beats_both_fixed_actions_probability_range": {
+      "t=1, f=0": [
+        0.0,
+        1.0
+      ],
+      "t=0.8, f=0.1": [
+        0.11614021356292281,
+        0.8254933992670759
+      ],
+      "t=0.6, f=0.2": [
+        0.25948038970771925,
+        0.6776708530419182
+      ]
+    },
+    "one_se_box_preemptive": [
+      0.25736072832260626,
+      0.5794524443145288
+    ],
+    "adverse_one_se_attack_advantage": 0.1777392002189608
+  }
+}
